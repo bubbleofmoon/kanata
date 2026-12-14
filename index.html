@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070f26">
+  <title>彼方 KANATA · 镰仓 3D 漫游实验</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%23ffd576' d='M24 0Q24 24 0 24Q24 24 24 48Q24 24 48 24Q24 24 24 0'/%3E%3C/svg%3E">
+  <style>/* styles */</style>
+</head>
+<body>
+  <div id="space" aria-hidden="true"><canvas id="stars"></canvas><div id="halo"></div></div>
+  <canvas id="stage" aria-label="拖动探索地球"></canvas>
+  <div id="flight" aria-hidden="true"></div>
+  <main id="world">
+    <div id="pins"></div>
+    <div class="brand">
+      <svg viewBox="0 0 56 50" fill="none" aria-hidden="true">
+        <circle cx="28" cy="25" r="17" stroke="currentColor" stroke-width="1.6"/>
+        <ellipse cx="28" cy="25" rx="28" ry="7" transform="rotate(-34 28 25)" stroke="currentColor" stroke-width="1.6"/>
+        <path fill="#ffda88" d="M39 1Q40 12 50 12Q40 13 39 23Q38 13 28 12Q38 11 39 1Z"/>
+        <circle cx="13" cy="37" r="2.7" fill="#ffda88"/>
+      </svg>
+      <strong>彼方</strong><span>KANATA</span>
+    </div>
+    <article id="info" aria-live="polite">
+      <div class="eyebrow"><i></i><span id="region"></span></div>
+      <h1 id="name"></h1>
+      <div id="latin"></div>
+      <p id="invitation"></p>
+      <button id="enter" class="primary" aria-label="进入街景">进入 3D 街景 <i data-icon="arrow"></i></button>
+    </article>
+    <div id="places">
+      <div class="section-title"><i data-icon="compass"></i>日坂 <span> / </span> 镰仓高校前道口</div>
+      <div class="coord">35°18′24″ N　139°30′08″ E</div>
+    </div>
+    <div id="globeTools">
+      <button id="center" class="circle" title="回到目的地" aria-label="回到目的地" data-icon="target"></button>
+      <div class="stack">
+        <button aria-label="放大地球" id="plus" data-icon="plus"></button>
+        <button aria-label="缩小地球" id="minus" data-icon="minus"></button>
+      </div>
+    </div>
+    <div class="hint"><i data-icon="drag"></i>拖动旋转<span></span><i data-icon="mouse"></i>滚轮缩放</div>
+  </main>
+  <section id="street" hidden>
+    <button id="back" class="glass" aria-label="返回地球"><i data-icon="back"></i><span>返回地球</span></button>
+    <div id="caption" aria-live="polite">
+      <div id="placeName"></div>
+      <strong id="viewName"></strong>
+      <div id="viewCount"></div>
+    </div>
+    <div id="movement" class="glass">
+      <button id="prev" aria-label="后退" title="后退 · S" data-icon="down"></button>
+      <button id="next" aria-label="前进" title="前进 · W" data-icon="up"></button>
+      <button id="face" aria-label="视角回正" title="视角回正 · R" data-icon="compass"></button>
+    </div>
+    <div id="route" class="glass">
+      <div><span>日坂</span><output id="meter"></output><span>道口前</span></div>
+      <input id="distance" type="range" min="0" step=".01" value="0" aria-label="路线位置">
+    </div>
+    <div id="credit">艺术演绎 · PLATEAU / 神奈川県 · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+  </section>
+  <aside class="actions">
+    <button id="style" class="glass" hidden>切换白模</button>
+    <button class="circle" id="full" title="全屏" aria-label="全屏" data-icon="full"></button>
+    <button class="circle" id="help" title="操作说明" aria-label="操作说明" data-icon="help"></button>
+  </aside>
+  <dialog>
+    <button id="close" class="circle" aria-label="关闭" data-icon="close"></button>
+    <h2>漫游指南</h2>
+    <p>拖动地球，用滚轮或双指缩放。选择目的地，点击「进入街景」或继续放大。</p>
+    <p>按住 ↑ ↓ 或 W、S 沿路移动，轻点屏幕箭头走一步，拖动进度条跳转。拖动画面环看，A / D 转头，R 回正。按 B 对照白模，Esc 返回地球。</p>
+    <p>本次实验验证真实道路、建筑和地形能否支撑连续行走与风格切换。实际区域限道口北侧。街景为艺术演绎，不用于导航。</p>
+    <p>地球底图 Natural Earth。道路 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>，ODbL 1.0。建筑基于<a href="https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024" target="_blank" rel="noopener">鎌倉市・国土交通省 PLATEAU 2024</a> 加工。地形由<a href="https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud" target="_blank" rel="noopener">神奈川県 2021 格网</a>采样及平滑，<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>。データ提供：（神奈川県環境農政局緑政部森林再生課）</p>
+    <details><summary>项目与许可</summary>
+      <a href="https://github.com/bubbleofmoon/kanata" target="_blank" rel="noopener">GitHub ↗</a>
+      <pre><!-- licenses --></pre>
+    </details>
+  </dialog>
+  <div id="error" role="alert" hidden></div>
+  <noscript>请启用 JavaScript 以探索地球。</noscript>
+  <script>/* bundle */</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "kanata-walks",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "scripts": {
+    "dev": "npm run build && esbuild --servedir=dist --serve=127.0.0.1:4173",
+    "build": "node tools/build.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}
