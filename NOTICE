@@ -1,13 +1,35 @@
 Required Notice: KANATA · 彼方 (https://github.com/bubbleofmoon/kanata)
 
-Project software and included illustrations, to the extent of rights held
-by their respective licensors, are available under the PolyForm
-Noncommercial License 1.0.0 in LICENSE. For uses outside that grant,
-including commercial applications, contact the maintainers through the
-repository to arrange separate permission before use. A request does not
-constitute permission.
+Original project software, to the extent of rights held by its respective
+licensors, is available under the PolyForm Noncommercial License 1.0.0
+in LICENSE. For uses outside that grant, including commercial applications,
+obtain separate permission from the relevant rights holders first. Contact
+the maintainers via GitHub Issues. A request does not constitute permission.
 
-The geographic base map is derived from Natural Earth public domain data.
-https://www.naturalearthdata.com/about/terms-of-use/
-The project license does not restrict third-party material, public domain
-data, or rights independently available under applicable law.
+Third-party material retains its own terms. The following credits apply to
+the Kamakura prototype and any extracts of the corresponding material.
+
+Roads and route geometry © OpenStreetMap contributors (ODbL 1.0).
+The filtered and ordered road data are available separately under ODbL.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://github.com/bubbleofmoon/kanata/tree/prototype/kamakura-3d/data
+
+Buildings © Kamakura City. Processed from MLIT PLATEAU 2024, Kamakura City,
+CityGML Level of Detail 1. Footprints projected and heights filtered.
+出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。
+https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024
+https://www.mlit.go.jp/plateau/site-policy/ (section 3, CC BY 4.0 compatible)
+
+Terrain © Kanagawa Prefecture, FY2021. Resampled from 0.5 m ground grid
+to 2 m, rounded in decimetres, smoothed for artistic display. CC BY 4.0.
+データ提供：（神奈川県環境農政局緑政部森林再生課）
+https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud
+https://creativecommons.org/licenses/by/4.0/
+
+Earth texture derived from Natural Earth I, public domain, recolored with
+synthetic cloud cover. https://www.naturalearthdata.com/about/terms-of-use/
+
+The prototype bundles Three.js under the MIT license, reproduced in
+its THREE-LICENSE.txt and in the demo's license panel. These credits
+do not imply official endorsement. All street details are illustrative.
