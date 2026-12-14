@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.scratch/
+.env*
+.DS_Store
+Thumbs.db
+*.log
+test-results/
