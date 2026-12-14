@@ -1,7 +1,8 @@
 import { build } from 'esbuild'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 
-const read = name => readFileSync(name, 'utf8')
+// Windows checkouts may use CRLF. The release is byte-identical on both.
+const read = name => readFileSync(name, 'utf8').replaceAll('\r\n', '\n')
 const bundle = await build({
   entryPoints: ['src/app.js'], bundle: true, minify: true,
   loader: { '.webp': 'dataurl' }, target: 'es2022', write: false
