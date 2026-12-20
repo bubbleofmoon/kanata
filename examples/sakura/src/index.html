@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <meta name="theme-color" content="#f4e5e1" />
+  <title>桜沢駅 · Sakurazawa | 彼方</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0;
+      background: #e8eff9;
+      color: #26354b;
+      font:
+        14px 'Yu Gothic',
+        'Microsoft YaHei',
+        system-ui,
+        sans-serif;
+      user-select: none;
+      overflow: hidden;
+    }
+    canvas#view {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      outline: none;
+      cursor: grab;
+      touch-action: none;
+    }
+    canvas#view:active {
+      cursor: grabbing;
+    }
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+    button:focus-visible {
+      outline: 3px solid #da6985;
+      outline-offset: 3px;
+    }
+    button:hover {
+      color: #ba3d61;
+    }
+    svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    #splash {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(#c2e5fa, #fff7ef 74%, #ffdbe1);
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 16px;
+      z-index: 8;
+      text-align: center;
+      transition: opacity 0.5s;
+    }
+    #splash b {
+      font:
+        600 30px 'Noto Serif SC',
+        serif;
+      letter-spacing: 0.23em;
+    }
+    #splash span {
+      font-size: 13px;
+      letter-spacing: 0.18em;
+    }
+    .ready #splash {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #hud {
+      transition: opacity 0.25s;
+    }
+    .off #hud {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .pane {
+      background: rgba(255, 252, 246, 0.91);
+      border: 1px solid #fff9;
+      backdrop-filter: blur(15px);
+      box-shadow:
+        0 3px 16px #29345023,
+        0 1px 3px #34384a0e;
+    }
+    #mark {
+      position: fixed;
+      left: 22px;
+      top: 21px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      padding: 9px 16px 9px 11px;
+      border-radius: 15px;
+    }
+    #mark b {
+      display: block;
+      font:
+        700 19px 'Noto Serif SC',
+        'Yu Mincho',
+        serif;
+      line-height: 1.26;
+      letter-spacing: 0.17em;
+    }
+    #mark small {
+      font: 600 8px system-ui;
+      letter-spacing: 0.214em;
+      display: block;
+      margin-top: 3px;
+    }
+    #crest svg {
+      width: 35px;
+      height: 35px;
+      vertical-align: middle;
+      fill: #db7085;
+      stroke: none;
+    }
+    #actions {
+      position: fixed;
+      right: 22px;
+      top: 21px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #actions button {
+      width: 41px;
+      height: 41px;
+      border-radius: 50%;
+    }
+    #actions #tour {
+      font-size: 13px;
+      font-weight: 600;
+      gap: 4px;
+      padding: 0 14px;
+      width: auto;
+      border-radius: 25px;
+    }
+    #actions #tour svg {
+      width: 15px;
+      height: 15px;
+      fill: currentColor;
+    }
+    .tour #places,
+    .tour #mark,
+    .tour #joy {
+      display: none;
+    }
+    .tour #actions {
+      opacity: 0.65;
+      transition: opacity 0.2s;
+    }
+    .tour #actions:hover {
+      opacity: 1;
+    }
+    #actions .active {
+      color: #c8466d;
+      background: #fff1f4;
+    }
+    #places {
+      position: fixed;
+      bottom: max(20px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      border-radius: 28px;
+      padding: 5px;
+      gap: 2px;
+      white-space: nowrap;
+    }
+    #places button {
+      padding: 0 16px;
+      gap: 7px;
+      height: 37px;
+      font-weight: 600;
+      letter-spacing: 0.035em;
+      border-radius: 24px;
+      font-size: 13px;
+    }
+    #places button.selected {
+      background: #2d4652;
+      color: white;
+    }
+    #places svg {
+      width: 17px;
+      height: 17px;
+    }
+    #toast {
+      position: fixed;
+      bottom: 86px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 30px;
+      background: #132636ab;
+      color: white;
+      backdrop-filter: blur(9px);
+      padding: 8px 17px;
+      white-space: nowrap;
+      opacity: 0;
+      font-size: 13px;
+      transition: opacity 0.38s;
+    }
+    #hint {
+      position: fixed;
+      inset: 0;
+      background: #15263848;
+      display: grid;
+      place-items: center;
+      z-index: 3;
+    }
+    #hint[hidden] {
+      display: none;
+    }
+    #helpBox {
+      padding: 24px;
+      width: min(352px, 90vw);
+      max-height: 88dvh;
+      overflow: auto;
+      border-radius: 22px;
+      line-height: 1.8;
+    }
+    #helpBox header,
+    #helpBox label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #helpBox header {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    #helpBox section {
+      margin: 16px 0;
+      border-top: 1px solid #44546433;
+      padding-top: 13px;
+    }
+    #helpBox button {
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: #263f4a;
+      color: white;
+    }
+    #helpBox label {
+      margin: 5px 0;
+    }
+    #joy {
+      display: none;
+      position: fixed;
+      left: 26px;
+      bottom: 100px;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 2px solid #fff8;
+      background: #1e354534;
+      touch-action: none;
+    }
+    #joy i {
+      background: #ffffffe3;
+      position: absolute;
+      width: 42px;
+      height: 42px;
+      top: 27px;
+      left: 27px;
+      border-radius: 50%;
+      box-shadow: 0 3px 12px #3454;
+    }
+    @media (pointer: coarse) {
+      #joy {
+        display: block;
+      }
+    }
+    @media (max-width: 660px), (max-height: 480px) {
+      #mark {
+        top: 12px;
+        left: 12px;
+        padding: 6px 11px 6px 8px;
+        gap: 5px;
+      }
+      #mark b {
+        font-size: 16px;
+      }
+      #mark small {
+        font-size: 6.8px;
+      }
+      #crest svg {
+        width: 27px;
+        height: 27px;
+      }
+      #actions {
+        top: 12px;
+        right: 12px;
+        gap: 5px;
+      }
+      #actions button {
+        width: 35px;
+        height: 35px;
+      }
+      #places button {
+        padding: 0 11px;
+        gap: 4px;
+        font-size: 12px;
+        height: 31px;
+      }
+      #places {
+        bottom: max(12px, env(safe-area-inset-bottom));
+      }
+      #joy {
+        bottom: 73px;
+        left: 18px;
+      }
+      #toast {
+        font-size: 11px;
+        bottom: 66px;
+      }
+    }
+    @media (max-width: 420px) {
+      #actions #tour {
+        padding: 0 9px;
+        font-size: 12px;
+      }
+      #places button {
+        padding: 0 8px;
+      }
+      #places button svg {
+        display: none;
+      }
+    }
+    @media (max-width: 342px) {
+      #mark {
+        display: none;
+      }
+      #actions {
+        gap: 7px;
+        right: 8px;
+      }
+    }
+  </style>
+  <canvas id="view" tabindex="0" aria-label="樱花车站三维漫游"></canvas>
+  <div id="splash"><b>桜沢駅</b><span id="loading">正在准备春日街景…</span></div>
+  <div id="hud">
+    <div id="mark" class="pane">
+      <span id="crest"></span>
+      <div><b>桜沢駅</b><small>SAKURAZAWA</small></div>
+    </div>
+    <div id="actions"></div>
+    <div id="toast" role="status"></div>
+    <div id="joy"><i></i></div>
+    <nav class="pane" id="places" aria-label="视点"></nav>
+  </div>
+  <div id="hint" hidden>
+    <div class="pane" id="helpBox" role="dialog" aria-label="漫游设置">
+      <header>漫游操作<button id="close">返回</button></header>
+      <label>移动 · 快走<span>WASD · Shift</span></label>
+      <label>环视<span>拖动画面 / 方向键</span></label>
+      <label>沿路跳转<span>1 – 5</span></label>
+      <label>自动导览<span>G</span></label>
+      <label>回到街口<span>R</span></label>
+      <label>隐藏或显示界面<span>H / 双击画面</span></label>
+      <label>暂停或继续时间<span>空格</span></label>
+      <section>手机用左侧摇杆移动，拖动画面环视。花店与和菓子店可进。按 T 看列车，M 开关声音。</section>
+      <label><button id="replay">前往道口看车</button><button id="quality">切换画质</button></label>
+    </div>
+  </div>
+  <!--app-->
+</html>

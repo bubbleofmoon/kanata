@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日坂 · 新旧版同机位对比</title>
+<style>
+*{box-sizing:border-box}
+body{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#183f46;background:#f7f7f2;margin:0}
+main{width:min(1120px,94vw,max(65vw,calc(160vh - 335px)));margin:3vh auto}
+header,footer,.tools,nav,.styles{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+h1{font:700 clamp(19px,3vw,28px) "Noto Serif SC",serif;margin:0}
+small{font-size:10px;font-weight:700;letter-spacing:.2em;display:block;color:#347778;margin-bottom:3px}
+a{color:#155855;font-weight:600;text-decoration:none}
+.tools{margin:16px 0 11px}
+nav,.styles{gap:3px;background:#e4e9e4;border-radius:23px;padding:4px}
+button{border:0;cursor:pointer;color:inherit;font:600 14px system-ui;background:transparent;padding:7px 15px;border-radius:20px}
+button[aria-pressed="true"]{background:#175b59;color:#fff}button:hover{box-shadow:inset 0 0 0 1px #528987}
+#stage{position:relative;aspect-ratio:1.6;overflow:hidden;isolation:isolate;box-shadow:0 6px 23px #103b4b20;border-radius:15px;--split:42%;touch-action:none}
+img,input{position:absolute;inset:0;margin:0;width:100%;height:100%}#old{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+input{opacity:0;cursor:ew-resize}
+#stage:focus-within{outline:3px solid #40a396;outline-offset:3px}
+#edge{position:absolute;left:var(--split);width:2px;height:100%;background:white;box-shadow:0 0 4px #17353680}
+#edge b{position:absolute;width:44px;height:44px;left:1px;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;box-shadow:0 2px 8px #17353660;background:#fffff9;color:#19474a;font:bold 20px system-ui}
+.tag{position:absolute;top:12px;left:13px;color:white;font-size:13px;line-height:2.15;background:#153742be;backdrop-filter:blur(10px);padding:0 11px;border-radius:30px}
+#now{left:auto;right:13px;background:#175b59ec}
+footer{font-size:13px;color:#476564;margin:12px 0}
+footer strong{color:#193d40}footer p{margin:0}
+@media(max-width:676px){button{font-size:12px;padding:6px 9px}header a{font-size:12px}.tag{font-size:11px;top:6px;padding:0 8px}footer{font-size:12px}#edge b{width:34px;height:34px}.tools{margin-top:10px}}
+</style>
+<main>
+<header><div><small>KANATA　/　KAMAKURA</small><h1>日坂 · 同机位对比</h1></div><a href="Kanata-Kamakura.html">进入三维街景 ↗</a></header>
+<div class="tools"><nav aria-label="选择视点"></nav><div class="styles"><button id="summer">夏日绣球</button><button id="spring">春日樱花</button></div></div>
+<div id="stage"><img id="new" alt="新版"><img id="old" alt="旧版"><span class="tag">旧版</span><span class="tag" id="now">新版</span><div id="edge"><b>↔</b></div><input type="range" id="slider" min="0" max="100" value="42" aria-label="拖动比较新旧版本"></div>
+<footer><strong id="pose"></strong><p>左右拖动分界线，或用方向键微调。车辆的模拟时刻不同。</p></footer>
+</main>
+<script>
+const shots=/* SNAPSHOTS */;
+const id=s=>document.getElementById(s);
+let k=1,style=1;
+const buttons=shots.map((s,i)=>{const b=document.createElement('button');b.textContent=s.name;b.onclick=()=>{k=i;draw()};document.querySelector('nav').append(b);return b});
+function draw(){
+ const s=shots[k];id('old').src=s.images[0];id('new').src=s.images[style];id('now').textContent='新版 · '+(style===1?'夏日':'春樱');
+ id('pose').textContent=s.m.toFixed(1)+' 米　/　朝向 '+s.az+'°　/　视场角 56°';
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',k===i));
+ id('summer').setAttribute('aria-pressed',style===1);id('spring').setAttribute('aria-pressed',style===2);
+}
+id('summer').onclick=()=>{style=1;draw()};id('spring').onclick=()=>{style=2;draw()};
+function split(n){id('slider').value=n;id('stage').style.setProperty('--split',id('slider').value+'%')}
+id('slider').oninput=e=>split(e.target.value);
+const handle=e=>{const box=id('stage').getBoundingClientRect();split((e.clientX-box.x)/box.width*100)};
+id('slider').onpointerdown=e=>{e.preventDefault();e.target.setPointerCapture(e.pointerId);handle(e)};
+id('slider').onpointermove=e=>{if(e.target.hasPointerCapture(e.pointerId))handle(e)};
+draw();
+</script></html>

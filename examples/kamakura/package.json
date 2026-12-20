@@ -1,0 +1,23 @@
+{
+  "name": "kanata-kamakura-coast",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/build.mjs && node tools/audit.mjs && node tools/verify.mjs",
+    "film": "node tools/build.mjs && node tools/film.mjs",
+    "perf": "node tools/perf.mjs",
+    "preview": "node tools/build.mjs && node tools/film.mjs --draft",
+    "stills": "node tools/build.mjs && node tools/stills.mjs && node tools/check-compare.mjs",
+    "baseline": "node tools/compare-route.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "browser": "159.0.8154.110",
+  "offline": true,
+  "checks": [
+    "58-m opening view at original eye height and direction",
+    "Locked camera and simulation time across seasons and white model",
+    "Five original nodes, both bounds, keyboard motion and release",
+    "Drag, zoom and reset",
+    "Map drag, stops, previous/next and continuous distance slider",
+    "Replay, tour takeover, audio and quality",
+    "Cancel fly-in, complete fly-in, repeat four times in reduced motion",
+    "390x844 DPR2 simulated touch, dual finger movement and turn, map and flight",
+    "No page errors, console errors or external requests"
+  ],
+  "network": [],
+  "errors": []
+}

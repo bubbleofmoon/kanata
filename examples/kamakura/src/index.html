@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#d5edf5" />
+    <title>彼方 · 镰仓日坂 | 海へ続く道</title>
+    <style>
+      :root {
+        font:
+          14px/1.5 'Yu Gothic',
+          'Microsoft YaHei',
+          system-ui,
+          sans-serif;
+        --ink: #193e48;
+        --sea: #0a786e;
+        --ivory: rgba(255, 253, 245, 0.93);
+        color: var(--ink);
+        user-select: none;
+      }
+      * {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow: hidden;
+        background: linear-gradient(#9fd3ef, #fffcf3);
+      }
+      canvas#view {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        outline: none;
+        cursor: grab;
+        touch-action: none;
+      }
+      canvas#view:active {
+        cursor: grabbing;
+      }
+      button {
+        margin: 0;
+        padding: 0;
+        font: inherit;
+        font-weight: 600;
+        color: inherit;
+        cursor: pointer;
+        border: 0;
+        background: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        white-space: nowrap;
+      }
+      button:disabled {
+        opacity: 0.36;
+        cursor: default;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #ffae56;
+        outline-offset: 3px;
+      }
+      button:hover:not(:disabled) {
+        color: #008777;
+      }
+      button.active,
+      button.active:hover:not(:disabled) {
+        color: white;
+        background: #106e69;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      svg {
+        width: 19px;
+        height: 19px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        flex: none;
+      }
+      .glass {
+        background: var(--ivory);
+        border: 1px solid #fffc;
+        backdrop-filter: blur(17px);
+        box-shadow:
+          0 3px 16px #0b223632,
+          0 1px 2px #12344320;
+      }
+      #load {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        gap: 15px;
+        opacity: 1;
+        transition: opacity 0.52s;
+        background: linear-gradient(165deg, #c0e6fb, #f5f3de);
+        z-index: 20;
+      }
+      #load span {
+        letter-spacing: 0.27em;
+        font:
+          600 32px 'Noto Serif SC',
+          serif;
+      }
+      #load small {
+        font-size: 13px;
+        letter-spacing: 0.118em;
+      }
+      .ready #load {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #hud {
+        transition: opacity 0.23s;
+      }
+      .clean #hud {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #top {
+        position: fixed;
+        top: max(22px, env(safe-area-inset-top));
+        left: 23px;
+        right: 23px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        pointer-events: none;
+      }
+      #top > * {
+        pointer-events: auto;
+      }
+      #brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        padding: 9px 15px 9px 11px;
+        border-radius: 16px;
+      }
+      #brand b {
+        font:
+          700 19px/1.3 'Noto Serif SC',
+          'Yu Mincho',
+          serif;
+        letter-spacing: 0.11em;
+        white-space: nowrap;
+      }
+      #brand small {
+        display: block;
+        font: 700 8px/1.3 system-ui;
+        letter-spacing: 0.24em;
+        margin-top: 2px;
+        color: #49646a;
+      }
+      #logo {
+        width: 37px;
+        height: 37px;
+        stroke: none;
+      }
+      #menu {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      #menu button {
+        height: 43px;
+        min-width: 43px;
+        border-radius: 23px;
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+      #menu .label {
+        padding: 0 15px;
+      }
+      #menu #season {
+        color: #216153;
+      }
+      #menu #season.spring {
+        color: #a4435d;
+        background: #fff1f3;
+      }
+      #season svg {
+        width: 18px;
+        height: 18px;
+      }
+      #tour svg {
+        width: 16px;
+      }
+      #meter {
+        position: fixed;
+        left: 50%;
+        bottom: max(22px, env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        border-radius: 23px;
+        width: min(565px, 58vw);
+        padding: 12px 14px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+      }
+      #meter .step {
+        width: 37px;
+        height: 37px;
+        border-radius: 50%;
+        background: #16434c0e;
+        flex-shrink: 0;
+        touch-action: none;
+      }
+      #track {
+        flex: 1;
+        min-width: 0;
+      }
+      #readout {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+      }
+      #place {
+        font-weight: 700;
+        letter-spacing: 0.078em;
+      }
+      #alt {
+        margin-left: 10px;
+        color: #617777;
+        font-size: 12px;
+      }
+      #distance {
+        font: 600 13px system-ui;
+        font-variant-numeric: tabular-nums;
+      }
+      #distance em {
+        font-style: normal;
+        color: #6b8185;
+        font-size: 11px;
+      }
+      #range {
+        height: 25px;
+        position: relative;
+        margin-bottom: -4px;
+      }
+      #range input {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 25px;
+        appearance: none;
+        -webkit-appearance: none;
+        cursor: pointer;
+        margin: 0;
+        background: transparent;
+        touch-action: none;
+      }
+      #rail {
+        position: absolute;
+        top: 11px;
+        left: 7px;
+        right: 7px;
+        height: 4px;
+        border-radius: 6px;
+        background: linear-gradient(90deg, var(--sea) var(--p), #c7d7d2 var(--p));
+      }
+      #rail i {
+        position: absolute;
+        top: -2px;
+        width: 8px;
+        height: 8px;
+        background: #8eaaa5;
+        border-radius: 50%;
+        transform: translateX(-50%);
+      }
+      #rail i.pass {
+        background: var(--sea);
+      }
+      #range input::-webkit-slider-thumb {
+        appearance: none;
+        width: 15px;
+        height: 15px;
+        border: 2px solid white;
+        box-shadow:
+          0 0 0 1px #18555945,
+          0 1px 4px #0003;
+        background: #118779;
+        border-radius: 50%;
+      }
+      #range input::-moz-range-thumb {
+        width: 13px;
+        height: 13px;
+        background: #118779;
+        border: 2px solid white;
+        border-radius: 50%;
+      }
+      #mapWidget {
+        position: fixed;
+        right: 23px;
+        bottom: 23px;
+      }
+      #map {
+        display: block;
+        width: 129px;
+        height: 129px;
+        border-radius: 50%;
+        box-shadow: 0 3px 16px #142a4340;
+        cursor: zoom-in;
+        touch-action: none;
+      }
+      #mapWide {
+        position: relative;
+        padding: 12px 13px 16px;
+        border-radius: 22px;
+        width: min(273px, 85vw);
+        max-height: 78vh;
+        overflow: auto;
+      }
+      #mapWide header,
+      #settings header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 3px 2px 10px;
+        font-size: 16px;
+      }
+      #routeMap {
+        width: 100%;
+        height: auto;
+        border-radius: 13px;
+        touch-action: none;
+        cursor: crosshair;
+      }
+      #mapWide small {
+        display: block;
+        color: #506d71;
+        margin-top: 6px;
+      }
+      #mapWide small a {
+        color: inherit;
+      }
+      #stops {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+      #stops button {
+        width: 100%;
+        padding: 5px 9px;
+        border-radius: 9px;
+        font-size: 13px;
+        justify-content: space-between;
+      }
+      #left {
+        position: fixed;
+        bottom: 24px;
+        left: 23px;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      #left button {
+        height: 44px;
+        width: 44px;
+        border-radius: 50%;
+        touch-action: none;
+      }
+      #left button:active {
+        background: var(--sea);
+        color: white;
+      }
+      #bearing {
+        position: relative;
+      }
+      #bearing svg {
+        width: 26px;
+        height: 26px;
+      }
+      #hint {
+        position: fixed;
+        bottom: 109px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: white;
+        border-radius: 28px;
+        background: #142f40c9;
+        padding: 8px 17px;
+        font-size: 13px;
+        transition: opacity 0.28s;
+        pointer-events: none;
+        opacity: 0;
+        max-width: 95vw;
+        text-align: center;
+        white-space: nowrap;
+      }
+      #settings {
+        border-radius: 22px;
+        width: min(390px, 91vw);
+        border: 1px solid white;
+        padding: 21px 24px;
+        color: var(--ink);
+        background: #fffdf8f7;
+        max-height: 85dvh;
+      }
+      #settings::backdrop {
+        background: #11253569;
+      }
+      #settings h3 {
+        font-size: 14px;
+        margin: 16px 0 6px;
+      }
+      #settings p,
+      #settings details {
+        color: #506868;
+        font-size: 13px;
+        line-height: 1.68;
+      }
+      #settings p {
+        margin: 6px 0;
+      }
+      #settings .options {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin: 13px 0;
+      }
+      .options button {
+        background: #e6eee9;
+        border-radius: 12px;
+        padding: 10px 4px;
+        justify-content: center;
+        font-size: 13px;
+      }
+      #settings summary {
+        cursor: pointer;
+      }
+      #settings a {
+        color: #087670;
+      }
+      #notices {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        font: 11px/1.6 monospace;
+        max-height: 185px;
+        overflow: auto;
+        user-select: text;
+      }
+      #veil {
+        position: fixed;
+        inset: 0;
+        background: #e7f3f6;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 4;
+      }
+      .mapped #mapWidget {
+        bottom: 111px;
+      }
+      .mapped #mapWide {
+        max-height: calc(100dvh - 215px);
+      }
+      .touring #meter,
+      .touring #mapWidget,
+      .touring #left,
+      .touring #brand {
+        visibility: hidden;
+      }
+      .touring #menu {
+        opacity: 0.72;
+      }
+      .touring #menu:hover {
+        opacity: 1;
+      }
+      #earth {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        color: white;
+      }
+      #earth button {
+        pointer-events: auto;
+      }
+      #intro {
+        position: absolute;
+        left: 8vw;
+        top: 50%;
+        transform: translateY(-50%);
+        max-width: 36vw;
+      }
+      #intro > small {
+        font-size: 12px;
+        letter-spacing: 0.32em;
+        color: #acd9ed;
+      }
+      #intro h1 {
+        font:
+          600 clamp(52px, 6.6vw, 116px)/1.36 'Noto Serif SC',
+          serif;
+        letter-spacing: 0.125em;
+        margin: 13px 0;
+      }
+      #intro p {
+        margin: 0 0 31px;
+        letter-spacing: 0.06em;
+        font-size: 15px;
+        color: #deeef9;
+      }
+      #enter {
+        background: #fff8e9;
+        color: var(--ink);
+        font-size: 15px;
+        border-radius: 32px;
+        padding: 14px 23px;
+      }
+      #pin {
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-size: 14px;
+        color: white;
+        text-shadow: 0 2px 4px #123;
+        transform: translate(-9px, -50%);
+      }
+      #pin i {
+        width: 17px;
+        height: 17px;
+        background: #f09a61;
+        border-radius: 50%;
+        border: 3px solid #fff6e4;
+        box-shadow: 0 0 0 7px #fae5ac4a;
+      }
+      #earthMenu {
+        position: absolute;
+        bottom: 35px;
+        right: 27px;
+        display: flex;
+        gap: 9px;
+      }
+      #earthMenu button {
+        border-radius: 50%;
+        width: 44px;
+        height: 44px;
+        background: #183e60ad;
+        border: 1px solid #fff5;
+        color: white;
+      }
+      #footer {
+        position: absolute;
+        bottom: 24px;
+        left: 33px;
+        color: #a4c1d3;
+        letter-spacing: 0.08em;
+        font-size: 11px;
+      }
+      @media (max-width: 760px), (max-height: 506px) {
+        #top {
+          left: 12px;
+          right: 12px;
+          top: max(12px, env(safe-area-inset-top));
+        }
+        #brand {
+          gap: 7px;
+          border-radius: 12px;
+          padding: 6px 10px 6px 8px;
+        }
+        #brand b {
+          font-size: 16px;
+        }
+        #brand small {
+          font-size: 6.8px;
+        }
+        #logo {
+          width: 29px;
+          height: 29px;
+        }
+        #menu {
+          gap: 5px;
+        }
+        #menu button {
+          height: 36px;
+          min-width: 36px;
+          font-size: 12px;
+        }
+        #menu .label {
+          padding: 0 9px;
+          gap: 4px;
+        }
+        #mapWidget {
+          right: 12px;
+          bottom: 92px;
+        }
+        #map {
+          width: 94px;
+          height: 94px;
+        }
+        #left {
+          left: 14px;
+          bottom: 94px;
+          gap: 5px;
+          flex-direction: row;
+          align-items: end;
+        }
+        #left #bearing {
+          width: 39px;
+          height: 39px;
+        }
+        #meter {
+          width: min(510px, 94vw);
+          padding: 9px 10px;
+          gap: 8px;
+          border-radius: 18px;
+          bottom: max(13px, env(safe-area-inset-bottom));
+        }
+        #meter .step {
+          width: 32px;
+          height: 32px;
+        }
+        #place {
+          font-size: 13px;
+        }
+        #alt {
+          margin-left: 6px;
+          font-size: 11px;
+        }
+        #distance {
+          font-size: 12px;
+        }
+        #hint {
+          bottom: 196px;
+          font-size: 11px;
+        }
+        #mapWide {
+          max-height: 65dvh;
+        }
+      }
+      @media (max-width: 535px) {
+        #menu button span,
+        #menu #screen {
+          display: none;
+        }
+        #menu .label {
+          padding: 0;
+        }
+        #menu .active span {
+          display: none;
+        }
+      }
+      @media (max-width: 350px) {
+        #logo,
+        #alt {
+          display: none;
+        }
+        #brand small {
+          letter-spacing: 0.16em;
+        }
+        #menu {
+          gap: 3px;
+        }
+      }
+      @media (max-aspect-ratio: 4/5) {
+        #intro {
+          top: auto;
+          left: 8vw;
+          bottom: 11vh;
+          transform: none;
+          max-width: 84vw;
+        }
+        #intro h1 {
+          font-size: 43px;
+          margin: 7px 0;
+        }
+        #intro p {
+          font-size: 13px;
+          margin-bottom: 17px;
+        }
+        #intro > small {
+          font-size: 10px;
+        }
+        #enter {
+          padding: 10px 18px;
+          font-size: 14px;
+        }
+        #footer {
+          left: 8vw;
+          bottom: 23px;
+          font-size: 9px;
+        }
+        #earthMenu {
+          bottom: 16px;
+          right: 16px;
+        }
+        #earthMenu button {
+          width: 34px;
+          height: 34px;
+        }
+      }
+      @media (max-height: 506px) {
+        #meter {
+          width: 57vw;
+          bottom: 12px;
+        }
+        #mapWidget {
+          bottom: 12px;
+        }
+        #map {
+          width: 88px;
+          height: 88px;
+        }
+        #left {
+          bottom: 15px;
+          flex-direction: column;
+        }
+        #mapWide {
+          max-height: 79dvh;
+        }
+        #hint {
+          bottom: 88px;
+        }
+      }
+      @media (max-width: 760px) {
+        .mapped #mapWidget {
+          bottom: 94px;
+        }
+        .mapped #mapWide {
+          max-height: calc(100dvh - 169px);
+        }
+        .mapped #left {
+          display: none;
+        }
+      }
+      @media (max-height: 506px) {
+        .mapped #mapWidget {
+          bottom: 10px;
+        }
+        .mapped #mapWide {
+          max-height: calc(100dvh - 75px);
+        }
+        .mapped #meter {
+          display: none;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" tabindex="0" aria-label="镰仓日坂三维街景"></canvas>
+    <div id="load"><span>彼 方</span><small id="loading">正在绘制镰仓海岸…</small></div>
+    <div id="hud">
+      <header id="top">
+        <div id="brand" class="glass">
+          <svg id="logo" viewBox="0 0 44 44" aria-hidden="true">
+            <circle cx="22" cy="22" r="21" fill="#156774" />
+            <circle cx="26" cy="14" r="7.2" fill="#ffd58e" />
+            <path
+              d="M4 24Q14 13 24 24T40 24M7 30Q14 21 23 29T37 30M12 35Q16 30 23 34T31 36"
+              stroke-width="2.7"
+              stroke="#fff9e8"
+            />
+          </svg>
+          <div><b>镰仓 · 日坂</b><small>KAMAKURA</small></div>
+        </div>
+        <nav id="menu" aria-label="街景操作"></nav>
+      </header>
+      <div id="left"></div>
+      <div id="meter" class="glass">
+        <button class="step" id="backPoint" aria-label="上一视点"></button>
+        <div id="track">
+          <div id="readout">
+            <div><span id="place">沿海下坡</span><span id="alt"></span></div>
+            <span id="distance"></span>
+          </div>
+          <div id="range">
+            <div id="rail"></div>
+            <input id="seek" type="range" min="0" step="any" aria-label="沿日坂选择里程" />
+          </div>
+        </div>
+        <button class="step" id="nextPoint" aria-label="下一视点"></button>
+      </div>
+      <div id="mapWidget">
+        <button id="mapButton" aria-label="打开街区地图">
+          <canvas id="map" width="320" height="320"></canvas>
+        </button>
+        <div id="mapWide" class="glass" hidden>
+          <header><b>日坂 · 路线图</b><button id="fold" aria-label="收起地图"></button></header>
+          <canvas id="routeMap" width="500" height="396" aria-label="选择路线上任意位置"></canvas>
+          <div id="stops"></div>
+          <small
+            >©
+            <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
+            contributors · PLATEAU</small
+          >
+        </div>
+      </div>
+      <div id="hint" role="status"></div>
+    </div>
+    <div id="earth" hidden>
+      <div id="intro">
+        <small>彼方　/　KANATA</small>
+        <h1>镰仓</h1>
+        <p>沿着日坂，走向湘南的海。</p>
+        <button id="enter">进入三维街景</button>
+      </div>
+      <button id="pin"><i></i>镰仓</button>
+      <div id="earthMenu"></div>
+      <div id="footer">日本 · 神奈川　35.3066° N　139.5021° E</div>
+    </div>
+    <div id="veil"></div>
+    <dialog id="settings">
+      <header><b>日坂漫游</b><button id="close" aria-label="关闭"></button></header>
+      <p>沿坡道走到镰仓高校前 1 号道口北侧。点击小地图可查看岔路，选取漫游路线上的位置。</p>
+      <div class="options" id="options"></div>
+      <h3>操作</h3>
+      <p>
+        W / S 或上下箭头前后走，Shift 快走。拖动画面环视，A / D 转身，R 朝海回正。滚轮调焦，1–5
+        跳转，空格暂停时间。手机可同时按住移动键和拖动环视。
+      </p>
+      <p>G 导览　T 看电车　J 换季　B 白模　M 声音　H 隐藏界面　Esc 返回地球</p>
+      <details>
+        <summary>数据来源与使用说明</summary>
+        <p>
+          开放街图提供道路、轨道和海岸折线。建筑取自镰仓市 PLATEAU 2024。日本神奈川县 2021
+          年度格网提供高程。道路横断面与局部坡度经过平滑。树木、花期、立面与车辆为艺术演绎，仅供游览。
+        </p>
+        <pre id="notices"></pre>
+      </details>
+    </dialog>
+    <script>
+      window.addEventListener('error', () => {
+        if (!document.body.classList.contains('ready'))
+          document.getElementById('loading').textContent =
+            '无法启动三维街景，请使用支持 WebGL 2 的浏览器并开启硬件加速。';
+      });
+    </script>
+    <!--app-->
+  </body>
+</html>

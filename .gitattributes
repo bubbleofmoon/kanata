@@ -1,0 +1,6 @@
+# Preserve the template and notice line endings used by the two archived builds.
+/LICENSE text eol=lf
+/NOTICE text eol=lf
+/examples/kamakura/src/index.html text eol=lf
+/examples/sakura/src/index.html text eol=crlf
+/examples/baselines/*.html binary
