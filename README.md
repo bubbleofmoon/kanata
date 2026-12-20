@@ -11,7 +11,7 @@
 | 桜沢駅 · 樱花车站 | [Sakurazawa.html](examples/baselines/Sakurazawa.html) | [WASD 自由步行，走进花店和和菓子店](examples/sakura/) |
 | 镰仓 · 日坂手调版 | [Kanata-Kamakura.html](examples/baselines/Kanata-Kamakura.html) | [W / S 沿坡行走，J 换季，T 看电车](examples/kamakura/) |
 
-两份样片是[显卡机双线试验](docs/pilot/README.md)的起点。送花任务和 Unity 双地图生成仍待实施。转移到另一台机器前可查看[交接清单与文件摘要](docs/pilot/handoff.md)。
+两份样片是[显卡机双线试验](docs/pilot/README.md)的起点。[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 下有七张工单。送花任务和 Unity 双地图生成仍待实施。转移到另一台机器前可查看[交接清单与文件摘要](docs/pilot/handoff.md)。
 
 ## 早期镰仓原型
 

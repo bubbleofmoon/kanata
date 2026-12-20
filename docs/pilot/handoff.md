@@ -15,6 +15,10 @@ Invoke-Item -LiteralPath .\examples\baselines\Kanata-Kamakura.html
 
 以上命令只用于首次检出并查看现有样片。下面两条线的实施需要另行启动。
 
+两份样片的[冻结参照提交 3717fa6](https://github.com/bubbleofmoon/kanata/commit/3717fa6c1ab1903a361415bec66e561a85061068)已包含全部源码与离线文件。已在独立目录从 GitHub 检出，按两份锁文件离线还原构建依赖并重建，两个 HTML 与下表中的摘要分别一致。此检查只覆盖原样片的交接。
+
+显卡机启动前核对[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 与[工单表](README.md#工单与真正的前置)。A 线从 [#14](https://github.com/bubbleofmoon/kanata/issues/14) 进入，B 线从 [#16](https://github.com/bubbleofmoon/kanata/issues/16) 进入。两线都要保留参照提交中的原始样片。
+
 | 仓库中的材料 | 有什么用 |
 |---|---|
 | 根目录的 `AGENTS.md`、`GLOSSARY.md`、`LICENSE`、`NOTICE` 和 `docs/` | 两线使用同一份规格、候选资料、署名和验收记录。根许可与声明也是既有构建输入。 |

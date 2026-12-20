@@ -2,7 +2,7 @@
 
 **计划已确认，尚未开工。** 本目录包含一份父规格、两份执行计划和七张工单。Unity 用于制作，Three.js 用于网页，合适的现成组件优先复用。A1–A2、B1–B5 是计划内的任务编号。运行结果均待显卡机实测。
 
-[父规格](spec.md)　·　[A 线送花](flower-plan.md)　·　[B 线生成与盲评](generation-plan.md)　·　[显卡机交接清单及启动词](handoff.md)　·　[工具候选](../research/README.md)
+[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13)　·　[规格副本](spec.md)　·　[A 线送花](flower-plan.md)　·　[B 线生成与盲评](generation-plan.md)　·　[显卡机交接清单及启动词](handoff.md)　·　[工具候选](../research/README.md)
 
 ## 这次要得到哪两个答案
 
@@ -15,15 +15,15 @@
 
 ## 工单与真正的前置
 
-| 序号 | 工单正文 | 前置 | 这张完成后能演示什么 |
+| GitHub | 工单正文 | 前置 | 这张完成后能演示什么 |
 |---|---|---|---|
-| 1 | [A1　进店取花、选人并找到对方](tickets/A1-flower-pickup.md) | 无 | 从花店分别走到长椅与站台，正确目标前出现交付提示。 |
-| 2 | [A2　交花、读信与同页重玩](tickets/A2-delivery.md) | A1 | 两个结局能反复走通，错人、双击、导览或列车时钟都不会误交付。 |
-| 3 | [B1　从日坂快照到网页白模](tickets/B1-kamakura.md) | 无 | 重开 Unity 工程、导出、独立回读，在网页走完 92.546 米。 |
-| 4 | [B2　自绘图、改图与跨块](tickets/B2-drawn-map.md) | B1 | 同一程序处理回弯与岔路，转图、挪路口、删房、过界均可复查。 |
-| 5 | [B3　编辑立面并重建](tickets/B3-facade.md) | B1 | 保留建筑轮廓，开窗与素墙正确，人工修改可撤销、可追溯。 |
-| 6 | [B4　两张地图复用画风](tickets/B4-templates.md) | B2、B3 | 同一套规则处理两张图，切换还原与自由演绎、春夏和白模，封存初稿。 |
-| 7 | [B5　手调对比与修正成本](tickets/B5-comparison.md) | B4 | 看匿名同机位和运动对照，报告逐项分差、性能及试修成本。 |
+| [#14](https://github.com/bubbleofmoon/kanata/issues/14) | [A1　进店取花、选人并找到对方](tickets/A1-flower-pickup.md) | 无 | 从花店分别走到长椅与站台，正确目标前出现交付提示。 |
+| [#15](https://github.com/bubbleofmoon/kanata/issues/15) | [A2　交花、读信与同页重玩](tickets/A2-delivery.md) | A1 | 两个结局能反复走通，错人、双击、导览或列车时钟都不会误交付。 |
+| [#16](https://github.com/bubbleofmoon/kanata/issues/16) | [B1　从日坂快照到网页白模](tickets/B1-kamakura.md) | 无 | 重开 Unity 工程、导出、独立回读，在网页走完 92.546 米。 |
+| [#17](https://github.com/bubbleofmoon/kanata/issues/17) | [B2　自绘图、改图与跨块](tickets/B2-drawn-map.md) | B1 | 同一程序处理回弯与岔路，转图、挪路口、删房、过界均可复查。 |
+| [#18](https://github.com/bubbleofmoon/kanata/issues/18) | [B3　编辑立面并重建](tickets/B3-facade.md) | B1 | 保留建筑轮廓，开窗与素墙正确，人工修改可撤销、可追溯。 |
+| [#19](https://github.com/bubbleofmoon/kanata/issues/19) | [B4　两张地图复用画风](tickets/B4-templates.md) | B2、B3 | 同一套规则处理两张图，切换还原与自由演绎、春夏和白模，封存初稿。 |
+| [#20](https://github.com/bubbleofmoon/kanata/issues/20) | [B5　手调对比与修正成本](tickets/B5-comparison.md) | B4 | 看匿名同机位和运动对照，报告逐项分差、性能及试修成本。 |
 
 ```mermaid
 flowchart LR
