@@ -4,11 +4,11 @@
 
 ## 试制版快速开始
 
-[汐的带动作 GLB](examples/character-style/models/Kanata-Shio.glb) · [正侧脸](docs/evidence/character-style/shio-angles.png) · [全身与背面](docs/evidence/character-style/shio-poses.png) · [20 张已验收及 44 张未结项](docs/tickets/verification.md)
+[角色着色室单页](examples/character-style/Shio.html) · [汐的带动作 GLB](examples/character-style/models/Kanata-Shio.glb) · [新旧角色特写](docs/evidence/character-style/arashi-shio.png) · [正侧脸](docs/evidence/character-style/shio-angles.png) · [全身与背面](docs/evidence/character-style/shio-poses.png) · [20 张已验收及 44 张未结项](docs/tickets/verification.md)
 
 ![海岸测绘师汐的三种表情与光照](docs/evidence/character-style/shio-faces.png)
 
-在离线试玩包中双击 `开始.html`。角色着色室默认展示原创角色「汐」，点「特写」或「切换到岚」进行比较。可将画风导出为 JSON，在「坡地第三人称」导入。送花关卡从桜沢駅进入，在右侧的原田花店柜台按 E 领取花束。
+拉取仓库后双击 `examples/character-style/Shio.html` 即可看新角色，无需安装依赖。完整离线试玩包从 `开始.html` 进入。角色着色室默认展示原创角色「汐」，点「特写」或「切换到岚」进行比较。可将画风导出为 JSON，在「坡地第三人称」导入。送花关卡从桜沢駅进入，在右侧的原田花店柜台按 E 领取花束。
 
 在新机器上用 PowerShell 7 运行。已有 main 检出时在干净仓库内运行 `git pull --ff-only origin main`，从下方第 3 行继续。实测 Windows x64、Node 26 和 Chrome。首次还原四份 npm 锁文件需要联网或已有缓存。
 

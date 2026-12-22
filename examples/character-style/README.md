@@ -12,7 +12,7 @@
 
 ## 直接预览
 
-进入本目录后运行以下命令。需要 Node 22.12 以上或 Node 24/26，首次还原依赖需可用的 npm 缓存或网络。网页成品可断网打开。
+直接双击 [Shio.html](Shio.html) 可断网试玩。[岚和汐的对照](../../docs/evidence/character-style/arashi-shio.png)使用同一晴空模板和主光角度，各按自身特写机位取景。要重新构建，进入本目录后运行以下命令。需要 Node 22.12 以上或 Node 24/26，首次还原依赖需可用的 npm 缓存或网络。网页成品可断网打开。
 
 ```powershell
 npm ci --no-audit --no-fund

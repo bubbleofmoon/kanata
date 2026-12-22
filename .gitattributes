@@ -7,6 +7,7 @@
 /examples/character-style/** text=auto eol=lf
 /examples/character-style/samples/*.glb binary
 /examples/character-style/models/*.glb binary
+/examples/character-style/Shio.html binary
 /examples/character-style/samples/*.vrma binary
 /production/** text=auto eol=lf
 /production/inputs/assets/*.webp binary

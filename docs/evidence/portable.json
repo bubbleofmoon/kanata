@@ -1,8 +1,8 @@
 {
   "preview": {
     "archive": "彼方-离线试玩.zip",
-    "sha256": "d00417ea3915d8ba46fbd318d0d7f8b768334aa916c49a67f8133aa74bfcf503",
-    "bytes": 36845205,
+    "sha256": "75023eeb4e51a3fe65d312b1b4da8dc85d74e9e9b40c26a8a02b70f9d9a9fb21",
+    "bytes": 36845267,
     "members": 75,
     "allExtractedFilesMatched": true,
     "browser": {
@@ -32,7 +32,7 @@
   },
   "kit": {
     "archive": "彼方-人物风格模板.zip",
-    "sha256": "1dc02c14c7081f8693b1f5f5df3462afa6e5d2e7b7512630401c1c7b93c1a5d2",
+    "sha256": "63d354a04fac6bfa327b5da14fcf970bf4827f118ba4eddc0768f87d51af3403",
     "bytes": 4805229,
     "members": 22,
     "allExtractedFilesMatched": true,
