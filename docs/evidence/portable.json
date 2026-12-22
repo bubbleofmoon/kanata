@@ -1,0 +1,50 @@
+{
+  "preview": {
+    "archive": "彼方-离线试玩.zip",
+    "sha256": "708e6aa7d2f11043185f7faa4ea3b00bbffa9723bcc1953ad040d8df35756b9a",
+    "bytes": 32359849,
+    "members": 73,
+    "allExtractedFilesMatched": true,
+    "browser": {
+      "version": "159.0.8154.110",
+      "files": 72,
+      "html": 29,
+      "templateTransfer": true,
+      "errors": []
+    }
+  },
+  "review": {
+    "archive": "彼方-匿名评审.zip",
+    "sha256": "22e3dc2b8064846f3a915f384e9c76f79cd43e8dc01c02baf58ba5bf0fce2a87",
+    "bytes": 10146260,
+    "members": 15,
+    "allExtractedFilesMatched": true,
+    "browser": {
+      "session": "57de361d1b21980a",
+      "files": 15,
+      "stills": 4,
+      "clips": 2,
+      "offline": true,
+      "roundTrip": true,
+      "realReviews": 0,
+      "errors": []
+    }
+  },
+  "kit": {
+    "archive": "彼方-人物风格模板.zip",
+    "sha256": "4c20c6ed29cbe6f13644fc01267778810b6089072f3f39f5a27d440a43018ffb",
+    "bytes": 472375,
+    "members": 20,
+    "allExtractedFilesMatched": true,
+    "browser": {
+      "browser": "159.0.8154.110",
+      "files": 19,
+      "three": "180",
+      "faceBake": true,
+      "slots": 4,
+      "pictures": 3,
+      "restored": true,
+      "errors": []
+    }
+  }
+}

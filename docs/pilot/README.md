@@ -1,6 +1,6 @@
 # 显卡机试验计划 · 桜沢駅送花与双地图生成
 
-**计划已确认，尚未开工。** 本目录包含一份父规格、两份执行计划和七张原工单。A1–A2 细分为 [4 张送花子任务](../tickets/README.md#flowers)，B1–B5 细分为 [13 张生成与风格子任务](../tickets/README.md#maps)。Unity 用于制作，Three.js 用于网页，合适的现成组件优先复用。运行结果均待显卡机实测。
+**计划已执行首轮本地试制。** 本目录包含一份父规格、两份执行计划和七张原工单。A1–A2 细分为 [4 张送花子任务](../tickets/README.md#flowers)，B1–B5 细分为 [13 张生成与风格子任务](../tickets/README.md#maps)。Unity 用于制作，Three.js 用于网页，合适的现成组件优先复用。[实测记录](../evidence/README.md)覆盖断网浏览器与桌面核显，Unity 编辑器和真机另验。
 
 [父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13)　·　[规格副本](spec.md)　·　[A 线送花](flower-plan.md)　·　[B 线生成与盲评](generation-plan.md)　·　[显卡机交接清单及启动词](handoff.md)　·　[工具候选](../research/README.md)
 

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>镰仓日坂 · 画面评审</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#183938;font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1580px;margin:auto;padding:0 3% 24px}header,nav,.tabs,.transport,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{height:76px;border-bottom:1px solid #ccd6cd}header b{font-size:19px}header b:before{content:"";display:inline-block;width:9px;height:9px;background:#e96743;margin:0 10px 3px 1px;border-radius:50%}
+header output{margin-left:auto;color:#316c60;font-weight:600}nav{padding:20px 0}.tabs{margin-left:auto}
+button,select,input,textarea{font:inherit;border:1px solid #c7d5cf;background:#fff;border-radius:7px;padding:7px 11px;color:inherit}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true],.save{background:#163f3e;color:white;border-color:#163f3e}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f88464}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(296px,340px);gap:2vw}
+#screen{background:#d3e3db;border-radius:12px;position:relative;overflow:hidden;aspect-ratio:1.6;--split:50%}
+#screen .side,img,video{position:absolute;inset:0;width:100%;height:100%}
+#screen .side:nth-child(2){clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#screen:after{content:"";position:absolute;top:0;left:var(--split);height:100%;border-left:2px solid white}
+#screen:focus-within{outline:3px solid #e96743;outline-offset:2px}
+#slider{width:100%;cursor:ew-resize;opacity:0;position:absolute;inset:0;z-index:2;margin:0;touch-action:none}
+#screen b{color:white;background:#163f3ee6;position:absolute;top:12px;left:12px;padding:3px 12px;border-radius:5px}#screen b.r{left:auto;right:12px}
+#thumb{position:absolute;left:var(--split);top:50%;transform:translate(-50%,-50%);background:white;width:38px;text-align:center;border-radius:99px;padding:6px;z-index:1}
+.transport{margin-top:12px}#seek{flex:1;min-width:80px;cursor:pointer;accent-color:#206a59}
+[hidden]{display:none!important}h2{font-size:21px;margin:0 0 6px}p{color:#466460;margin:10px 0}
+aside{background:#fffffd;border:1px solid #d2dfd5;border-radius:12px;padding:18px}fieldset{padding:12px 0 0;margin:14px 0 0;border:0;border-top:1px solid #d2dfd5}
+fieldset label{display:flex;align-items:center;justify-content:space-between;font-weight:600}select{font-weight:400}
+textarea{display:block;width:100%;resize:vertical;margin:10px 0 6px;min-height:66px}small,footer,#hint{color:#57726b}
+#next{width:100%;margin-top:14px}.save{margin-left:auto}footer{margin:21px 0 12px;border-top:1px solid #c7d5cf;padding-top:17px}#code{width:148px}
+#hint{display:block}#where{font-variant-numeric:tabular-nums;font-weight:600}
+@media(max-width:930px){article{grid-template-columns:1fr}aside{padding:15px}.tabs{margin-left:0}nav{gap:5px}button{padding:6px 9px}header{height:60px}header b{font-size:16px}header small{display:none}footer .save{margin:0}}
+</style></head><body><main>
+<header><b>镰仓日坂 · 画面评审</b><small>夏日　/　1440 × 900　/　眼高 1.64 米　/　垂直视场角 56°</small><output id="progress"></output></header>
+<nav aria-label="机位"><div id="stations" class="tabs" style="margin:0"></div><div class="tabs"><button id="still">静帧</button><button id="motion">动态</button></div></nav>
+<article>
+<section>
+<div id="screen">
+<div class="side"><img alt="右侧"><video muted playsinline hidden></video></div>
+<div class="side"><img alt="左侧"><video muted playsinline hidden></video></div>
+<b>左</b><b class="r">右</b><span id="thumb">‹　›</span>
+<input type="range" id="slider" min="0" max="100" value="50" aria-label="滑动对照">
+</div>
+<div id="controls" class="transport" hidden><button id="play">播放</button><input type="range" id="seek" value="0" min="0" step="1" aria-label="按帧查看"><output id="frame"></output></div>
+<p id="where"></p>
+<p>拖动中线检查同一位置。每个机位单独分配左右顺序，同一机位的静帧与动态保持一致。动态按每秒 4 帧采样，用于比较遮挡。</p>
+<small>请给每一侧写下画面位置与判断理由。无法判断时选择「未测」并说明原因。评分仅保存在当前页面，刷新前请导出。</small>
+</section>
+<aside><h2 id="title"></h2><p id="note"></p><div id="form"></div><button id="next">下一组</button></aside>
+</article>
+<footer><label>评审代号　<input id="code" maxlength="32" placeholder="自行填写代号"></label><button id="save" class="save">导出评分 JSON</button></footer>
+<output id="hint" role="status"></output>
+<script>
+const {session,rows}=/*DATA*/;
+const $=id=>document.getElementById(id);
+const scores=rows.map(row=>({id:row.id,left:{},right:{}}));
+const videos=[...document.querySelectorAll('video')],images=[...document.images];
+let index=0,motion=false,rev=0,playing=false;
+const done=x=>x.value!==undefined&&x.reason?.trim()&&x.at;
+function progress(){
+  const n=scores.filter(s=>done(s.left)&&done(s.right)).length;
+  $('progress').textContent=n+' / 4 组已记录';
+}
+function position(){
+  const row=rows[index],frames=row.frames;
+  if(!motion)return row.pose+' · 4.60 秒';
+  const f=frames[Math.min(frames.length-1,+$('seek').value)];
+  return '第 '+f[0]+' 帧 · '+f[2].toFixed(2)+' 米 · 朝向 '+f[3].toFixed(1)+'° · '+f[1].toFixed(2)+' 秒';
+}
+function pointer(){
+  $('where').textContent=position();
+  $('frame').textContent=$('seek').value+' / '+$('seek').max;
+}
+function stop(){playing=false;rev++;videos.forEach(v=>v.pause());$('play').textContent='播放'}
+function view(dynamic){
+  stop();const row=rows[index];motion=!!(dynamic&&row.frames.length);
+  $('motion').hidden=!row.frames.length;$('controls').hidden=!motion;
+  $('still').setAttribute('aria-pressed',String(!motion));$('motion').setAttribute('aria-pressed',String(motion));
+  $('seek').max=Math.max(row.frames.length-1,0);$('seek').value=0;
+  videos.forEach((v,i)=>{
+    const path='画面/'+row.id+'-'+(i?'L':'R');
+    images[i].hidden=motion;v.hidden=!motion;
+    if(motion){v.src=path+'.mp4';v.load()}else images[i].src=path+'.webp';
+  });pointer();
+}
+function show(i){
+  index=i;view(false);$('title').textContent=rows[i].title;$('note').textContent=rows[i].note;
+  $('stations').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+  $('next').textContent=i===3?'回到第一组':'下一组';
+  for(const side of ['left','right']){
+    const s=scores[i][side];
+    $(side).value=s.value===undefined?'':s.value===null?'na':String(s.value);
+    $(side+'Text').value=s.reason||'';
+    $(side+'At').textContent=s.at||'记录时附上当前机位或帧号';
+  }
+  $('hint').textContent='';progress();
+}
+for(const [i,r] of rows.entries()){
+ const b=document.createElement('button');b.textContent='0'+(i+1)+'　'+r.name;b.onclick=()=>show(i);$('stations').append(b);
+}
+for(const side of ['left','right']){
+ const tag=side==='left'?'左侧':'右侧';
+ const field=document.createElement('fieldset');
+ field.innerHTML='<label>'+tag+'<select id="'+side+'"><option value="">请选择</option><option value="0">0　缺失</option><option value="1">1　部分成立</option><option value="2">2　成立</option><option value="na">未测</option></select></label>'+
+   '<textarea id="'+side+'Text" aria-label="'+tag+'判断依据" maxlength="700" placeholder="写下位置、观察和理由"></textarea><small id="'+side+'At"></small>';
+ $('form').append(field);
+ const record=()=>{
+  if(playing)stop();
+  const s=scores[index][side],v=$(side).value;
+  s.value=v===''?undefined:v==='na'?null:Number(v);
+  s.reason=$(side+'Text').value.trim();
+  s.at=position();$(side+'At').textContent=s.at;progress();
+ };
+ $(side).onchange=record;$(side+'Text').oninput=record;
+}
+$('slider').oninput=e=>$('screen').style.setProperty('--split',e.target.value+'%');
+$('next').onclick=()=>show((index+1)%4);
+$('still').onclick=()=>view(false);$('motion').onclick=()=>view(true);
+$('seek').oninput=e=>{stop();videos.forEach(v=>v.currentTime=+e.target.value/4);pointer()};
+$('play').onclick=async()=>{
+ if(playing){stop();return}
+ const id=++rev;playing=true;$('play').textContent='暂停';
+ try{await Promise.all(videos.map(v=>v.play()))}catch{if(id===rev){stop();$('hint').textContent='请使用可播放本地 MP4 的浏览器。'}return}
+ const tick=()=>{
+   if(id!==rev||!playing)return;
+   const [a,b]=videos;
+   $('seek').value=Math.floor(4*a.currentTime);pointer();
+   if(a.ended||b.ended){stop();return}
+   if(Math.abs(a.currentTime-b.currentTime)>.10)b.currentTime=a.currentTime;
+   requestAnimationFrame(tick);
+ };tick();
+};
+$('save').onclick=()=>{
+ const code=$('code').value.trim();
+ if(!code){$('hint').textContent='请填写评审代号。';$('code').focus();return}
+ const at=scores.findIndex(s=>!done(s.left)||!done(s.right));
+ if(at!==-1){show(at);$('hint').textContent='这组还缺评分或理由。';return}
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({session,code,scores},null,2)],{type:'application/json'}));
+ a.download='日坂评审-'+session+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ $('hint').textContent='已生成评分文件。请保留本地副本。';
+};
+show(0);
+</script></main></body></html>

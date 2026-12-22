@@ -2,7 +2,22 @@
 
 从地球飞到日本镰仓，沿日坂走向海边，在江之电道口前停下。也可以到虚构的桜沢駅，穿过商店街去站台等车。
 
-## 拉取后直接游览
+## 试制版快速开始
+
+在离线试玩包中双击 `开始.html`。先试角色着色室的「对比」和主光方向，再把「样例」中的 `kanata-passenger.vrm` 与 `walk.vrma` 依次导入。可以导出人物模板，在「坡地第三人称」重新应用。进入桜沢駅后，在右手边的原田花店柜台按 E 领取花束。
+
+从源码包或含 `tools/preview` 的分支构建时，在仓库根目录执行以下命令。实测环境为 Windows x64、PowerShell 7、Node 26 和 Chrome。首次还原四份 npm 锁文件需要联网或已有缓存。
+
+```powershell
+pwsh -File tools/preview/prepare.ps1 -Check
+Invoke-Item -LiteralPath .\dist\彼方-试制\开始.html
+```
+
+`-Offline` 只读 npm 缓存。依赖齐全时可用 `-SkipInstall`。`-Check` 逐页断网打开并校验文件清单。可选的 `-Raw` 需要 Python 3 和联网，会抓取并核对公开的日坂原始资料，更新来源报告并增加实测资料页。普通构建只使用随附快照。Unity 编辑器需要[独立验证](generation/unity/KanataGenerator/README.md)。
+
+[离线包与匿名评审](tools/preview/README.md) · [人物模板用法](examples/character-style/README.md) · [单文件接入](examples/character-style/PORTABLE.md) · [开源着色器比较](docs/research/character-shaders.md) · [49 张工单的试制结果](docs/evidence/README.md) · [地图生成与评审](generation/README.md) · [日坂漫游](production/README.md)
+
+## 两份原始离线参照
 
 在本地检出 `main`，双击下表中的 HTML，用支持 WebGL 2 的浏览器打开。两份文件均可离线运行，无需安装 Unity、Node.js 或启动服务。按 G 看导览，拖动环视，按 H 隐藏操作界面。
 
@@ -11,7 +26,7 @@
 | 桜沢駅 · 樱花车站 | [Sakurazawa.html](examples/baselines/Sakurazawa.html) | [WASD 自由步行，走进花店和和菓子店](examples/sakura/) |
 | 镰仓 · 日坂手调版 | [Kanata-Kamakura.html](examples/baselines/Kanata-Kamakura.html) | [W / S 沿坡行走，J 换季，T 看电车](examples/kamakura/) |
 
-两份样片是[显卡机双线试验](docs/pilot/README.md)的起点。[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 下七张工单已细分为 17 张子任务。送花任务和 Unity 双地图生成仍待实施。转移到另一台机器前可查看[交接清单与文件摘要](docs/pilot/handoff.md)。
+两份样片是[显卡机双线试验](docs/pilot/README.md)的起点。[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 下七张工单已细分为 17 张子任务。送花双结局、网页双地图与图像对照可从试制版打开。Unity 场景重开及导出需在安装编辑器的机器上复测。转移到另一台机器前可查看[交接清单与文件摘要](docs/pilot/handoff.md)。
 
 ## 从工单开始
 

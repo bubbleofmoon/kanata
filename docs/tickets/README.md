@@ -1,6 +1,6 @@
 # 彼方 · 工单索引
 
-保留原有的两份规格和 13 张工单，细分为 **31 张可单独验收的子任务**。另有 **18 张后续候选**。此处同步截至 2026-12-22 的工单正文、直接前置和标签。进度以 [GitHub Issues](https://github.com/bubbleofmoon/kanata/issues) 为准。尚未启动开发。
+保留原有的两份规格和 13 张工单，细分为 **31 张可单独验收的子任务**。另有 **18 张后续候选**。此处同步截至 2026-12-22 的工单正文、直接前置和标签。进度以 [GitHub Issues](https://github.com/bubbleofmoon/kanata/issues) 为准。[本地试制记录](../evidence/README.md)另列 49 张执行项的实际证据、替代输入和待验内容。
 
 [地图转换与自动套用风格](#maps) · [送花委托](#flowers) · [日坂正式版](#production) · [后续候选](#candidates) · [ADR、用户故事与验收对照](coverage.md)
 

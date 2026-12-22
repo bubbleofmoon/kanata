@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>镰仓日坂 · 同机位对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b3939;background:#f6f6f0;font:14px/1.6 'Segoe UI','Microsoft YaHei',sans-serif}
+main{max-width:1220px;margin:auto;padding:0 24px 28px}
+header,.row,nav,.versions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{min-height:64px;border-bottom:1px solid #cdd8d4;gap:25px}
+header a{color:#18675c;text-decoration:none}header b{font-size:18px}
+header small{margin-left:auto;color:#5a726c}
+.row{margin:21px 0 14px;justify-content:space-between}
+button,select{font:inherit;padding:6px 13px;border-radius:7px;cursor:pointer;color:inherit;border:1px solid #ccd7ce;background:#fff}
+button[aria-selected=true],button:hover{background:#214644;color:#fff;border-color:#214644}
+.versions select{font-size:13px;max-width:132px}
+#stage{border-radius:13px;overflow:hidden;position:relative;width:min(100%,114vh);margin:auto;background:#daebe5;aspect-ratio:1.6;--x:50%;isolation:isolate}
+.layer,.layer img,.layer video{width:100%;height:100%;position:absolute;inset:0;display:block}
+#left{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+#stage:after{content:'';position:absolute;left:var(--x);width:2px;top:0;bottom:0;background:white}
+input{accent-color:#176962;cursor:pointer}#slider{opacity:0;inset:0;margin:0;position:absolute;width:100%;height:100%;z-index:4;cursor:ew-resize;touch-action:none}
+#stage:focus-within{outline:2px solid #ee7856;outline-offset:4px}
+#handle{position:absolute;left:var(--x);top:50%;transform:translate(-50%,-50%);background:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;z-index:2;font-size:18px;box-shadow:0 1px 7px #10282b33}
+#labels{position:absolute;inset:14px 14px auto;display:flex;justify-content:space-between;z-index:3;pointer-events:none}
+#labels span{color:white;background:#193839e0;padding:4px 11px;border-radius:5px}
+#player{display:flex;align-items:center;gap:15px;width:min(100%,114vh);margin:12px auto}#player input{flex:1}
+#player[hidden],.layer [hidden]{display:none}
+p{color:#476060;margin:15px auto 5px;width:min(100%,114vh)}
+#state{font-weight:600;color:#193b3c}
+@media(max-width:700px){main{padding:0 12px 20px}header{gap:12px}header small{display:none}.row{margin:14px 0}.row button{padding:5px 8px}.versions select{max-width:124px}#labels{inset:6px 6px auto}#labels span{font-size:11px}}
+</style></head><body><main>
+<header><a href="开始.html">← 返回试玩</a><b>镰仓日坂 · 同机位对照</b><small>1440 × 900　/　眼高 1.64 m　/　垂直视场角 56°</small></header>
+<div class="row"><nav id="nav"></nav><div class="versions">
+<select id="a" aria-label="左侧画面"></select><span>与</span><select id="b" aria-label="右侧画面"></select>
+</div></div>
+<div id="stage">
+  <div class="layer" id="right"><img alt="右侧画面"><video muted playsinline hidden></video></div>
+  <div class="layer" id="left"><img alt="左侧画面"><video muted playsinline hidden></video></div>
+  <div id="labels"><span></span><span></span></div><b id="handle">‹　›</b>
+  <input id="slider" type="range" min="0" max="100" value="50" aria-label="左右画面分界">
+</div>
+<div id="player" hidden><button id="play">播放</button><input id="seek" type="range" min="0" max="1" step=".01" value="0" aria-label="播放进度"><output id="time"></output></div>
+<p id="state"></p><p>拖动中线检查同一处地物，或选两种不同版本。画面来自断网 Chrome 的实拍，动态对照按固定时刻采样，仅用于比对。此处已显示版本名，不能作为独立盲评成绩。</p>
+<script>
+const $=id=>document.getElementById(id), videos=[document.querySelector('#left video'),document.querySelector('#right video')];
+const sets={reference:'手调参照',auto:'自动初稿',repaired:'单窗校正'};
+const views={hill:['坡顶','0 米 · 朝向 175°'],middle:['坡中','58 米 · 朝向 175°'],reverse:['回望','58 米 · 朝向 355°'],end:['道口','92.546 米 · 朝向 175°'],walk:['近景往返','53 至 63 米，转头后原路返回'],train:['列车通过','终点固定视角，模拟时间 4.6 至 21 秒']};
+let station='middle', revision=0,playing=false;
+for(const [v,[label]] of Object.entries(views)){
+ const btn=document.createElement('button');btn.textContent=label;btn.dataset.id=v;btn.onclick=()=>{station=v;refresh()};$('nav').append(btn);
+}
+for(const id of ['a','b']){
+ for (const [k,v] of Object.entries(sets))$(id).add(new Option(v,k));
+ $(id).onchange=()=>{const other=$(id==='a'?'b':'a');if(other.value===$(id).value)other.selectedIndex=($(id).selectedIndex+1)%3;refresh()};
+}
+$('b').value='auto';
+function stop(){playing=false;for(const v of videos)v.pause();$('play').textContent='播放'}
+function refresh(){
+ const video=['walk','train'].includes(station);revision++;stop();
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.id===station)));
+ $('state').textContent=views[station][1]+(video?' · 4 帧/秒对照样本':' · 夏日 4.6 秒');
+ $('player').hidden=!video;$('seek').value=0;$('time').value='0.00 s';
+ ['left','right'].forEach((id,i)=>{
+  const key=$(i?'b':'a').value;
+  const img=$(id).querySelector('img');img.hidden=video;videos[i].hidden=!video;
+  $('labels').children[i].textContent=sets[key];
+  if(video){videos[i].src='对照/'+key+'-'+station+'.mp4';videos[i].load()}
+  else img.src='对照/'+key+'-'+station+'.webp';
+ });
+}
+$('slider').oninput=e=>$('stage').style.setProperty('--x',e.target.value+'%');
+$('seek').oninput=e=>{stop();for(const v of videos)if(Number.isFinite(v.duration))v.currentTime=e.target.value*v.duration;$('time').value=videos[0].currentTime.toFixed(2)+' s'};
+$('play').onclick=async()=>{
+ if(playing){stop();return}
+ const n=revision;playing=true;$('play').textContent='暂停';
+ try{await Promise.all(videos.map(v=>v.play()))}catch{if(n===revision){stop();$('state').textContent='当前浏览器不能播放此视频，请用 Chrome 或 Edge 打开。'}return}
+ const sync=()=>{
+   if(!playing||n!==revision)return;
+   const [a,b]=videos;
+   if(a.ended||b.ended){stop();return}
+   if(Math.abs(a.currentTime-b.currentTime)>.12)b.currentTime=a.currentTime;
+   if(a.duration)$('seek').value=a.currentTime/a.duration;
+   $('time').value=a.currentTime.toFixed(2)+' s';requestAnimationFrame(sync);
+ };sync();
+};
+refresh();
+</script></main></body></html>
