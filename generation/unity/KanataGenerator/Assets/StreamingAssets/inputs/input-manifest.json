@@ -1,0 +1,92 @@
+{
+  "files": {
+    "config/corrections/kamakura.b3b.json": {
+      "bytes": 1201,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "dd161d61ae30e7e424808eef401196ce11ad1ee13ea36afe99fb45afa41864bd",
+      "source": "generation/corrections/kamakura.b3b.json"
+    },
+    "config/corrections/kamakura.b5b.json": {
+      "bytes": 1304,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "3358049096a3f96058b9e7958dd135c78a2c88098a1d23bb575a7ca6504ae923",
+      "source": "generation/corrections/kamakura.b5b.json"
+    },
+    "config/design/drawn.free.json": {
+      "bytes": 1934,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "fa48219e54d8835a3732fd3a8920030c18950b758a13fc6539f336cfc3e1e1b0",
+      "source": "generation/design/drawn.free.json"
+    },
+    "config/design/kamakura.free.json": {
+      "bytes": 2703,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "67dafba84bbffd5c5572651827ee10fa1fbaf31b0674380a03de441a35a2a59d",
+      "source": "generation/design/kamakura.free.json"
+    },
+    "config/freeze.json": {
+      "bytes": 3224,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "e5274c2cc43e0c145236b4b975048bee291e7f5711acbc54db7c3059589a81f7",
+      "source": "generation/config/freeze.json"
+    },
+    "config/inputs.json": {
+      "bytes": 3931,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "27758908925e836010c3d330e65d94a5e14c66757701cc8d48b3b24bebf44a73",
+      "source": "generation/config/inputs.json"
+    },
+    "config/rules.json": {
+      "bytes": 2023,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "2e7833879ad391b91e1401a27ba507207e76a1fd901bb8e78f1b9832d66b936d",
+      "source": "generation/templates/dressing/rules.json"
+    },
+    "config/toon.json": {
+      "bytes": 2495,
+      "role": "Unity 离线配置/模板/校正副本",
+      "sha256": "0de633e296c553d97b02ce4734921054f96cb6891087196a5bbc71410f5fbe0c",
+      "source": "generation/templates/style/toon.json"
+    },
+    "drawn-map.json": {
+      "bytes": 18485,
+      "license": "PolyForm Noncommercial 1.0.0（项目原创）",
+      "role": "Tiled 1.10 对象层：地形范围、道路、支路、行走路径、建筑与视点",
+      "sha256": "73575c00050170c100105df7d85a696df5a6110b469d9019c4286c3ab9adb709",
+      "source": "generation/input/drawn-map.json"
+    },
+    "drawn-map.notes.json": {
+      "bytes": 3149,
+      "license": "PolyForm Noncommercial 1.0.0（项目原创）",
+      "role": "作者登记：比例、原点、两处标高、视角、预期房屋数、支路连接与假设",
+      "sha256": "f061a2b14e563764c36462a4caf1342490cadfee3385b7408460f3e6e6509600",
+      "source": "generation/input/drawn-map.notes.json"
+    },
+    "kamakura/kamakura.json": {
+      "attribution": "© OpenStreetMap contributors",
+      "bytes": 16133,
+      "license": "ODbL 1.0",
+      "role": "道路、轨道、海岸折线与路线/视点",
+      "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "source": "examples/kamakura/data/kamakura.json"
+    },
+    "kamakura/plateau.json": {
+      "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+      "bytes": 16024,
+      "license": "PDL 1.0 / CC BY 4.0 兼容",
+      "role": "71 栋 LOD1 建筑轮廓、底高与总高",
+      "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "source": "examples/kamakura/data/plateau.json"
+    },
+    "kamakura/terrain.json": {
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）",
+      "bytes": 56518,
+      "license": "CC BY 4.0",
+      "role": "2 米地面格网，分米整数值",
+      "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "source": "examples/kamakura/data/terrain.json"
+    }
+  },
+  "note": "由 generation 同步的只读输入副本；Unity 工程从 StreamingAssets/inputs 读取。原始文件及哈希记录在 config/inputs.json。",
+  "schema": "kanata.unity-input-manifest/1"
+}

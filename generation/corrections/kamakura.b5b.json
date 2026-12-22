@@ -1,0 +1,34 @@
+{
+  "schema": "kanata.corrections/1",
+  "mapId": "kamakura",
+  "round": "b5b",
+  "note": "单处手修副本记录；针对静态几何检查提出的近景窗框层次候选缺口。画面收益须在显卡机复拍确认，本机浏览器被沙箱阻断未看画面、未做独立评审。",
+  "corrections": [
+    {
+      "id": "corr-b5b-window-e13-f1-s1",
+      "target": {
+        "buildingId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "edgeId": "e13-d40106fe",
+        "moduleId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499/e13-d40106fe/f1/s1",
+        "part": "facade-module/window"
+      },
+      "original": {
+        "kind": "window",
+        "width": 1.4986,
+        "height": 1.4,
+        "params": { "frameDepth": 0.14, "frameBar": 0.12, "awning": false }
+      },
+      "new": {
+        "kind": "window",
+        "widthScale": 1.08,
+        "frameDepth": 0.3,
+        "frameBar": 0.15,
+        "awning": true
+      },
+      "reason": "候选缺口：默认窗框仅出挑 0.14 米，近景遮挡层次偏弱。只改这一扇窗，记录前后值与影响范围；是否改善画面未在本机验证。",
+      "author": "B 线执行者自检记录",
+      "createdAt": "2026-12-20",
+      "appliesOnlyTo": "副本；不进入 B5a 干净初稿或 B4c 封存初稿"
+    }
+  ]
+}

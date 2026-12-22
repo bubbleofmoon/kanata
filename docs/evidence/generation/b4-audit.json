@@ -1,0 +1,2402 @@
+{
+  "ticket": "B4",
+  "generatedAt": "2026-12-22T12:37:50.363Z",
+  "checks": {
+    "b4a": {
+      "maps": {
+        "kamakura": {
+          "objects": 1293,
+          "primitivesByCategory": {
+            "roof": 71,
+            "wall": 71,
+            "coast": 1,
+            "glass": 1132,
+            "trim": 1159,
+            "stone": 31,
+            "door": 25,
+            "terrain": 1,
+            "markerEast": 1,
+            "markerElevation": 1,
+            "markerOrigin": 1,
+            "markerSouth": 1,
+            "rail": 4,
+            "railBed": 4,
+            "roadAsphalt": 51,
+            "roadRoute": 1,
+            "roadShoulder": 1,
+            "sea": 1
+          },
+          "missingAttributes": {
+            "normal": 0,
+            "uv": 0,
+            "color": 0
+          },
+          "baseVsStyledGeometryMismatch": 0,
+          "baseVsStyledColorChangedParts": 1293,
+          "materials": [
+            {
+              "name": "coast",
+              "category": "coast",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "door",
+              "category": "door",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "glass",
+              "category": "glass",
+              "alphaMode": "BLEND",
+              "alpha": 0.42,
+              "roughness": 0.18,
+              "metallic": 0,
+              "textureIndex": null
+            },
+            {
+              "name": "markerEast",
+              "category": "markerEast",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "markerElevation",
+              "category": "markerElevation",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "markerOrigin",
+              "category": "markerOrigin",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "markerSouth",
+              "category": "markerSouth",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "rail",
+              "category": "rail",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.45,
+              "metallic": 0.35,
+              "textureIndex": 0
+            },
+            {
+              "name": "railBed",
+              "category": "railBed",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roadAsphalt",
+              "category": "roadAsphalt",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roadRoute",
+              "category": "roadRoute",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roadShoulder",
+              "category": "roadShoulder",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roof",
+              "category": "roof",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "sea",
+              "category": "sea",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.25,
+              "metallic": 0,
+              "textureIndex": null
+            },
+            {
+              "name": "stone",
+              "category": "stone",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "terrain",
+              "category": "terrain",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "trim",
+              "category": "trim",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "wall",
+              "category": "wall",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            }
+          ],
+          "texturedMaterials": [
+            "coast",
+            "door",
+            "markerEast",
+            "markerElevation",
+            "markerOrigin",
+            "markerSouth",
+            "rail",
+            "railBed",
+            "roadAsphalt",
+            "roadRoute",
+            "roadShoulder",
+            "roof",
+            "stone",
+            "terrain",
+            "trim",
+            "wall"
+          ],
+          "glassPrimitiveCount": 1132,
+          "localTexture": {
+            "embedded": 1,
+            "mimeType": "image/png",
+            "bytes": 3976,
+            "sha256": "ffe310e6712dcb36f811825d77c5cffcf6a7ceb1c0b058c38543b979a54d365d",
+            "externalUri": 0,
+            "sceneLocalTexture": {
+              "name": "kanata_local_grain",
+              "bytes": 3976,
+              "sha256": "ffe310e6712dcb36f811825d77c5cffcf6a7ceb1c0b058c38543b979a54d365d",
+              "source": "project-original procedural 64x64 PNG"
+            }
+          },
+          "colorTemplateMismatch": 0,
+          "privateParamsSeparated": {
+            "ink": {
+              "outline": true,
+              "outlineWidth": 0.035,
+              "outlineColor": "#2f3a46",
+              "outlineTargets": [
+                "buildingShell",
+                "buildingRoof",
+                "coast",
+                "rail"
+              ],
+              "note": "私有描线参数：不与标准 GLB 材质混写，存于 scene.json 并由网页绑定。"
+            },
+            "fog": {
+              "color": "#b8d7e8",
+              "density": 0.0028,
+              "note": "私有雾效参数，网页着色读取；标准材质查看器可忽略。"
+            },
+            "shading": {
+              "bands": 4,
+              "sunDir": [
+                -0.64,
+                1.08,
+                0.47
+              ],
+              "lightColor": "#fff4e2",
+              "ambientColor": "#6d7ea8",
+              "ambientStrength": 0.45,
+              "rimStrength": 0.12
+            }
+          },
+          "warnings": [],
+          "exportWarnings": [],
+          "unityExport": "未验证：本机无 Unity 编辑器；GLB 为 Node 独立验证件，已明确标注非 Unity 生成。",
+          "browserReadback": "静态检查不判断浏览器行为，见 browser-suite.json"
+        },
+        "drawn": {
+          "objects": 72,
+          "primitivesByCategory": {
+            "roof": 6,
+            "wall": 6,
+            "stone": 3,
+            "trim": 58,
+            "glass": 57,
+            "door": 6,
+            "terrain": 1,
+            "markerEast": 1,
+            "markerElevation": 1,
+            "markerOrigin": 1,
+            "markerSouth": 1,
+            "roadAsphalt": 2,
+            "roadRoute": 1,
+            "roadShoulder": 1
+          },
+          "missingAttributes": {
+            "normal": 0,
+            "uv": 0,
+            "color": 0
+          },
+          "baseVsStyledGeometryMismatch": 0,
+          "baseVsStyledColorChangedParts": 72,
+          "materials": [
+            {
+              "name": "coast",
+              "category": "coast",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "door",
+              "category": "door",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "glass",
+              "category": "glass",
+              "alphaMode": "BLEND",
+              "alpha": 0.42,
+              "roughness": 0.18,
+              "metallic": 0,
+              "textureIndex": null
+            },
+            {
+              "name": "markerEast",
+              "category": "markerEast",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "markerElevation",
+              "category": "markerElevation",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "markerOrigin",
+              "category": "markerOrigin",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "markerSouth",
+              "category": "markerSouth",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "rail",
+              "category": "rail",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.45,
+              "metallic": 0.35,
+              "textureIndex": 0
+            },
+            {
+              "name": "railBed",
+              "category": "railBed",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roadAsphalt",
+              "category": "roadAsphalt",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roadRoute",
+              "category": "roadRoute",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roadShoulder",
+              "category": "roadShoulder",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "roof",
+              "category": "roof",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "sea",
+              "category": "sea",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.25,
+              "metallic": 0,
+              "textureIndex": null
+            },
+            {
+              "name": "stone",
+              "category": "stone",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "terrain",
+              "category": "terrain",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "trim",
+              "category": "trim",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            },
+            {
+              "name": "wall",
+              "category": "wall",
+              "alphaMode": "OPAQUE",
+              "alpha": 1,
+              "roughness": 0.86,
+              "metallic": 0,
+              "textureIndex": 0
+            }
+          ],
+          "texturedMaterials": [
+            "coast",
+            "door",
+            "markerEast",
+            "markerElevation",
+            "markerOrigin",
+            "markerSouth",
+            "rail",
+            "railBed",
+            "roadAsphalt",
+            "roadRoute",
+            "roadShoulder",
+            "roof",
+            "stone",
+            "terrain",
+            "trim",
+            "wall"
+          ],
+          "glassPrimitiveCount": 57,
+          "localTexture": {
+            "embedded": 1,
+            "mimeType": "image/png",
+            "bytes": 3976,
+            "sha256": "ffe310e6712dcb36f811825d77c5cffcf6a7ceb1c0b058c38543b979a54d365d",
+            "externalUri": 0,
+            "sceneLocalTexture": {
+              "name": "kanata_local_grain",
+              "bytes": 3976,
+              "sha256": "ffe310e6712dcb36f811825d77c5cffcf6a7ceb1c0b058c38543b979a54d365d",
+              "source": "project-original procedural 64x64 PNG"
+            }
+          },
+          "colorTemplateMismatch": 0,
+          "privateParamsSeparated": {
+            "ink": {
+              "outline": true,
+              "outlineWidth": 0.035,
+              "outlineColor": "#2f3a46",
+              "outlineTargets": [
+                "buildingShell",
+                "buildingRoof",
+                "coast",
+                "rail"
+              ],
+              "note": "私有描线参数：不与标准 GLB 材质混写，存于 scene.json 并由网页绑定。"
+            },
+            "fog": {
+              "color": "#b8d7e8",
+              "density": 0.0028,
+              "note": "私有雾效参数，网页着色读取；标准材质查看器可忽略。"
+            },
+            "shading": {
+              "bands": 4,
+              "sunDir": [
+                -0.64,
+                1.08,
+                0.47
+              ],
+              "lightColor": "#fff4e2",
+              "ambientColor": "#6d7ea8",
+              "ambientStrength": 0.45,
+              "rimStrength": 0.12
+            }
+          },
+          "warnings": [],
+          "exportWarnings": [],
+          "unityExport": "未验证：本机无 Unity 编辑器；GLB 为 Node 独立验证件，已明确标注非 Unity 生成。",
+          "browserReadback": "静态检查不判断浏览器行为，见 browser-suite.json"
+        }
+      },
+      "threeLoaderNodeReadback": {
+        "ok": true,
+        "threeVersion": "180",
+        "meshes": 2557,
+        "vertices": 103523,
+        "withColor": 2557,
+        "withNormal": 2557,
+        "withUv": 2557,
+        "texturedMaterials": 1424,
+        "transparentMaterials": 1132,
+        "nodeCount": 3794,
+        "sampleNodeNames": [
+          "kamakura",
+          "KANATA_ROOT",
+          "buildingbldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "buildingbldg_02c68924-9429-4939-ab7f-676971c24e81_1",
+          "buildingbldg_02c68924-9429-4939-ab7f-676971c24e81_2",
+          "buildingbldg_068d8fef-557c-418d-88d2-e1e67b2a10da",
+          "buildingbldg_068d8fef-557c-418d-88d2-e1e67b2a10da_1",
+          "buildingbldg_068d8fef-557c-418d-88d2-e1e67b2a10da_2",
+          "buildingbldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125",
+          "buildingbldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125_1"
+        ]
+      },
+      "correctionUnderStyles": {
+        "targetModuleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+        "nodeName": "facade:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+        "correctionId": "corr-b3b-sample-window-e12-f0-s1",
+        "baseGeometryHash": "d9403cacb3c789a8d881019b07c91e5b753d9acae4f17834796c7297f068f204",
+        "styledGeometryHash": "d9403cacb3c789a8d881019b07c91e5b753d9acae4f17834796c7297f068f204",
+        "cleanGeometryHash": "469e9f66b58d6b0f110c68618021ddbfd8262eedd502c011f51d306f467ae18e",
+        "traceableInBaseAndStyled": true,
+        "unrelatedObjectsUnchanged": true,
+        "undoRestoresClean": true,
+        "browserVisual": "静态检查不判断浏览器行为，见 browser-suite.json"
+      },
+      "fallbackCopy": {
+        "path": "dist/fallback/kamakura/index.html",
+        "templateMissing": true,
+        "textureMissing": true,
+        "embeddedStandardGlb": true,
+        "expectedBehavior": "viewer 捕获模板校验失败，退回 GLB 原始标准 PBR 材质并显示提示",
+        "browserResult": "静态检查不判断浏览器行为，见 browser-suite.json",
+        "retest": "显卡机打开 dist/fallback/kamakura/index.html?test，检查 window.demo.info().fallback===true、style===\"standard\" 且画面可辨。"
+      }
+    },
+    "b4b": {
+      "maps": {
+        "kamakura": {
+          "plans": {
+            "restoration-spring": {
+              "itemCount": 0,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear"
+                ]
+              },
+              "exclusions": [
+                "还原模式不补充无证据的海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "restore-no-vegetation-evidence",
+                  "decision": "empty",
+                  "reason": "输入没有植被证据，还原模式留空，不自动种树"
+                }
+              ],
+              "rejected": [],
+              "items": [],
+              "optionalItems": []
+            },
+            "restoration-summer": {
+              "itemCount": 0,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear"
+                ]
+              },
+              "exclusions": [
+                "还原模式不补充无证据的海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "restore-no-vegetation-evidence",
+                  "decision": "empty",
+                  "reason": "输入没有植被证据，还原模式留空，不自动种树"
+                }
+              ],
+              "rejected": [],
+              "items": [],
+              "optionalItems": []
+            },
+            "free-spring": {
+              "itemCount": 12,
+              "optionalCount": 1,
+              "weather": {
+                "mode": "breeze",
+                "options": [
+                  "breeze",
+                  "mist"
+                ]
+              },
+              "exclusions": [
+                "自由演绎只出现设计文件列出的条目；不自动补海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-01",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-02",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-03",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-04",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-05",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-06",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-01",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-02",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-03",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-04",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-05",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-06",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-not-auto-fill",
+                  "decision": "enforced",
+                  "reason": "未列入设计文件的物件不会自动生成"
+                }
+              ],
+              "rejected": [],
+              "items": [
+                {
+                  "id": "kamakura-cherry-01",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    -1.0828852106052764,
+                    21.186598143953105,
+                    -93.04678281062922
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "kamakura-cherry-02",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    -9.455627493398556,
+                    21.724088331791528,
+                    -80.52850870171447
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "kamakura-cherry-03",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    0.728978029388144,
+                    20.347395159156616,
+                    -68.50077506929378
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "kamakura-cherry-04",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    -6.736885976211047,
+                    16.765358237129533,
+                    -53.31819048530749
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "kamakura-cherry-05",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    4.867460266320383,
+                    14.809954623975262,
+                    -43.552723133858514
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "kamakura-cherry-06",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    -3.9702529922392276,
+                    13.06969271707436,
+                    -27.711800674624026
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "kamakura-hydrangea-01",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -8.831734047308894,
+                    20.457251659867318,
+                    -88.57964259501959
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-hydrangea-02",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -1.372982818053054,
+                    19.234468164776775,
+                    -75.99961755132136
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-hydrangea-03",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -6.519624601928314,
+                    16.862814388202764,
+                    -60.416978937941124
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-hydrangea-04",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    2.0774853901652315,
+                    15.35332937477269,
+                    -49.504156214931044
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-hydrangea-05",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -3.369242400444988,
+                    14.075872218923006,
+                    -36.800188115119234
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-hydrangea-06",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    4.615785387432503,
+                    12.314574269993626,
+                    -21.444429220592916
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                }
+              ],
+              "optionalItems": [
+                {
+                  "id": "kamakura-prop-sign-01",
+                  "kind": "sign",
+                  "label": "下坡方向牌",
+                  "position": [
+                    3.756957220509313,
+                    13.541532785769196,
+                    -33.41532785769194
+                  ],
+                  "enabledByDefault": true,
+                  "ruleId": "free-design-optional",
+                  "reason": "设计文件明确列出的可选陈设/招牌，可独立撤销"
+                }
+              ]
+            },
+            "free-summer": {
+              "itemCount": 12,
+              "optionalCount": 1,
+              "weather": {
+                "mode": "breeze",
+                "options": [
+                  "breeze",
+                  "mist"
+                ]
+              },
+              "exclusions": [
+                "自由演绎只出现设计文件列出的条目；不自动补海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-01",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-02",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-03",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-04",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-05",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-cherry-06",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-01",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-02",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-03",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-04",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-05",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "kamakura-hydrangea-06",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "kamakura-free-v1"
+                },
+                {
+                  "rule": "free-not-auto-fill",
+                  "decision": "enforced",
+                  "reason": "未列入设计文件的物件不会自动生成"
+                }
+              ],
+              "rejected": [],
+              "items": [
+                {
+                  "id": "kamakura-cherry-01",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -1.0828852106052764,
+                    21.186598143953105,
+                    -93.04678281062922
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-cherry-02",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -9.455627493398556,
+                    21.724088331791528,
+                    -80.52850870171447
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-cherry-03",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    0.728978029388144,
+                    20.347395159156616,
+                    -68.50077506929378
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-cherry-04",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -6.736885976211047,
+                    16.765358237129533,
+                    -53.31819048530749
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-cherry-05",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    4.867460266320383,
+                    14.809954623975262,
+                    -43.552723133858514
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-cherry-06",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -3.9702529922392276,
+                    13.06969271707436,
+                    -27.711800674624026
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "kamakura-hydrangea-01",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    -8.831734047308894,
+                    20.457251659867318,
+                    -88.57964259501959
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "kamakura-hydrangea-02",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    -1.372982818053054,
+                    19.234468164776775,
+                    -75.99961755132136
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "kamakura-hydrangea-03",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    -6.519624601928314,
+                    16.862814388202764,
+                    -60.416978937941124
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "kamakura-hydrangea-04",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    2.0774853901652315,
+                    15.35332937477269,
+                    -49.504156214931044
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "kamakura-hydrangea-05",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    -3.369242400444988,
+                    14.075872218923006,
+                    -36.800188115119234
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "kamakura-hydrangea-06",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    4.615785387432503,
+                    12.314574269993626,
+                    -21.444429220592916
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                }
+              ],
+              "optionalItems": [
+                {
+                  "id": "kamakura-prop-sign-01",
+                  "kind": "sign",
+                  "label": "下坡方向牌",
+                  "position": [
+                    3.756957220509313,
+                    13.541532785769196,
+                    -33.41532785769194
+                  ],
+                  "enabledByDefault": true,
+                  "ruleId": "free-design-optional",
+                  "reason": "设计文件明确列出的可选陈设/招牌，可独立撤销"
+                }
+              ]
+            }
+          },
+          "baseEvidence": {
+            "coastCount": 1,
+            "railCount": 4,
+            "vegetationCount": 0,
+            "knownUses": 0,
+            "designId": "kamakura-free-v1"
+          },
+          "noAutoDecoration": {
+            "inlandHasNoSeaRailSignsTask": "n/a",
+            "restorationLeavesEmptyWithoutEvidence": true
+          },
+          "viewerToggleCodePresent": true,
+          "browserCombos": "静态检查不判断浏览器行为，见 browser-suite.json"
+        },
+        "drawn": {
+          "plans": {
+            "restoration-spring": {
+              "itemCount": 0,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear"
+                ]
+              },
+              "exclusions": [
+                "还原模式不补充无证据的海、道口、铁路、店招、学校或送花任务",
+                "输入无海岸证据：不生成海面",
+                "输入无铁路证据：不生成铁路、道口或电车"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "restore-no-vegetation-evidence",
+                  "decision": "empty",
+                  "reason": "输入没有植被证据，还原模式留空，不自动种树"
+                }
+              ],
+              "rejected": [],
+              "items": [],
+              "optionalItems": []
+            },
+            "restoration-summer": {
+              "itemCount": 0,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear"
+                ]
+              },
+              "exclusions": [
+                "还原模式不补充无证据的海、道口、铁路、店招、学校或送花任务",
+                "输入无海岸证据：不生成海面",
+                "输入无铁路证据：不生成铁路、道口或电车"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "restore-no-vegetation-evidence",
+                  "decision": "empty",
+                  "reason": "输入没有植被证据，还原模式留空，不自动种树"
+                }
+              ],
+              "rejected": [],
+              "items": [],
+              "optionalItems": []
+            },
+            "free-spring": {
+              "itemCount": 8,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear",
+                  "mist"
+                ]
+              },
+              "exclusions": [
+                "自由演绎只出现设计文件列出的条目；不自动补海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-01",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-02",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-03",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-04",
+                  "decision": "bloom",
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-01",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-02",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-03",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-04",
+                  "decision": "foliage",
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-not-auto-fill",
+                  "decision": "enforced",
+                  "reason": "未列入设计文件的物件不会自动生成"
+                }
+              ],
+              "rejected": [],
+              "items": [
+                {
+                  "id": "drawn-cherry-01",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    -39.33126126339048,
+                    22.524677926283143,
+                    -51.69205757098552
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "drawn-cherry-02",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    -0.8736828049936443,
+                    21.071978364447542,
+                    -31.9768492317881
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "drawn-cherry-03",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    44.82412192817871,
+                    19.015711376967495,
+                    -4.070368687416016
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "drawn-cherry-04",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": true,
+                  "bloomShadow": true,
+                  "position": [
+                    0.3023542102580352,
+                    19.206991649332195,
+                    -6.666315240936963
+                  ],
+                  "reason": "设计指定 cherry，花期 spring 与当前 spring 相符"
+                },
+                {
+                  "id": "drawn-hydrangea-01",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -23.903638292211234,
+                    21.62052327286775,
+                    -39.42138727463379
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "drawn-hydrangea-02",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    20.530470951289395,
+                    21.188441988329988,
+                    -33.5574269844784
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "drawn-hydrangea-03",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    28.292917375974156,
+                    19.58230483473664,
+                    -11.75985132856869
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                },
+                {
+                  "id": "drawn-hydrangea-04",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -20.697871269592945,
+                    17.554595166764713,
+                    15.759065593907469
+                  ],
+                  "reason": "设计指定 hydrangea，当前 spring 非花期 summer，只保留叶冠"
+                }
+              ],
+              "optionalItems": []
+            },
+            "free-summer": {
+              "itemCount": 8,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear",
+                  "mist"
+                ]
+              },
+              "exclusions": [
+                "自由演绎只出现设计文件列出的条目；不自动补海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-01",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-02",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-03",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-cherry-04",
+                  "decision": "foliage",
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-01",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-02",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-03",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-design-specified",
+                  "itemId": "drawn-hydrangea-04",
+                  "decision": "bloom",
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符",
+                  "evidence": "drawn-inland-free-v1"
+                },
+                {
+                  "rule": "free-not-auto-fill",
+                  "decision": "enforced",
+                  "reason": "未列入设计文件的物件不会自动生成"
+                }
+              ],
+              "rejected": [],
+              "items": [
+                {
+                  "id": "drawn-cherry-01",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -39.33126126339048,
+                    22.524677926283143,
+                    -51.69205757098552
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "drawn-cherry-02",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -0.8736828049936443,
+                    21.071978364447542,
+                    -31.9768492317881
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "drawn-cherry-03",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    44.82412192817871,
+                    19.015711376967495,
+                    -4.070368687416016
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "drawn-cherry-04",
+                  "kind": "tree",
+                  "species": "cherry",
+                  "state": "foliage",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "spring",
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    0.3023542102580352,
+                    19.206991649332195,
+                    -6.666315240936963
+                  ],
+                  "reason": "设计指定 cherry，当前 summer 非花期 spring，只保留叶冠"
+                },
+                {
+                  "id": "drawn-hydrangea-01",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    -23.903638292211234,
+                    21.62052327286775,
+                    -39.42138727463379
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "drawn-hydrangea-02",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    20.530470951289395,
+                    21.188441988329988,
+                    -33.5574269844784
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "drawn-hydrangea-03",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    28.292917375974156,
+                    19.58230483473664,
+                    -11.75985132856869
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                },
+                {
+                  "id": "drawn-hydrangea-04",
+                  "kind": "shrub",
+                  "species": "hydrangea",
+                  "state": "bloom",
+                  "source": "design-specified",
+                  "ruleId": "free-design-specified",
+                  "knownSpecies": true,
+                  "bloomSeason": "summer",
+                  "petals": false,
+                  "bloomShadow": true,
+                  "position": [
+                    -20.697871269592945,
+                    17.554595166764713,
+                    15.759065593907469
+                  ],
+                  "reason": "设计指定 hydrangea，花期 summer 与当前 summer 相符"
+                }
+              ],
+              "optionalItems": []
+            }
+          },
+          "baseEvidence": {
+            "coastCount": 0,
+            "railCount": 0,
+            "vegetationCount": 0,
+            "knownUses": 0,
+            "designId": "drawn-inland-free-v1"
+          },
+          "noAutoDecoration": {
+            "inlandHasNoSeaRailSignsTask": true,
+            "restorationLeavesEmptyWithoutEvidence": true
+          },
+          "viewerToggleCodePresent": true,
+          "browserCombos": "静态检查不判断浏览器行为，见 browser-suite.json"
+        }
+      },
+      "evidenceChangeTests": {
+        "kamakura": {
+          "addedEvidence": {
+            "id": "veg-evidence-unknown",
+            "species": null
+          },
+          "unknownSpeciesRestoration": {
+            "spring": {
+              "itemCount": 1,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear"
+                ]
+              },
+              "exclusions": [
+                "还原模式不补充无证据的海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "restore-vegetation-unknown-species",
+                  "itemId": "veg-evidence-unknown",
+                  "decision": "foliage",
+                  "reason": "有植被依据但树种未知：使用无花树冠，不自动开樱花"
+                }
+              ],
+              "rejected": [],
+              "items": [
+                {
+                  "id": "veg-evidence-unknown",
+                  "kind": "tree",
+                  "species": null,
+                  "state": "foliage",
+                  "source": "restoration-evidence",
+                  "ruleId": "restore-vegetation-unknown-species",
+                  "knownSpecies": false,
+                  "bloomSeason": null,
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -9.43690852339207,
+                    21.566030873986353,
+                    -78.52609775484022
+                  ],
+                  "reason": "有植被依据但树种未知：使用无花树冠，不自动开樱花"
+                }
+              ],
+              "optionalItems": []
+            },
+            "summer": {
+              "itemCount": 1,
+              "optionalCount": 0,
+              "weather": {
+                "mode": "clear",
+                "options": [
+                  "clear"
+                ]
+              },
+              "exclusions": [
+                "还原模式不补充无证据的海、道口、铁路、店招、学校或送花任务"
+              ],
+              "rulesEvaluated": [
+                {
+                  "rule": "restore-vegetation-unknown-species",
+                  "itemId": "veg-evidence-unknown",
+                  "decision": "foliage",
+                  "reason": "有植被依据但树种未知：使用无花树冠，不自动开樱花"
+                }
+              ],
+              "rejected": [],
+              "items": [
+                {
+                  "id": "veg-evidence-unknown",
+                  "kind": "tree",
+                  "species": null,
+                  "state": "foliage",
+                  "source": "restoration-evidence",
+                  "ruleId": "restore-vegetation-unknown-species",
+                  "knownSpecies": false,
+                  "bloomSeason": null,
+                  "petals": false,
+                  "bloomShadow": false,
+                  "position": [
+                    -9.43690852339207,
+                    21.566030873986353,
+                    -78.52609775484022
+                  ],
+                  "reason": "有植被依据但树种未知：使用无花树冠，不自动开樱花"
+                }
+              ],
+              "optionalItems": []
+            }
+          },
+          "knownCherryRestorationSpring": {
+            "id": "veg-evidence-cherry",
+            "state": "bloom",
+            "petals": true,
+            "bloomShadow": true,
+            "ruleId": "restore-vegetation-known"
+          },
+          "knownCherryRestorationSummer": {
+            "id": "veg-evidence-cherry",
+            "state": "foliage",
+            "petals": false,
+            "bloomShadow": false
+          },
+          "freePlanUnaffected": true
+        },
+        "drawn": {
+          "addedEvidence": {
+            "id": "drawn-veg-evidence",
+            "species": null
+          },
+          "restorationSpringItems": 1,
+          "restorationSpringState": "foliage",
+          "freePlanUnaffected": true
+        }
+      }
+    },
+    "b4c": {
+      "freeze": {
+        "roundId": "b-line-2026-12-20-r1",
+        "generator": "kanata-generation/1.0.0",
+        "masterSeed": 20261220,
+        "digest": "2ecd8f7eda74138a2b99e820ef2b8a85e9db6efe5ae3a4ea9a4eb168dca28474",
+        "inputs": {
+          "kamakura": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+          "terrain": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+          "plateau": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+          "drawnMap": "73575c00050170c100105df7d85a696df5a6110b469d9019c4286c3ab9adb709",
+          "drawnNotes": "f061a2b14e563764c36462a4caf1342490cadfee3385b7408460f3e6e6509600"
+        },
+        "templates": {
+          "styleTemplate": {
+            "path": "templates/style/toon.json",
+            "sha256": "0de633e296c553d97b02ce4734921054f96cb6891087196a5bbc71410f5fbe0c"
+          },
+          "dressingRules": {
+            "path": "templates/dressing/rules.json",
+            "sha256": "2e7833879ad391b91e1401a27ba507207e76a1fd901bb8e78f1b9832d66b936d"
+          },
+          "packageLock": {
+            "path": "package-lock.json",
+            "sha256": "4aabcb7fdabe57f0fc448c30c0b7008d360467179dafbd4314785f7c07dacf52"
+          }
+        },
+        "review": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "eyeHeightMetres": 1.64,
+          "verticalFovDeg": 56,
+          "pitchRad": -0.09,
+          "zoom": 1,
+          "simTimeSeconds": 4.6,
+          "cameraStations": [
+            {
+              "id": "hill",
+              "m": 0,
+              "bearingDeg": 175,
+              "label": "坡顶朝海"
+            },
+            {
+              "id": "middle",
+              "m": 58,
+              "bearingDeg": 175,
+              "label": "58 米朝海"
+            },
+            {
+              "id": "reverse",
+              "m": 58,
+              "bearingDeg": 355,
+              "label": "58 米回望"
+            },
+            {
+              "id": "end",
+              "m": 92.545606,
+              "bearingDeg": 175,
+              "label": "终点道口前"
+            }
+          ],
+          "motion": {
+            "walkFromM": 53,
+            "walkToM": 63,
+            "walkSpeedMetresPerSecond": 2,
+            "lookBackDeg": 355,
+            "trainTimeFrom": 4.6,
+            "trainTimeTo": 21,
+            "sampleStepSeconds": 0.25
+          },
+          "criteria": [
+            "布局与远景",
+            "近景与视差",
+            "回望与定位",
+            "过车遮挡"
+          ],
+          "scores": {
+            "0": "缺失",
+            "1": "部分成立",
+            "2": "成立"
+          }
+        },
+        "tolerances": {
+          "directionRoundtripMetres": 0.01,
+          "routeHorizontalMetres": 0.01,
+          "routeVerticalMetres": 0.01,
+          "surfaceLiftMetres": 0.01,
+          "surfaceResidualMetres": 0.002,
+          "rotationPlanarMetres": 0.01,
+          "chunkBoundaryMetres": 0.01
+        },
+        "assets": {
+          "externalAssets": "无外部美术资产；所有几何由输入与规则生成，贴图为自制 64×64 程序化纸纹 PNG，单件花木/标牌由网页按布景规则生成。",
+          "reusedLibraries": [
+            {
+              "name": "three",
+              "version": "0.180.0",
+              "license": "MIT"
+            },
+            {
+              "name": "esbuild",
+              "version": "0.28.2",
+              "license": "MIT"
+            },
+            {
+              "name": "playwright-core",
+              "version": "1.66.1",
+              "license": "Apache-2.0"
+            },
+            {
+              "name": "sharp",
+              "version": "0.35.6",
+              "license": "Apache-2.0"
+            },
+            {
+              "name": "@ffmpeg-installer/ffmpeg",
+              "version": "1.1.0",
+              "license": "LGPL/MIT（随包声明为准）"
+            }
+          ],
+          "unityPackages": [
+            {
+              "name": "org.khronos.unitygltf",
+              "version": "2.25.1 @ 83f59f16035fc4c45343b16ca65088573a12f671",
+              "license": "MIT",
+              "status": "已在工程清单声明；本机无 Unity 编辑器，未编译未运行，待显卡机验证"
+            }
+          ],
+          "notUsed": [
+            "PLATEAU SDK / Toolkits、CityBuilderToolkit、ProceduralToolkit、MTree、UMA、CityGen3D 均未安装或未复制；本机无 Unity，按公开规格独立实现适配层。"
+          ]
+        },
+        "manualPreparation": {
+          "drawnMap": "由 generation/input/authoring/draw-drawn-map.mjs 原创绘制对象层；脚本运行耗时不当作人工工时，人工绘制工时未测。"
+        }
+      },
+      "rebuilds": {
+        "kamakura": {
+          "files": {
+            "base.glb": {
+              "dist": "418ab6e4dd0f627c728115c68bc1cc3db0353698e295137db2b3b18e215ebe6d",
+              "a": "418ab6e4dd0f627c728115c68bc1cc3db0353698e295137db2b3b18e215ebe6d",
+              "b": "418ab6e4dd0f627c728115c68bc1cc3db0353698e295137db2b3b18e215ebe6d"
+            },
+            "styled.glb": {
+              "dist": "b3f7b8dc78ce61120001fb586dd0618dae8812350cb64d0184c04219749b8273",
+              "a": "b3f7b8dc78ce61120001fb586dd0618dae8812350cb64d0184c04219749b8273",
+              "b": "b3f7b8dc78ce61120001fb586dd0618dae8812350cb64d0184c04219749b8273"
+            },
+            "scene.json": {
+              "dist": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866",
+              "a": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866",
+              "b": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866"
+            },
+            "index.html": {
+              "dist": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd",
+              "a": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd",
+              "b": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd"
+            }
+          },
+          "objectComparison": {
+            "countA": 1293,
+            "countB": 1293,
+            "onlyA": [],
+            "onlyB": [],
+            "diffCount": 0,
+            "diffs": []
+          },
+          "appearanceStable": true,
+          "dressingStable": true,
+          "byteIdenticalTwice": true,
+          "noCorrectionsInCleanDraft": true,
+          "sizesBytes": {
+            "base.glb": 7446440,
+            "styled.glb": 7446756,
+            "scene.json": 3379105,
+            "index.html": 12696604
+          },
+          "htmlBytes": 12696604,
+          "totalDistBytes": 30968905
+        },
+        "drawn": {
+          "files": {
+            "base.glb": {
+              "dist": "31d7de95b510e00a2f9a6d88d6b6c1f6d5003a315afe96f99af935ec202cecfe",
+              "a": "31d7de95b510e00a2f9a6d88d6b6c1f6d5003a315afe96f99af935ec202cecfe",
+              "b": "31d7de95b510e00a2f9a6d88d6b6c1f6d5003a315afe96f99af935ec202cecfe"
+            },
+            "styled.glb": {
+              "dist": "bffda46f8a57ed615cc0fb86fdea5487c72b3da865e31628f838bb26b54b66fb",
+              "a": "bffda46f8a57ed615cc0fb86fdea5487c72b3da865e31628f838bb26b54b66fb",
+              "b": "bffda46f8a57ed615cc0fb86fdea5487c72b3da865e31628f838bb26b54b66fb"
+            },
+            "scene.json": {
+              "dist": "132c77e2c4cc17bbb7eae80b1f554880dabb3a330f3cd3e962f265cc7e2bd977",
+              "a": "132c77e2c4cc17bbb7eae80b1f554880dabb3a330f3cd3e962f265cc7e2bd977",
+              "b": "132c77e2c4cc17bbb7eae80b1f554880dabb3a330f3cd3e962f265cc7e2bd977"
+            },
+            "index.html": {
+              "dist": "22878a25e82cd4ab56d1c23ae181c191cc5f8677d4e8e8b8b3ff8295eadda8c5",
+              "a": "22878a25e82cd4ab56d1c23ae181c191cc5f8677d4e8e8b8b3ff8295eadda8c5",
+              "b": "22878a25e82cd4ab56d1c23ae181c191cc5f8677d4e8e8b8b3ff8295eadda8c5"
+            }
+          },
+          "objectComparison": {
+            "countA": 72,
+            "countB": 72,
+            "onlyA": [],
+            "onlyB": [],
+            "diffCount": 0,
+            "diffs": []
+          },
+          "appearanceStable": true,
+          "dressingStable": true,
+          "byteIdenticalTwice": true,
+          "noCorrectionsInCleanDraft": true,
+          "sizesBytes": {
+            "base.glb": 699908,
+            "styled.glb": 700220,
+            "scene.json": 185749,
+            "index.html": 1681843
+          },
+          "htmlBytes": 1681843,
+          "totalDistBytes": 3267720
+        }
+      },
+      "timings": {
+        "kamakura": {
+          "readMs": 31.22,
+          "geometryMs": 183.29,
+          "dressingMs": 2.08,
+          "exportMs": 131.48,
+          "viewerMs": 151.42,
+          "totalMs": 499.59,
+          "wallMs": 499.77
+        },
+        "kamakuraSample": {
+          "wallMs": 24.66,
+          "objects": 23,
+          "target": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "initialView": {
+            "m": 48.5,
+            "bearing": 81.95225011545006,
+            "pitch": -0.03
+          }
+        },
+        "drawn": {
+          "readMs": 2.48,
+          "geometryMs": 12.15,
+          "dressingMs": 0.21,
+          "exportMs": 10.65,
+          "viewerMs": 8.03,
+          "totalMs": 33.54,
+          "wallMs": 33.57
+        },
+        "drawnChunks": {
+          "wallMs": 62.13,
+          "boundaryX": 27,
+          "leftBuildingIds": [
+            "bldg-inland-concave",
+            "bldg-inland-entry",
+            "bldg-inland-hairpin",
+            "bldg-inland-small",
+            "bldg-inland-south"
+          ],
+          "rightBuildingIds": [
+            "bldg-inland-boundary-block"
+          ],
+          "leftBytes": 1121936,
+          "rightBytes": 419844
+        },
+        "unitySync": {
+          "files": 13
+        },
+        "totalWallMs": 628.33
+      },
+      "manifest": {
+        "configHashes": {
+          "dressingRules": {
+            "path": "templates/dressing/rules.json",
+            "sha256": "2e7833879ad391b91e1401a27ba507207e76a1fd901bb8e78f1b9832d66b936d"
+          },
+          "packageLock": {
+            "path": "package-lock.json",
+            "sha256": "4aabcb7fdabe57f0fc448c30c0b7008d360467179dafbd4314785f7c07dacf52"
+          },
+          "styleTemplate": {
+            "path": "templates/style/toon.json",
+            "sha256": "0de633e296c553d97b02ce4734921054f96cb6891087196a5bbc71410f5fbe0c"
+          }
+        },
+        "environment": {
+          "arch": "x64",
+          "esbuild": "0.28.2",
+          "ffmpegInstaller": "1.1.0",
+          "node": "v26.8.1",
+          "platform": "win32",
+          "playwrightCore": "1.66.1",
+          "sharp": "0.35.6",
+          "three": "0.180.0"
+        },
+        "generator": "kanata-generation/1.0.0",
+        "inputHashes": {
+          "drawn/map": "73575c00050170c100105df7d85a696df5a6110b469d9019c4286c3ab9adb709",
+          "drawn/notes": "f061a2b14e563764c36462a4caf1342490cadfee3385b7408460f3e6e6509600",
+          "kamakura/earth-reference": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+          "kamakura/kamakura": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+          "kamakura/plateau": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+          "kamakura/terrain": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3"
+        },
+        "masterSeed": 20261220,
+        "outputs": {
+          "dist/drawn": [
+            {
+              "bytes": 699908,
+              "path": "dist/drawn/base.glb",
+              "sha256": "31d7de95b510e00a2f9a6d88d6b6c1f6d5003a315afe96f99af935ec202cecfe"
+            },
+            {
+              "bytes": 172824,
+              "path": "dist/drawn/chunks/chunk-left/scene.json",
+              "sha256": "beabd66afff7097772be7cc8000033063c8a5bf35813a773f61cf236ac3a03f7"
+            },
+            {
+              "bytes": 1121936,
+              "path": "dist/drawn/chunks/chunk-left/styled.glb",
+              "sha256": "aa8990028e73f412629e6e8e8b8d6f06a82c75b2cc46fba2b01d0ec715384589"
+            },
+            {
+              "bytes": 100758,
+              "path": "dist/drawn/chunks/chunk-right/scene.json",
+              "sha256": "c9e6673c2cef2e05bee53a33698f143542d66c1abd7aca2d1eaf725997810a4b"
+            },
+            {
+              "bytes": 419844,
+              "path": "dist/drawn/chunks/chunk-right/styled.glb",
+              "sha256": "0f435e5624e12f92049ac44fb012bc7be0a6a54d305396faf8052ce2f2421f6d"
+            },
+            {
+              "bytes": 1629,
+              "path": "dist/drawn/chunks/chunk-summary.json",
+              "sha256": "3670de0b12a51ef6ec41e1c218376ee284f7d418389d38d199626bd735b4e1c4"
+            },
+            {
+              "bytes": 2805474,
+              "path": "dist/drawn/chunks/index.html",
+              "sha256": "9ce7c0216557112c8a17dfb1c7082089792063d020115056c8754f5668caafc9"
+            },
+            {
+              "bytes": 1681843,
+              "path": "dist/drawn/index.html",
+              "sha256": "22878a25e82cd4ab56d1c23ae181c191cc5f8677d4e8e8b8b3ff8295eadda8c5"
+            },
+            {
+              "bytes": 185749,
+              "path": "dist/drawn/scene.json",
+              "sha256": "132c77e2c4cc17bbb7eae80b1f554880dabb3a330f3cd3e962f265cc7e2bd977"
+            },
+            {
+              "bytes": 700220,
+              "path": "dist/drawn/styled.glb",
+              "sha256": "bffda46f8a57ed615cc0fb86fdea5487c72b3da865e31628f838bb26b54b66fb"
+            }
+          ],
+          "dist/kamakura": [
+            {
+              "bytes": 7446440,
+              "path": "dist/kamakura/base.glb",
+              "sha256": "418ab6e4dd0f627c728115c68bc1cc3db0353698e295137db2b3b18e215ebe6d"
+            },
+            {
+              "bytes": 12696604,
+              "path": "dist/kamakura/index.html",
+              "sha256": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd"
+            },
+            {
+              "bytes": 3379105,
+              "path": "dist/kamakura/scene.json",
+              "sha256": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866"
+            },
+            {
+              "bytes": 7446756,
+              "path": "dist/kamakura/styled.glb",
+              "sha256": "b3f7b8dc78ce61120001fb586dd0618dae8812350cb64d0184c04219749b8273"
+            }
+          ],
+          "dist/kamakura-sample": [
+            {
+              "bytes": 114488,
+              "path": "dist/kamakura-sample/base.glb",
+              "sha256": "2a98667fbf0f3d005808fe2311c9750fbb40587c5f0169a1affdbe26e78e8637"
+            },
+            {
+              "bytes": 930293,
+              "path": "dist/kamakura-sample/index.html",
+              "sha256": "c2a79a32cdfe841cd476391b28ea5f9029ea0064bbcc6115903308db1daa06cc"
+            },
+            {
+              "bytes": 231153,
+              "path": "dist/kamakura-sample/scene.json",
+              "sha256": "89cee8345245df1c58d46abccf5050dd7b9ad198133662b99b5e26d1dbf7fa22"
+            },
+            {
+              "bytes": 114800,
+              "path": "dist/kamakura-sample/styled.glb",
+              "sha256": "74f998465c20852cdaeaa53b11050b43fb839a0258a662bdad7906f5fb04d201"
+            }
+          ]
+        },
+        "roundId": "b-line-2026-12-20-r1",
+        "schema": "kanata.dist-manifest/1"
+      },
+      "cleanVsManual": {
+        "cleanDraftUsesNoCorrections": true,
+        "manualCorrectionCopies": [
+          "dist/corrected-b3b/kamakura",
+          "dist/corrected-b5b/kamakura"
+        ],
+        "variantsNotInClean": [
+          ".scratch/verify-b2",
+          ".scratch/verify-b3",
+          ".scratch/verify-b4"
+        ]
+      },
+      "browser": {
+        "offlineNavigation": "静态无外链检查通过。浏览器表现见 browser-suite.json 和 perf-b5.json。",
+        "coldStartFirstFrameMs": null,
+        "walkableMs": null,
+        "switchMs": null,
+        "retest": "显卡机运行 node tools/browser-suite.mjs（待 GPU 机执行）并记录首帧/可走/切换耗时。"
+      },
+      "failuresAndFallbacks": {
+        "roofFlatFallback": 31,
+        "shortEdgePlainWall": 42,
+        "entranceFallbacks": 46,
+        "exportWarnings": 0,
+        "knownGaps": [
+          "Unity 编辑器未安装，Unity 重开/编辑/UnityGLTF 导出未实测；当前 GLB 为 Node 独立验证件。",
+          "浏览器交互另跑 node tools/browser-suite.mjs。"
+        ]
+      }
+    }
+  },
+  "ok": true
+}

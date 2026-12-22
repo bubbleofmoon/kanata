@@ -1,0 +1,13 @@
+{
+  "schema": "kanata.b5-pairing-plan/1",
+  "status": "配对键由 b5-browser.mjs 单独保存",
+  "seed": 20261220,
+  "stations": [
+    "hill",
+    "middle",
+    "reverse",
+    "end"
+  ],
+  "rule": "每对按固定种子随机左右；去掉版本身份；配对键由保管人另存。",
+  "retest": "node tools/b5-browser.mjs"
+}

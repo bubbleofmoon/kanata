@@ -1,0 +1,113 @@
+{
+  "schema": "kanata.drawn-map-notes/1",
+  "title": "内陆弯路 · 作者登记与假设",
+  "mapFile": "input/drawn-map.json",
+  "coordinateSystem": {
+    "origin": "Tiled 像素原点 (700,750)",
+    "axes": "X 东、Y 上、Z 南",
+    "units": "米（pixelsPerMetre=10）"
+  },
+  "authoring": {
+    "method": "原创脚本绘制对象层，静态 JSON 作为正式输入；未从其他项目或手调样片复制任何几何或摆位。",
+    "script": "generation/input/authoring/draw-drawn-map.mjs",
+    "note": "脚本运行耗时属于代理执行，不代表人工绘制工时；人工整理工时未测。"
+  },
+  "registered": {
+    "routeLengthMetres": 223.554219,
+    "houseCount": 6,
+    "views": [
+      {
+        "name": "view-start",
+        "atMetres": 0,
+        "bearingDeg": 102.53,
+        "x": -52,
+        "z": -50
+      },
+      {
+        "name": "view-branch",
+        "atMetres": 24,
+        "bearingDeg": 106.7,
+        "x": -28.673613,
+        "z": -44.402084
+      },
+      {
+        "name": "view-hairpin",
+        "atMetres": 138.6,
+        "bearingDeg": 282.53,
+        "x": 21.134212,
+        "z": -9.970175
+      },
+      {
+        "name": "view-end",
+        "atMetres": 223.6,
+        "bearingDeg": 236.31,
+        "x": -52,
+        "z": 26
+      }
+    ],
+    "elevations": {
+      "A": {
+        "x": -52,
+        "z": -50,
+        "h": 22.4
+      },
+      "B": {
+        "x": -52,
+        "z": 26,
+        "h": 16.8
+      }
+    },
+    "branchStart": [
+      10,
+      -34
+    ],
+    "hairpinSameZCheck": {
+      "z": -12,
+      "xs": [
+        41.714286,
+        12,
+        12
+      ]
+    },
+    "buildingRoadClearance": [
+      {
+        "id": "bldg-inland-entry",
+        "minDistanceToMainMetres": 4.230144,
+        "minDistanceToBranchMetres": 50.009999
+      },
+      {
+        "id": "bldg-inland-concave",
+        "minDistanceToMainMetres": 5.335784,
+        "minDistanceToBranchMetres": 7.211103
+      },
+      {
+        "id": "bldg-inland-boundary-block",
+        "minDistanceToMainMetres": 1.874085,
+        "minDistanceToBranchMetres": 32.695565
+      },
+      {
+        "id": "bldg-inland-hairpin",
+        "minDistanceToMainMetres": 3.145492,
+        "minDistanceToBranchMetres": 18.439089
+      },
+      {
+        "id": "bldg-inland-south",
+        "minDistanceToMainMetres": 3.065044,
+        "minDistanceToBranchMetres": 50.990195
+      },
+      {
+        "id": "bldg-inland-small",
+        "minDistanceToMainMetres": 3.086975,
+        "minDistanceToBranchMetres": 49.396356
+      }
+    ]
+  },
+  "assumptions": [
+    "唯一比例：10 像素/米；局部原点为地图像素 (700,750)。",
+    "地面为平面坡：由 A(-52,-50)=22.4m 与 B(-52,26)=16.8m 两点确定，其余位置按平面插值计算。",
+    "建筑仅给轮廓、高度与底高；用途、树种、海岸和铁路均未提供，未知。",
+    "支路名义连接主路对象 road-main 的对象 3 号顶点附近；由连接容差 0.05 米按几何判断。",
+    "视点里程是作者登记值，坐标放在路线对应里程处。"
+  ],
+  "license": "PolyForm Noncommercial License 1.0.0（项目原创）"
+}

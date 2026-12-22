@@ -1,0 +1,145 @@
+{
+  "schema": "kanata.b5-camera-parameters/1",
+  "frozen": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "deviceScaleFactor": 1,
+    "eyeHeightMetres": 1.64,
+    "verticalFovDeg": 56,
+    "pitchRad": -0.09,
+    "zoom": 1,
+    "simTimeSeconds": 4.6,
+    "cameraStations": [
+      {
+        "id": "hill",
+        "m": 0,
+        "bearingDeg": 175,
+        "label": "坡顶朝海"
+      },
+      {
+        "id": "middle",
+        "m": 58,
+        "bearingDeg": 175,
+        "label": "58 米朝海"
+      },
+      {
+        "id": "reverse",
+        "m": 58,
+        "bearingDeg": 355,
+        "label": "58 米回望"
+      },
+      {
+        "id": "end",
+        "m": 92.545606,
+        "bearingDeg": 175,
+        "label": "终点道口前"
+      }
+    ],
+    "motion": {
+      "walkFromM": 53,
+      "walkToM": 63,
+      "walkSpeedMetresPerSecond": 2,
+      "lookBackDeg": 355,
+      "trainTimeFrom": 4.6,
+      "trainTimeTo": 21,
+      "sampleStepSeconds": 0.25
+    },
+    "criteria": [
+      "布局与远景",
+      "近景与视差",
+      "回望与定位",
+      "过车遮挡"
+    ],
+    "scores": {
+      "0": "缺失",
+      "1": "部分成立",
+      "2": "成立"
+    }
+  },
+  "routeVsReference": [
+    {
+      "id": "hill",
+      "m": 0,
+      "bearingDeg": 175,
+      "referenceEye": [
+        -6.030427,
+        21.817299,
+        -98.763585
+      ],
+      "viewerRouteEye": [
+        -6.030427,
+        21.817299,
+        -98.763585
+      ],
+      "horizontalDiff": 0,
+      "verticalDiff": 0
+    },
+    {
+      "id": "middle",
+      "m": 58,
+      "bearingDeg": 175,
+      "referenceEye": [
+        -0.534388,
+        16.103317,
+        -41.066756
+      ],
+      "viewerRouteEye": [
+        -0.534388,
+        16.103317,
+        -41.066756
+      ],
+      "horizontalDiff": 0,
+      "verticalDiff": 0
+    },
+    {
+      "id": "reverse",
+      "m": 58,
+      "bearingDeg": 355,
+      "referenceEye": [
+        -0.534388,
+        16.103317,
+        -41.066756
+      ],
+      "viewerRouteEye": [
+        -0.534388,
+        16.103317,
+        -41.066756
+      ],
+      "horizontalDiff": 0,
+      "verticalDiff": 0
+    },
+    {
+      "id": "end",
+      "m": 92.545606,
+      "bearingDeg": 175,
+      "referenceEye": [
+        0.604719,
+        12.373294,
+        -6.665876
+      ],
+      "viewerRouteEye": [
+        0.604719,
+        12.373294,
+        -6.665876
+      ],
+      "horizontalDiff": 0,
+      "verticalDiff": 0
+    }
+  ],
+  "staticViewerChecks": {
+    "eyeHeight1_64": true,
+    "verticalFov56": true,
+    "yawFormula": true,
+    "pitchParam": true,
+    "poseSignature": true,
+    "hideUiWhenClean": true,
+    "offlineNoRemoteFetch": true
+  },
+  "referenceBaseline": {
+    "path": "examples/baselines/Kanata-Kamakura.html",
+    "bytes": 4444612,
+    "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35"
+  }
+}

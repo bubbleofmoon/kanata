@@ -1,0 +1,74 @@
+{
+  "schema": "kanata.input-inventory/1",
+  "note": "本清单记录 B 线输入版本、摘要、单位、坐标基准、来源与许可；只读引用 examples/ 原文件，复制进 Unity StreamingAssets 的输入由同步脚本按此哈希校验。",
+  "kamakura": {
+    "id": "kamakura",
+    "kind": "real",
+    "title": "镰仓日坂 · 精简快照",
+    "origin": [139.5020923, 35.3066013],
+    "coordinateSystem": "局部米制：原点为道口，X 东、Y 上、Z 南；经纬度折线按样片近似投影；地形格网为 2 米间距、分米高程。",
+    "license": "代码/工具：PolyForm Noncommercial 1.0.0；道路与轨道 © OpenStreetMap contributors，ODbL 1.0；建筑 © Kamakura City / MLIT PLATEAU 2024 LOD1（PDL 1.0 / CC BY 4.0 兼容）；地形 © Kanagawa Prefecture FY2021（CC BY 4.0）；地球贴图源自 Natural Earth I（公有领域），仅作参考未嵌入本轮生成物。",
+    "files": {
+      "kamakura": {
+        "path": "examples/kamakura/data/kamakura.json",
+        "bytes": 16133,
+        "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+        "role": "道路、轨道、海岸折线与路线/视点",
+        "source": "OpenStreetMap / 原样片 b384281 快照",
+        "attribution": "© OpenStreetMap contributors",
+        "license": "ODbL 1.0"
+      },
+      "terrain": {
+        "path": "examples/kamakura/data/terrain.json",
+        "bytes": 56518,
+        "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+        "role": "2 米地面格网，分米整数值",
+        "source": "Kanagawa FY2021 09md5232 0.5g（旧版重采样为 2 米并取整为分米）",
+        "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）",
+        "license": "CC BY 4.0"
+      },
+      "plateau": {
+        "path": "examples/kamakura/data/plateau.json",
+        "bytes": 16024,
+        "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+        "role": "71 栋 LOD1 建筑轮廓、底高与总高",
+        "source": "Kamakura City / MLIT PLATEAU 2024 LOD1（筛选后）",
+        "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+        "license": "PDL 1.0 / CC BY 4.0 兼容"
+      },
+      "earth-reference": {
+        "path": "examples/kamakura/assets/earth.webp",
+        "bytes": 2793046,
+        "sha256": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+        "role": "地球参考件（仅清点，不打包进本轮生成物）",
+        "source": "Natural Earth I",
+        "license": "公有领域"
+      }
+    }
+  },
+  "drawn": {
+    "id": "drawn",
+    "kind": "fictional",
+    "title": "内陆弯路 · 作者原创对象层平面图",
+    "coordinateSystem": "Tiled 像素坐标（原点 700,750，10 像素/米）；局部米制 X 东、Y 上、Z 南；地面为两点确定的平面坡。",
+    "license": "PolyForm Noncommercial 1.0.0（项目原创）",
+    "files": {
+      "map": {
+        "path": "generation/input/drawn-map.json",
+        "bytes": 18485,
+        "sha256": "73575c00050170c100105df7d85a696df5a6110b469d9019c4286c3ab9adb709",
+        "role": "Tiled 1.10 对象层：地形范围、道路、支路、行走路径、建筑与视点",
+        "source": "generation/input/authoring/draw-drawn-map.mjs（原创作者脚本）",
+        "license": "PolyForm Noncommercial 1.0.0（项目原创）"
+      },
+      "notes": {
+        "path": "generation/input/drawn-map.notes.json",
+        "bytes": 3149,
+        "sha256": "f061a2b14e563764c36462a4caf1342490cadfee3385b7408460f3e6e6509600",
+        "role": "作者登记：比例、原点、两处标高、视角、预期房屋数、支路连接与假设",
+        "source": "原创",
+        "license": "PolyForm Noncommercial 1.0.0（项目原创）"
+      }
+    }
+  }
+}

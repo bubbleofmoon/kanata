@@ -1,0 +1,581 @@
+{
+  "schema": "kanata.browser-suite/1",
+  "startedAt": "2026-12-22T12:37:52.315Z",
+  "cases": {
+    "kamakura": {
+      "browserVersion": "159.0.8154.110",
+      "requests": [
+        "generation/dist/kamakura/index.html?test&still&clean",
+        "blob:null/d1b3c52e-59ed-4ee1-b0e1-b9d89f49c678"
+      ],
+      "externalRequests": 0,
+      "errors": [],
+      "snapshot": {
+        "baseMeshCount": 2557,
+        "baseObjectIds": 1293,
+        "baseGeometryDigest": "91453fc7"
+      },
+      "styles": {
+        "white": {
+          "style": "white",
+          "outlineCount": 0,
+          "fog": null
+        },
+        "standard": {
+          "style": "standard",
+          "outlineCount": 0,
+          "fog": null
+        },
+        "toon": {
+          "style": "toon",
+          "outlineCount": 152,
+          "fog": {
+            "density": 0.0028,
+            "color": "b8d7e8"
+          }
+        }
+      },
+      "combos": {
+        "restoration-spring": {
+          "dressing": {
+            "mode": "restoration",
+            "season": "spring",
+            "weather": "clear",
+            "items": [],
+            "optionalItems": [],
+            "plantGroups": 0,
+            "bloomNodes": 0,
+            "petalNodes": 0,
+            "bloomShadows": 0,
+            "propNodes": 0,
+            "weatherNodes": 0,
+            "meshCount": 0
+          },
+          "weather": "clear"
+        },
+        "restoration-summer": {
+          "dressing": {
+            "mode": "restoration",
+            "season": "summer",
+            "weather": "clear",
+            "items": [],
+            "optionalItems": [],
+            "plantGroups": 0,
+            "bloomNodes": 0,
+            "petalNodes": 0,
+            "bloomShadows": 0,
+            "propNodes": 0,
+            "weatherNodes": 0,
+            "meshCount": 0
+          },
+          "weather": "clear"
+        },
+        "free-spring": {
+          "dressing": {
+            "mode": "free",
+            "season": "spring",
+            "weather": "breeze",
+            "items": [
+              {
+                "id": "kamakura-cherry-01",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-02",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-03",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-04",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-05",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-06",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-01",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-02",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-03",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-04",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-05",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-06",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              }
+            ],
+            "optionalItems": [
+              {
+                "id": "kamakura-prop-sign-01",
+                "label": "下坡方向牌",
+                "active": true
+              }
+            ],
+            "plantGroups": 12,
+            "bloomNodes": 30,
+            "petalNodes": 6,
+            "bloomShadows": 6,
+            "propNodes": 1,
+            "weatherNodes": 0,
+            "meshCount": 152
+          },
+          "weather": "breeze"
+        },
+        "free-summer": {
+          "dressing": {
+            "mode": "free",
+            "season": "summer",
+            "weather": "breeze",
+            "items": [
+              {
+                "id": "kamakura-cherry-01",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-02",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-03",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-04",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-05",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-cherry-06",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-01",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-02",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-03",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-04",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-05",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "kamakura-hydrangea-06",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              }
+            ],
+            "optionalItems": [
+              {
+                "id": "kamakura-prop-sign-01",
+                "label": "下坡方向牌",
+                "active": true
+              }
+            ],
+            "plantGroups": 12,
+            "bloomNodes": 30,
+            "petalNodes": 0,
+            "bloomShadows": 6,
+            "propNodes": 1,
+            "weatherNodes": 0,
+            "meshCount": 170
+          },
+          "weather": "breeze"
+        }
+      },
+      "inspectedBuilding": {
+        "id": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "meshes": 2
+      }
+    },
+    "drawn": {
+      "browserVersion": "159.0.8154.110",
+      "requests": [
+        "generation/dist/drawn/index.html?test&still&clean",
+        "blob:null/854a8d71-9562-4af3-ba2b-75dac73cb812"
+      ],
+      "externalRequests": 0,
+      "errors": [],
+      "snapshot": {
+        "baseMeshCount": 145,
+        "baseObjectIds": 72,
+        "baseGeometryDigest": "21bcf909"
+      },
+      "styles": {
+        "white": {
+          "style": "white",
+          "outlineCount": 0,
+          "fog": null
+        },
+        "standard": {
+          "style": "standard",
+          "outlineCount": 0,
+          "fog": null
+        },
+        "toon": {
+          "style": "toon",
+          "outlineCount": 12,
+          "fog": {
+            "density": 0.0028,
+            "color": "b8d7e8"
+          }
+        }
+      },
+      "combos": {
+        "restoration-spring": {
+          "dressing": {
+            "mode": "restoration",
+            "season": "spring",
+            "weather": "clear",
+            "items": [],
+            "optionalItems": [],
+            "plantGroups": 0,
+            "bloomNodes": 0,
+            "petalNodes": 0,
+            "bloomShadows": 0,
+            "propNodes": 0,
+            "weatherNodes": 0,
+            "meshCount": 0
+          },
+          "weather": "clear"
+        },
+        "restoration-summer": {
+          "dressing": {
+            "mode": "restoration",
+            "season": "summer",
+            "weather": "clear",
+            "items": [],
+            "optionalItems": [],
+            "plantGroups": 0,
+            "bloomNodes": 0,
+            "petalNodes": 0,
+            "bloomShadows": 0,
+            "propNodes": 0,
+            "weatherNodes": 0,
+            "meshCount": 0
+          },
+          "weather": "clear"
+        },
+        "free-spring": {
+          "dressing": {
+            "mode": "free",
+            "season": "spring",
+            "weather": "clear",
+            "items": [
+              {
+                "id": "drawn-cherry-01",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-cherry-02",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-cherry-03",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-cherry-04",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-01",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-02",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-03",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-04",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              }
+            ],
+            "optionalItems": [],
+            "plantGroups": 8,
+            "bloomNodes": 20,
+            "petalNodes": 4,
+            "bloomShadows": 4,
+            "propNodes": 0,
+            "weatherNodes": 0,
+            "meshCount": 100
+          },
+          "weather": "clear"
+        },
+        "free-summer": {
+          "dressing": {
+            "mode": "free",
+            "season": "summer",
+            "weather": "clear",
+            "items": [
+              {
+                "id": "drawn-cherry-01",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-cherry-02",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-cherry-03",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-cherry-04",
+                "kind": "tree",
+                "species": "cherry",
+                "state": "foliage",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-01",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-02",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-03",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              },
+              {
+                "id": "drawn-hydrangea-04",
+                "kind": "shrub",
+                "species": "hydrangea",
+                "state": "bloom",
+                "source": "design-specified",
+                "ruleId": "free-design-specified"
+              }
+            ],
+            "optionalItems": [],
+            "plantGroups": 8,
+            "bloomNodes": 20,
+            "petalNodes": 0,
+            "bloomShadows": 4,
+            "propNodes": 0,
+            "weatherNodes": 0,
+            "meshCount": 112
+          },
+          "weather": "clear"
+        }
+      },
+      "inspectedBuilding": {
+        "id": "building:bldg-inland-boundary-block",
+        "meshes": 2
+      }
+    },
+    "correctionCopy": {
+      "targetId": "facade:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+      "browser": "ok",
+      "cleanCopyHasNoCorrection": true
+    },
+    "fallback": {
+      "fallback": true,
+      "reason": "缺少风格模板对象",
+      "style": "standard",
+      "errors": []
+    },
+    "chunks": {
+      "routeLength": 223.55421912384577,
+      "boundarySample": {
+        "y": 19.369687779570256,
+        "logicalId": "route:walk-main",
+        "material": "toon:roadRoute"
+      },
+      "errors": [],
+      "browser": "ok"
+    }
+  },
+  "ok": true,
+  "finishedAt": "2026-12-22T12:37:58.464Z"
+}

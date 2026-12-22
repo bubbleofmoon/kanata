@@ -1,0 +1,69 @@
+{
+  "schema": "kanata.style-template/1",
+  "name": "kanata-toon-v1",
+  "version": "1.0.0",
+  "license": "PolyForm Noncommercial License 1.0.0 (project original)",
+  "description": "三渲二风格模板：只决定配色、受光分层、轮廓与雾效，不决定地物是否存在，也不复制任何手调摆位。",
+  "palette": {
+    "terrain": "#c9d2b8",
+    "roadAsphalt": "#858c91",
+    "roadRoute": "#6f777e",
+    "roadShoulder": "#b7b3a5",
+    "wall": "#f1e3c8",
+    "roof": "#55606d",
+    "trim": "#3c4a57",
+    "glass": "#76a5bb",
+    "door": "#8b5e45",
+    "stone": "#bfb8a8",
+    "rail": "#4b5157",
+    "railBed": "#a9a294",
+    "coast": "#e4d4a8",
+    "sea": "#4c8f9f",
+    "markerOrigin": "#d8a24a",
+    "markerEast": "#4f9c6b",
+    "markerSouth": "#5c86bf",
+    "markerElevation": "#b9684f"
+  },
+  "variation": {
+    "wall": {
+      "colors": ["#f4ead7", "#e7dcc8", "#e9e7de", "#efd9c4", "#dce4e6"],
+      "by": "buildingId"
+    },
+    "roof": {
+      "colors": ["#4a4f5c", "#586777", "#5d6f7a", "#6d5a52"],
+      "by": "buildingId"
+    }
+  },
+  "materials": {
+    "default": { "roughness": 0.86, "metallic": 0.0, "alpha": 1.0, "alphaMode": "OPAQUE", "texture": true },
+    "glass": { "roughness": 0.18, "metallic": 0.0, "alpha": 0.42, "alphaMode": "BLEND", "texture": false },
+    "sea": { "roughness": 0.25, "metallic": 0.0, "alpha": 1.0, "alphaMode": "OPAQUE", "texture": false },
+    "rail": { "roughness": 0.45, "metallic": 0.35, "alpha": 1.0, "alphaMode": "OPAQUE", "texture": true }
+  },
+  "shading": {
+    "bands": 4,
+    "sunDir": [-0.64, 1.08, 0.47],
+    "lightColor": "#fff4e2",
+    "ambientColor": "#6d7ea8",
+    "ambientStrength": 0.45,
+    "rimStrength": 0.12
+  },
+  "ink": {
+    "outline": true,
+    "outlineWidth": 0.035,
+    "outlineColor": "#2f3a46",
+    "outlineTargets": ["buildingShell", "buildingRoof", "coast", "rail"],
+    "note": "私有描线参数：不与标准 GLB 材质混写，存于 scene.json 并由网页绑定。"
+  },
+  "fog": {
+    "color": "#b8d7e8",
+    "density": 0.0028,
+    "note": "私有雾效参数，网页着色读取；标准材质查看器可忽略。"
+  },
+  "separations": {
+    "geometry": "基础模型的顶点/索引/法线/UV 不受模板影响。",
+    "style": "本模板只改颜色、受光、描线与雾。",
+    "dressing": "花木、招牌、天气与季节由独立布景规则决定，切换模板不增删物件。",
+    "corrections": "人工校正单独保存，不写入本模板或基础输入。"
+  }
+}

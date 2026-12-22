@@ -1,0 +1,37 @@
+{
+  "schema": "kanata.verify-all/1",
+  "startedAt": "2026-12-22T12:37:40.315Z",
+  "steps": {
+    "build-variants": {
+      "ok": true,
+      "ms": 1557
+    },
+    "browser-probe": {
+      "ok": true,
+      "ms": 1149
+    },
+    "b1": {
+      "ok": true,
+      "ms": 2587
+    },
+    "b2": {
+      "ok": true,
+      "ms": 1840
+    },
+    "b3": {
+      "ok": true,
+      "ms": 2911
+    },
+    "b4": {
+      "ok": true,
+      "ms": 1719
+    },
+    "b5-static": {
+      "ok": true,
+      "ms": 125
+    }
+  },
+  "ok": true,
+  "finishedAt": "2026-12-22T12:37:52.205Z",
+  "note": "此命令核验 Node 生成与读回。浏览器、实走、独立评审和 Unity 结果单独记录。"
+}

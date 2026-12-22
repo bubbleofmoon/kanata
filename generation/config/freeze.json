@@ -1,0 +1,79 @@
+{
+  "schema": "kanata.generation-freeze/1",
+  "roundId": "b-line-2026-12-20-r1",
+  "generator": "kanata-generation/1.0.0",
+  "masterSeed": 20261220,
+  "seedNote": "非零主种子；每个地物的随机选择由 masterSeed + 稳定地物 ID 派生，不依赖输入遍历顺序。",
+  "design": {
+    "kamakura": "design/kamakura.free.json",
+    "drawn": "design/drawn.free.json"
+  },
+  "templates": {
+    "style": "templates/style/toon.json",
+    "dressingRules": "templates/dressing/rules.json"
+  },
+  "corrections": {
+    "cleanDraft": "不使用任何人工校正；corrections/*.json 只进入副本",
+    "b3b": "corrections/kamakura.b3b.json",
+    "b5b": "corrections/kamakura.b5b.json"
+  },
+  "review": {
+    "viewport": [1440, 900],
+    "deviceScaleFactor": 1,
+    "eyeHeightMetres": 1.64,
+    "verticalFovDeg": 56,
+    "pitchRad": -0.09,
+    "zoom": 1,
+    "simTimeSeconds": 4.6,
+    "cameraStations": [
+      { "id": "hill", "m": 0, "bearingDeg": 175, "label": "坡顶朝海" },
+      { "id": "middle", "m": 58, "bearingDeg": 175, "label": "58 米朝海" },
+      { "id": "reverse", "m": 58, "bearingDeg": 355, "label": "58 米回望" },
+      { "id": "end", "m": 92.545606, "bearingDeg": 175, "label": "终点道口前" }
+    ],
+    "motion": {
+      "walkFromM": 53,
+      "walkToM": 63,
+      "walkSpeedMetresPerSecond": 2.0,
+      "lookBackDeg": 355,
+      "trainTimeFrom": 4.6,
+      "trainTimeTo": 21,
+      "sampleStepSeconds": 0.25
+    },
+    "criteria": ["布局与远景", "近景与视差", "回望与定位", "过车遮挡"],
+    "scores": { "0": "缺失", "1": "部分成立", "2": "成立" }
+  },
+  "tolerances": {
+    "directionRoundtripMetres": 0.01,
+    "routeHorizontalMetres": 0.01,
+    "routeVerticalMetres": 0.01,
+    "surfaceLiftMetres": 0.01,
+    "surfaceResidualMetres": 0.002,
+    "rotationPlanarMetres": 0.01,
+    "chunkBoundaryMetres": 0.01
+  },
+  "assets": {
+    "externalAssets": "无外部美术资产；所有几何由输入与规则生成，贴图为自制 64×64 程序化纸纹 PNG，单件花木/标牌由网页按布景规则生成。",
+    "reusedLibraries": [
+      { "name": "three", "version": "0.180.0", "license": "MIT" },
+      { "name": "esbuild", "version": "0.28.2", "license": "MIT" },
+      { "name": "playwright-core", "version": "1.66.1", "license": "Apache-2.0" },
+      { "name": "sharp", "version": "0.35.6", "license": "Apache-2.0" },
+      { "name": "@ffmpeg-installer/ffmpeg", "version": "1.1.0", "license": "LGPL/MIT（随包声明为准）" }
+    ],
+    "unityPackages": [
+      {
+        "name": "org.khronos.unitygltf",
+        "version": "2.25.1 @ 83f59f16035fc4c45343b16ca65088573a12f671",
+        "license": "MIT",
+        "status": "已在工程清单声明；本机无 Unity 编辑器，未编译未运行，待显卡机验证"
+      }
+    ],
+    "notUsed": [
+      "PLATEAU SDK / Toolkits、CityBuilderToolkit、ProceduralToolkit、MTree、UMA、CityGen3D 均未安装或未复制；本机无 Unity，按公开规格独立实现适配层。"
+    ]
+  },
+  "manualPreparation": {
+    "drawnMap": "由 generation/input/authoring/draw-drawn-map.mjs 原创绘制对象层；脚本运行耗时不当作人工工时，人工绘制工时未测。"
+  }
+}

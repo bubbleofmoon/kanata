@@ -1,0 +1,61 @@
+{
+  "schema": "kanata.dressing-rules/1",
+  "name": "kanata-dressing-rules",
+  "version": "1.0.0",
+  "license": "PolyForm Noncommercial License 1.0.0 (project original)",
+  "phenology": {
+    "cherry": {
+      "bloomSeason": "spring",
+      "foliageColor": "#5f8f58",
+      "bloomColor": "#f2b7c8",
+      "petals": true,
+      "bloomShadow": true
+    },
+    "hydrangea": {
+      "bloomSeason": "summer",
+      "foliageColor": "#4f8050",
+      "bloomColor": "#8295d6",
+      "petals": false,
+      "bloomShadow": true
+    }
+  },
+  "restoration": {
+    "rules": [
+      {
+        "id": "restore-vegetation-known",
+        "when": "input vegetation evidence has known species and matching bloom season",
+        "result": "species flower/bloom according to phenology; keep position from evidence"
+      },
+      {
+        "id": "restore-vegetation-unknown-species",
+        "when": "input vegetation evidence lacks species",
+        "result": "non-flowering foliage crown in every season; never auto-cherry"
+      },
+      {
+        "id": "restore-no-vegetation-evidence",
+        "when": "input has no vegetation evidence",
+        "result": "leave empty; do not plant"
+      },
+      {
+        "id": "restore-no-evidence-no-landmark",
+        "when": "input has no coast/rail/use/sign evidence",
+        "result": "never add sea, level crossing, railway, shop signs, school or flower-delivery task"
+      }
+    ]
+  },
+  "free": {
+    "rules": [
+      {
+        "id": "free-design-specified",
+        "when": "explicit item in the map design specification",
+        "result": "place at anchor; species and bloom follow phenology; each item traceable and removable"
+      },
+      {
+        "id": "free-not-auto-fill",
+        "when": "item absent from design specification",
+        "result": "do not add it; in particular never auto-add sea/rail/shop signs/task to inland map"
+      }
+    ]
+  },
+  "note": "规则只读取地物证据、明确设计指定与季节；不按地图名称或手调样片编号写死布景。"
+}

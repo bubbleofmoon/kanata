@@ -1,0 +1,825 @@
+{
+  "ticket": "B2",
+  "generatedAt": "2026-12-22T12:37:45.614Z",
+  "checks": {
+    "b2a": {
+      "input": {
+        "mapKind": "fictional",
+        "pixelsPerMetre": 10,
+        "originPx": [
+          700,
+          750
+        ],
+        "routeLengthRegistered": 223.554219,
+        "routeLengthGenerated": 223.55421912384577,
+        "lengthError": 1.2384577985358192e-7,
+        "elevations": {
+          "refA": [
+            -52,
+            -50
+          ],
+          "elevA": 22.4,
+          "readA": 22.4,
+          "refB": [
+            -52,
+            26
+          ],
+          "elevB": 16.8,
+          "readB": 16.8
+        },
+        "houseCountRegistered": 6,
+        "houseCountGenerated": 6,
+        "hairpinSameZCheck": {
+          "z": -12,
+          "xs": [
+            41.714286,
+            12,
+            12
+          ]
+        },
+        "maxTurnDegPerMetre": 120.53,
+        "maxTurnAtM": 117,
+        "branchConnections": [
+          {
+            "roadId": "road-branch-north",
+            "start": {
+              "x": 10,
+              "z": -34,
+              "distanceToOther": 0,
+              "nearestOnOther": {
+                "distance": 0,
+                "x": 10,
+                "z": -34,
+                "otherRoad": "road-main",
+                "segment": 2,
+                "t": 1
+              }
+            },
+            "end": {
+              "x": 24,
+              "z": -60,
+              "distanceToOther": 29.339863431974198
+            },
+            "connected": true
+          },
+          {
+            "roadId": "road-main",
+            "start": {
+              "x": -52,
+              "z": -50,
+              "distanceToOther": 64.03124237432849,
+              "nearestOnOther": {
+                "distance": 64.03124237432849,
+                "x": 10,
+                "z": -34,
+                "otherRoad": "road-branch-north",
+                "segment": 0,
+                "t": 0
+              }
+            },
+            "end": {
+              "x": -52,
+              "z": 26,
+              "distanceToOther": 86.27861844049197
+            },
+            "connected": false
+          }
+        ],
+        "openings": [
+          {
+            "roadId": "road-branch-north",
+            "sourceId": "road-branch-north",
+            "side": "left",
+            "mStart": 64.058,
+            "mEnd": 64.779,
+            "minCenterDistanceMetres": 0,
+            "widthMetres": 3.45,
+            "connectsToRoute": true
+          }
+        ],
+        "viewpoints": [
+          {
+            "id": "view-start",
+            "m": 0,
+            "bearingDeg": 102.53,
+            "x": -52,
+            "z": -50,
+            "anchorOffset": 0
+          },
+          {
+            "id": "view-branch",
+            "m": 24,
+            "bearingDeg": 106.7,
+            "x": -28.67361319261257,
+            "z": -44.40208395778377,
+            "anchorOffset": 0
+          },
+          {
+            "id": "view-hairpin",
+            "m": 138.6,
+            "bearingDeg": 282.53,
+            "x": 21.134212267958503,
+            "z": -9.970175051564777,
+            "anchorOffset": 0
+          },
+          {
+            "id": "view-end",
+            "m": 223.55421912384577,
+            "bearingDeg": 236.31,
+            "x": -52,
+            "z": 26,
+            "anchorOffset": 0
+          }
+        ],
+        "omittedEvidence": {
+          "coast": 0,
+          "rail": 0,
+          "vegetation": 0,
+          "knownUses": 0
+        },
+        "forbiddenFieldsInInput": [],
+        "genericRuleSourceScan": [
+          {
+            "file": "build-scene.mjs",
+            "suspiciousLines": 0
+          },
+          {
+            "file": "facade.mjs",
+            "suspiciousLines": 0
+          },
+          {
+            "file": "geom.mjs",
+            "suspiciousLines": 0
+          },
+          {
+            "file": "dressing.mjs",
+            "suspiciousLines": 0
+          },
+          {
+            "file": "materials.mjs",
+            "suspiciousLines": 0
+          }
+        ],
+        "commonEntry": "generation/tools/generate.mjs -> pipeline.buildMapArtifacts -> readKamakura/readTiled -> buildGeometryModel"
+      }
+    },
+    "b2b": {
+      "rotate90": {
+        "maxPlanarErrorMetres": 0,
+        "maxVerticalErrorMetres": 0,
+        "worstRoutePoint": null,
+        "maxRoadErrorMetres": 0,
+        "maxBuildingFootprintErrorMetres": 0,
+        "maxViewpointErrorMetres": 0,
+        "maxViewBearingDiffDeg": 0,
+        "viewpoints": [
+          {
+            "id": "view-start",
+            "back": [
+              -52,
+              -50
+            ],
+            "orig": [
+              -52,
+              -50
+            ],
+            "bearingOrig": 102.53,
+            "bearingRot": 192.53,
+            "expectedBearing": 192.53
+          },
+          {
+            "id": "view-branch",
+            "back": [
+              -28.67361319261257,
+              -44.40208395778377
+            ],
+            "orig": [
+              -28.67361319261257,
+              -44.40208395778377
+            ],
+            "bearingOrig": 106.7,
+            "bearingRot": 196.7,
+            "expectedBearing": 196.7
+          },
+          {
+            "id": "view-hairpin",
+            "back": [
+              21.134212267958503,
+              -9.970175051564777
+            ],
+            "orig": [
+              21.134212267958503,
+              -9.970175051564777
+            ],
+            "bearingOrig": 282.53,
+            "bearingRot": 12.53,
+            "expectedBearing": 12.529999999999973
+          },
+          {
+            "id": "view-end",
+            "back": [
+              -52,
+              26
+            ],
+            "orig": [
+              -52,
+              26
+            ],
+            "bearingOrig": 236.31,
+            "bearingRot": 326.31,
+            "expectedBearing": 326.31
+          }
+        ],
+        "openings": [
+          {
+            "roadId": "road-branch-north",
+            "origSide": "left",
+            "rotSide": "left",
+            "sideSame": true,
+            "origM": [
+              64.058,
+              64.779
+            ],
+            "rotM": [
+              64.058,
+              64.779
+            ],
+            "mDiff": 0
+          }
+        ],
+        "rotatedGlbRouteSurfaceMaxResidual": 7.1e-7,
+        "oldSingleAxisCounterexample": {
+          "mainRoadPoints": 10,
+          "samples": 2001,
+          "originalOrientationMaxErrorMetres": 0,
+          "originalOrientationOver1m": 0,
+          "rotatedOver1m": 624,
+          "rotatedWorst": {
+            "i": 1157,
+            "m": 53.538,
+            "originalPoint": [
+              -0.928,
+              -45.512
+            ],
+            "rotatedPoint": [
+              45.512,
+              -0.928
+            ],
+            "axisX": -11.179,
+            "errorMetres": 56.691
+          },
+          "note": "旧样片按单轴 Z 排序插值的反例；新程序按路段顺序与里程采样，不用旧算法。"
+        }
+      },
+      "moveJunction": {
+        "oldJunctionLocal": [
+          10,
+          -34
+        ],
+        "newJunctionLocal": [
+          -8,
+          -38.5
+        ],
+        "expectedOldM": 64.058,
+        "expectedNewM": 45.504,
+        "newOpening": {
+          "roadId": "road-branch-north",
+          "sourceId": "road-branch-north",
+          "side": "left",
+          "mStart": 45.504,
+          "mEnd": 51.559,
+          "minCenterDistanceMetres": 0,
+          "widthMetres": 3.45,
+          "connectsToRoute": true
+        },
+        "oldOpeningStillPresent": false,
+        "untouchedMainRoadHashEqual": true,
+        "movedObjects": [
+          "layer:terrain",
+          "road:road-branch-north",
+          "route:walk-main"
+        ],
+        "branchConnections": [
+          {
+            "roadId": "road-branch-north",
+            "start": {
+              "x": -8,
+              "z": -38.5,
+              "distanceToOther": 0,
+              "nearestOnOther": {
+                "distance": 0,
+                "x": -8,
+                "z": -38.5,
+                "otherRoad": "road-main",
+                "segment": 2,
+                "t": 0.25
+              }
+            },
+            "end": {
+              "x": 24,
+              "z": -60,
+              "distanceToOther": 29.339863431974198
+            },
+            "connected": true
+          },
+          {
+            "roadId": "road-main",
+            "start": {
+              "x": -52,
+              "z": -50,
+              "distanceToOther": 45.47801666739657,
+              "nearestOnOther": {
+                "distance": 45.47801666739657,
+                "x": -8,
+                "z": -38.5,
+                "otherRoad": "road-branch-north",
+                "segment": 0,
+                "t": 0
+              }
+            },
+            "end": {
+              "x": -52,
+              "z": 26,
+              "distanceToOther": 78.07848615335726
+            },
+            "connected": false
+          }
+        ],
+        "routeUnchanged": true
+      },
+      "deleteBuilding": {
+        "deletedId": "bldg-inland-concave",
+        "removedObjectCount": 17,
+        "removedObjects": [
+          {
+            "id": "building:bldg-inland-concave",
+            "kind": "building"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f0/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f0/s1",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f0/s2",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f0/s3",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f1/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f1/s1",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f1/s2",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e0-2eee03a0/f1/s3",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e1-38c24096/f0/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e1-38c24096/f1/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e3-fee084bc/f0/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e3-fee084bc/f1/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e4-ef5f389f/f0/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e4-ef5f389f/f1/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e5-93ececc5/f0/s0",
+            "kind": "facade-module"
+          },
+          {
+            "id": "facade:bldg-inland-concave/e5-93ececc5/f1/s0",
+            "kind": "facade-module"
+          }
+        ],
+        "danglingFacades": 0,
+        "otherBuildingDiffs": 0,
+        "correctionInvalid": [
+          {
+            "correctionId": "corr-deleted-target-test",
+            "reason": "building_missing",
+            "target": {
+              "buildingId": "bldg-inland-concave",
+              "edgeId": "e0-2eee03a0",
+              "moduleId": "bldg-inland-concave/e0-2eee03a0/f0/s0",
+              "part": "facade-module/window"
+            }
+          }
+        ],
+        "deterministicSeedsPreserved": true
+      },
+      "invalidVariants": {
+        "missingScale": {
+          "calibrated": false,
+          "diagnostic": {
+            "code": "missing_scale",
+            "severity": "error",
+            "file": "generation/input/drawn-map.json",
+            "fields": [
+              "pixelsPerMetre",
+              "metresPerPixel"
+            ],
+            "message": "缺少米/像素比例；只能输出相对布局预览，不能当作已校准米制路线"
+          },
+          "sceneCalibrated": false,
+          "routeWalkable": false,
+          "previewHasWarning": true,
+          "acceptedAsMetric": false
+        },
+        "brokenRoute": {
+          "diagnostic": {
+            "code": "route_disconnected",
+            "severity": "error",
+            "routeId": "walk-main",
+            "from": {
+              "x": 40,
+              "z": 0,
+              "object": "walk-main-a"
+            },
+            "to": {
+              "x": 38,
+              "z": 0,
+              "object": "walk-main-b"
+            },
+            "gapMetres": 2,
+            "message": "路线存在断口；断口两端已定位，不假装连续"
+          },
+          "routeWalkable": false,
+          "routeConnected": false,
+          "breaks": [
+            {
+              "routeId": "walk-main",
+              "from": {
+                "x": 40,
+                "z": 0,
+                "object": "walk-main-a",
+                "pointIndex": 6
+              },
+              "to": {
+                "x": 38,
+                "z": 0,
+                "object": "walk-main-b",
+                "pointIndex": 0
+              },
+              "gapMetres": 2,
+              "toleranceMetres": 0.05,
+              "message": "路线段端点不连续，未自动补连"
+            }
+          ],
+          "autoConnected": false,
+          "expectedGapMetres": 11.314
+        }
+      }
+    },
+    "b2c": {
+      "boundary": {
+        "axis": "x",
+        "value": 27
+      },
+      "boundaryRun": {
+        "pass": true,
+        "issues": [],
+        "boundarySamples": 238,
+        "maxBoundaryDiff": 0.000001,
+        "worstBoundary": {
+          "x": 26.998,
+          "y": -7,
+          "z": -7,
+          "wholeY": 19.353350927611075,
+          "chunkY": 19.353349584328935,
+          "diff": 0.0000013432821397429962
+        },
+        "sideSamples": 316,
+        "maxSideDiff": 0.000001,
+        "worstSide": {
+          "x": 26.9,
+          "z": -7.5,
+          "wholeY": 19.35759632647656,
+          "combinedY": 19.357595055731224,
+          "diff": 0.000001270745336512391
+        },
+        "ownership": {
+          "left": [
+            "bldg-inland-concave",
+            "bldg-inland-entry",
+            "bldg-inland-hairpin",
+            "bldg-inland-small",
+            "bldg-inland-south"
+          ],
+          "right": [
+            "bldg-inland-boundary-block"
+          ],
+          "duplicate": [],
+          "missing": [],
+          "extra": []
+        }
+      },
+      "ownership": {
+        "left": {
+          "buildings": [
+            "bldg-inland-concave",
+            "bldg-inland-entry",
+            "bldg-inland-hairpin",
+            "bldg-inland-small",
+            "bldg-inland-south"
+          ],
+          "facadeCount": 45,
+          "clippedIds": [
+            "layer:terrain",
+            "marker:east-1m",
+            "marker:known-elevation",
+            "marker:origin",
+            "marker:south-1m",
+            "road:road-branch-north",
+            "road:road-main",
+            "route:walk-main"
+          ]
+        },
+        "right": {
+          "buildings": [
+            "bldg-inland-boundary-block"
+          ],
+          "facadeCount": 13,
+          "clippedIds": [
+            "layer:terrain",
+            "road:road-main",
+            "route:walk-main"
+          ]
+        },
+        "crossBoundaryBuilding": {
+          "id": "bldg-inland-boundary-block",
+          "owners": [
+            "right"
+          ],
+          "facadeCount": 13
+        }
+      },
+      "sharedOrigin": {
+        "pixel": {
+          "x": 700,
+          "y": 750
+        },
+        "pixelsPerMetre": 10,
+        "scaleSource": "pixelsPerMetre"
+      },
+      "sharedRouteIds": [
+        "walk-main"
+      ],
+      "sizes": {
+        "wholeStyledGlbBytes": 700220,
+        "leftStyledGlbBytes": 1121936,
+        "rightStyledGlbBytes": 419844,
+        "sumChunkBytes": 1541780,
+        "wholeObjects": 72,
+        "leftObjects": 58,
+        "rightObjects": 17,
+        "wholeTriangles": 12054,
+        "leftTriangles": 9068,
+        "rightTriangles": 3398
+      },
+      "faultDetection": {
+        "boundaryOffset": {
+          "fault": {
+            "type": "boundary-offset",
+            "side": "right",
+            "dy": 0.05
+          },
+          "detected": true,
+          "issues": [
+            {
+              "type": "boundary_height_mismatch",
+              "value": 0.05000114440917969,
+              "location": {
+                "x": 27.002,
+                "y": -66,
+                "z": -66,
+                "wholeY": 23.578947067260742,
+                "chunkY": 23.628948211669922,
+                "diff": 0.05000114440917969
+              }
+            },
+            {
+              "type": "side_height_mismatch",
+              "value": 0.05000114440917969,
+              "location": {
+                "x": 27.1,
+                "z": -66,
+                "wholeY": 23.578947067260742,
+                "combinedY": 23.628948211669922,
+                "diff": 0.05000114440917969
+              }
+            }
+          ],
+          "maxBoundaryDiff": 0.050001,
+          "worstBoundary": {
+            "x": 27.002,
+            "y": -66,
+            "z": -66,
+            "wholeY": 23.578947067260742,
+            "chunkY": 23.628948211669922,
+            "diff": 0.05000114440917969
+          },
+          "ownership": {
+            "left": [
+              "bldg-inland-concave",
+              "bldg-inland-entry",
+              "bldg-inland-hairpin",
+              "bldg-inland-small",
+              "bldg-inland-south"
+            ],
+            "right": [
+              "bldg-inland-boundary-block"
+            ],
+            "duplicate": [],
+            "missing": [],
+            "extra": []
+          }
+        },
+        "buildingId": {
+          "fault": {
+            "type": "building-id",
+            "side": "right",
+            "id": "bldg-inland-boundary-block",
+            "to": "bldg-inland-boundary-block-renamed"
+          },
+          "detected": true,
+          "issues": [
+            {
+              "type": "missing_building_owner",
+              "ids": [
+                "bldg-inland-boundary-block"
+              ]
+            },
+            {
+              "type": "unexpected_building_owner",
+              "ids": [
+                "bldg-inland-boundary-block-renamed"
+              ]
+            }
+          ],
+          "maxBoundaryDiff": 0.000001,
+          "worstBoundary": {
+            "x": 26.998,
+            "y": -7,
+            "z": -7,
+            "wholeY": 19.353350927611075,
+            "chunkY": 19.353349584328935,
+            "diff": 0.0000013432821397429962
+          },
+          "ownership": {
+            "left": [
+              "bldg-inland-concave",
+              "bldg-inland-entry",
+              "bldg-inland-hairpin",
+              "bldg-inland-small",
+              "bldg-inland-south"
+            ],
+            "right": [
+              "bldg-inland-boundary-block-renamed"
+            ],
+            "duplicate": [],
+            "missing": [
+              "bldg-inland-boundary-block"
+            ],
+            "extra": [
+              "bldg-inland-boundary-block-renamed"
+            ]
+          }
+        },
+        "buildingDrop": {
+          "fault": {
+            "type": "building-drop",
+            "side": "right",
+            "id": "bldg-inland-boundary-block"
+          },
+          "detected": true,
+          "issues": [
+            {
+              "type": "side_height_mismatch",
+              "value": 9.254209518432617,
+              "location": {
+                "x": 27.5,
+                "z": 0,
+                "wholeY": 27.969999313354492,
+                "combinedY": 18.715789794921875,
+                "diff": 9.254209518432617
+              }
+            },
+            {
+              "type": "missing_building_owner",
+              "ids": [
+                "bldg-inland-boundary-block"
+              ]
+            }
+          ],
+          "maxBoundaryDiff": 0.000001,
+          "worstBoundary": {
+            "x": 26.998,
+            "y": -7,
+            "z": -7,
+            "wholeY": 19.353350927611075,
+            "chunkY": 19.353349584328935,
+            "diff": 0.0000013432821397429962
+          },
+          "ownership": {
+            "left": [
+              "bldg-inland-concave",
+              "bldg-inland-entry",
+              "bldg-inland-hairpin",
+              "bldg-inland-small",
+              "bldg-inland-south"
+            ],
+            "right": [],
+            "duplicate": [],
+            "missing": [
+              "bldg-inland-boundary-block"
+            ],
+            "extra": []
+          }
+        },
+        "buildingDuplicate": {
+          "fault": {
+            "type": "building-duplicate",
+            "side": "left",
+            "id": "bldg-inland-boundary-block"
+          },
+          "detected": true,
+          "issues": [
+            {
+              "type": "duplicate_building_owner",
+              "ids": [
+                "bldg-inland-boundary-block"
+              ]
+            }
+          ],
+          "maxBoundaryDiff": 0.000001,
+          "worstBoundary": {
+            "x": 26.998,
+            "y": -7,
+            "z": -7,
+            "wholeY": 19.353350927611075,
+            "chunkY": 19.353349584328935,
+            "diff": 0.0000013432821397429962
+          },
+          "ownership": {
+            "left": [
+              "bldg-inland-boundary-block",
+              "bldg-inland-concave",
+              "bldg-inland-entry",
+              "bldg-inland-hairpin",
+              "bldg-inland-small",
+              "bldg-inland-south"
+            ],
+            "right": [
+              "bldg-inland-boundary-block"
+            ],
+            "duplicate": [
+              "bldg-inland-boundary-block"
+            ],
+            "missing": [],
+            "extra": []
+          }
+        }
+      },
+      "recoveryPass": true,
+      "browser": {
+        "status": "静态检查不判断浏览器行为，见 browser-suite.json",
+        "chunkViewerHtml": "dist/drawn/chunks/index.html",
+        "retest": "在显卡机用启用浏览器的脚本运行 chunks viewer，两块同时预载，按 53–63 类比双向走过边界并回望。"
+      },
+      "limitations": [
+        "两块同时预载验证接缝；未验证整城流送、按需卸载、内存峰值。",
+        "跨界建筑整栋归属右块；左块不含该楼且碰撞不重复，视觉由两块合并显示。"
+      ]
+    }
+  },
+  "ok": true
+}

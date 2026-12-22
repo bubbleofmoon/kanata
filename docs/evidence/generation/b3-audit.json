@@ -1,0 +1,1101 @@
+{
+  "ticket": "B3",
+  "generatedAt": "2026-12-22T12:37:47.454Z",
+  "checks": {
+    "b3a": {
+      "riskRecompute": {
+        "totalEdges": 599,
+        "shortEdgesBelow1m": 75,
+        "shortBuildings": 25,
+        "concaveBuildings": 45,
+        "fanUnsafeBuildings": 24,
+        "exactMatchWithGenerator": true
+      },
+      "samples": {
+        "shortIds": [
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32",
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163",
+          "bldg_24e10df3-7626-4f00-8b08-f0abc8950f1b",
+          "bldg_2f9fdb3c-65b8-4eac-9c0f-cf334ad2930d",
+          "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "bldg_58976896-70f7-4e06-8010-e22c4adb46df",
+          "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9",
+          "bldg_62faa3a5-8ce6-46f9-b9b1-c872a09111c4",
+          "bldg_63d81acd-9f87-4d60-8cd2-932127749744",
+          "bldg_6d25e4a5-18d1-4619-929a-cfac52dde699",
+          "bldg_75e98a42-e34e-4eb9-b3dd-4e5963890162",
+          "bldg_83ac478d-ad63-4773-b7f0-0974934c25c1",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_b2a06661-50cf-4f98-a8ef-743cc69f0352",
+          "bldg_b3d3c486-237c-4988-b8ed-96c24d1bf3d9",
+          "bldg_b59732c2-d961-4716-9a49-f13aeb94e661",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e",
+          "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32",
+          "bldg_d3efe528-b2dd-4356-aa41-04aec035f886",
+          "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397",
+          "bldg_e8134c08-a57c-44d8-a83c-3a0e60431216"
+        ],
+        "concaveSampleIds": [
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125",
+          "bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32",
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_1d88a3ee-cc4a-49bc-8410-fa570916bf1a",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163",
+          "bldg_24e10df3-7626-4f00-8b08-f0abc8950f1b",
+          "bldg_2f9fdb3c-65b8-4eac-9c0f-cf334ad2930d"
+        ],
+        "fanUnsafeIds": [
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125",
+          "bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163",
+          "bldg_2f9fdb3c-65b8-4eac-9c0f-cf334ad2930d",
+          "bldg_4ab5a9ca-8e4d-452e-949a-43919e339527",
+          "bldg_58976896-70f7-4e06-8010-e22c4adb46df",
+          "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9",
+          "bldg_68f3f6a6-77bc-4afe-944d-95587447c0ce",
+          "bldg_717b971b-70b0-4c12-a74d-64937fef3a2f",
+          "bldg_76f28ca3-b73b-423d-ac41-4b6633164b40",
+          "bldg_83ac478d-ad63-4773-b7f0-0974934c25c1",
+          "bldg_84801602-578b-4335-a0db-27daac609861",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_adf323c2-4daa-4f44-b0a7-08e85a4bfdec",
+          "bldg_afa10758-fc77-4695-9c6a-fd1468d91aa9",
+          "bldg_b01fa963-2a7a-4a87-a951-e2d8aedc45ba",
+          "bldg_b3d3c486-237c-4988-b8ed-96c24d1bf3d9",
+          "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397",
+          "bldg_d61cc360-3f46-4906-ae8a-b02fe3a73a1e",
+          "bldg_ea7e2f34-18a4-4f09-847f-aa9a1c059cca",
+          "bldg_fe0ea36b-9d18-4423-a3bc-e5cc3a321cd8"
+        ],
+        "overlaps": {
+          "shortAndConcave": 24,
+          "shortAndFanUnsafe": 12,
+          "concaveAndFanUnsafe": 24,
+          "allThree": [
+            "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+            "bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32",
+            "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163",
+            "bldg_2f9fdb3c-65b8-4eac-9c0f-cf334ad2930d",
+            "bldg_58976896-70f7-4e06-8010-e22c4adb46df",
+            "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9",
+            "bldg_83ac478d-ad63-4773-b7f0-0974934c25c1",
+            "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b",
+            "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+            "bldg_b3d3c486-237c-4988-b8ed-96c24d1bf3d9",
+            "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397"
+          ]
+        }
+      },
+      "targetBuilding": {
+        "id": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "edges": 14,
+        "shortEdgeIndices": [
+          5
+        ],
+        "shortEdgeLengths": [
+          0.7788
+        ],
+        "concave": true,
+        "fanUnsafe": true,
+        "roofType": "flat",
+        "roofReason": "fan_unsafe_contour_triangulated_flat",
+        "wallTriangles": 28,
+        "projectedRoofArea": 115.537,
+        "footprintArea": 115.537,
+        "roofOutsideTriangles": 0,
+        "streetEdges": [
+          {
+            "edgeId": "e0-4307d573",
+            "edgeIndex": 0,
+            "length": 2.344,
+            "frontageGap": 7.1092,
+            "facingDot": 0.6899,
+            "nearestRoadId": "feature:670830281"
+          },
+          {
+            "edgeId": "e13-9627e093",
+            "edgeIndex": 13,
+            "length": 1.599,
+            "frontageGap": 7.7268,
+            "facingDot": 0.9561,
+            "nearestRoadId": "feature:670830281"
+          },
+          {
+            "edgeId": "e12-8f2a0917",
+            "edgeIndex": 12,
+            "length": 10.842,
+            "frontageGap": 8.6418,
+            "facingDot": 0.9656,
+            "nearestRoadId": "feature:714693026"
+          },
+          {
+            "edgeId": "e1-063ad846",
+            "edgeIndex": 1,
+            "length": 7.981,
+            "frontageGap": 9.6356,
+            "facingDot": 0.4589,
+            "nearestRoadId": "feature:670830281"
+          },
+          {
+            "edgeId": "e3-d404c05f",
+            "edgeIndex": 3,
+            "length": 2.157,
+            "frontageGap": 14.7353,
+            "facingDot": 0.3866,
+            "nearestRoadId": "feature:670830281"
+          }
+        ],
+        "thresholdChecks": [
+          {
+            "edgeId": "e0-4307d573",
+            "edgeIndex": 0,
+            "length": 2.344,
+            "thresholdDelta": 0.999,
+            "ok": false,
+            "reason": "too_narrow"
+          },
+          {
+            "edgeId": "e13-9627e093",
+            "edgeIndex": 13,
+            "length": 1.599,
+            "thresholdDelta": 1.009,
+            "ok": false,
+            "reason": "too_narrow"
+          },
+          {
+            "edgeId": "e12-8f2a0917",
+            "edgeIndex": 12,
+            "length": 10.842,
+            "thresholdDelta": 0.799,
+            "ok": false,
+            "reason": "ground_above_floor"
+          },
+          {
+            "edgeId": "e1-063ad846",
+            "edgeIndex": 1,
+            "length": 7.981,
+            "thresholdDelta": 1.034,
+            "ok": false,
+            "reason": "ground_above_floor"
+          },
+          {
+            "edgeId": "e3-d404c05f",
+            "edgeIndex": 3,
+            "length": 2.157,
+            "thresholdDelta": 0.972,
+            "ok": false,
+            "reason": "too_narrow"
+          }
+        ],
+        "entranceEdgeId": null,
+        "entranceFallback": "threshold_above_floor",
+        "windowModules": 18,
+        "fallbackReasons": [
+          "insufficient_margin:e13-9627e093"
+        ],
+        "glbNodeStats": {
+          "id": "building:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "kind": "building",
+          "layer": "building",
+          "geometryHash": "7cd270ec60a5801ac9a1ae2f2b5d23b4f883aa7949d49d2582f4a9154c425635",
+          "sourceId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "source": "Kamakura City / MLIT PLATEAU 2024, 52397460 LOD1",
+          "base": 29.33,
+          "height": 7.4,
+          "top": 36.73,
+          "eave": 36.73,
+          "roofType": "flat",
+          "roofReason": "fan_unsafe_contour_triangulated_flat",
+          "footprintArea": 115.537,
+          "usage": "unknown",
+          "centroid": [
+            37.2029,
+            -54.2279
+          ],
+          "wallSegmentCount": 14,
+          "shortEdgeCount": 1,
+          "concave": true,
+          "fanUnsafe": true,
+          "roofTrianglesInside": true
+        }
+      },
+      "shellChecks": {
+        "buildingsChecked": 71,
+        "wallsChecked": 1198,
+        "roofTrianglesChecked": 537,
+        "shellViolations": 0,
+        "roofViolations": 0,
+        "facadeViolations": 0,
+        "windowDepthViolations": 0,
+        "shortEdgesWithModules": 0,
+        "allUsageUnknown": true,
+        "deepSamples": [
+          {
+            "buildingId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+            "roofType": "flat",
+            "roofReason": "fan_unsafe_contour_triangulated_flat",
+            "wallTriangles": 18,
+            "edges": 9,
+            "projectedRoofArea": 82.526,
+            "footprintArea": 82.526,
+            "modules": 22,
+            "entranceEdgeId": null,
+            "entranceFallback": "threshold_above_floor",
+            "thresholdChecks": [
+              {
+                "edgeId": "e5-fa41d158",
+                "edgeIndex": 5,
+                "length": 3.273,
+                "thresholdDelta": 2.03,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e6-b254c6a7",
+                "edgeIndex": 6,
+                "length": 10.287,
+                "thresholdDelta": 2.089,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e7-c284d7dd",
+                "edgeIndex": 7,
+                "length": 4.271,
+                "thresholdDelta": 1.174,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e0-6d4fdb13",
+                "edgeIndex": 0,
+                "length": 2.878,
+                "thresholdDelta": 1.854,
+                "ok": false,
+                "reason": "too_narrow"
+              },
+              {
+                "edgeId": "e2-4d5d2fc5",
+                "edgeIndex": 2,
+                "length": 0.974,
+                "thresholdDelta": 2.091,
+                "ok": false,
+                "reason": "too_narrow"
+              },
+              {
+                "edgeId": "e1-d38dec45",
+                "edgeIndex": 1,
+                "length": 2.273,
+                "thresholdDelta": 1.902,
+                "ok": false,
+                "reason": "too_narrow"
+              }
+            ]
+          },
+          {
+            "buildingId": "bldg_068d8fef-557c-418d-88d2-e1e67b2a10da",
+            "roofType": "pyramid",
+            "roofReason": "safe_fan_pyramid",
+            "wallTriangles": 8,
+            "edges": 4,
+            "projectedRoofArea": 84.996,
+            "footprintArea": 84.996,
+            "modules": 19,
+            "entranceEdgeId": null,
+            "entranceFallback": "threshold_above_floor",
+            "thresholdChecks": [
+              {
+                "edgeId": "e0-1e89f04c",
+                "edgeIndex": 0,
+                "length": 9.272,
+                "thresholdDelta": 1.177,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e3-705f97ed",
+                "edgeIndex": 3,
+                "length": 9.162,
+                "thresholdDelta": 1.824,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e1-e06804ff",
+                "edgeIndex": 1,
+                "length": 9.162,
+                "thresholdDelta": 1.78,
+                "ok": false,
+                "reason": "ground_above_floor"
+              }
+            ]
+          },
+          {
+            "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "roofType": "flat",
+            "roofReason": "fan_unsafe_contour_triangulated_flat",
+            "wallTriangles": 28,
+            "edges": 14,
+            "projectedRoofArea": 115.537,
+            "footprintArea": 115.537,
+            "modules": 18,
+            "entranceEdgeId": null,
+            "entranceFallback": "threshold_above_floor",
+            "thresholdChecks": [
+              {
+                "edgeId": "e0-4307d573",
+                "edgeIndex": 0,
+                "length": 2.344,
+                "thresholdDelta": 0.999,
+                "ok": false,
+                "reason": "too_narrow"
+              },
+              {
+                "edgeId": "e13-9627e093",
+                "edgeIndex": 13,
+                "length": 1.599,
+                "thresholdDelta": 1.009,
+                "ok": false,
+                "reason": "too_narrow"
+              },
+              {
+                "edgeId": "e12-8f2a0917",
+                "edgeIndex": 12,
+                "length": 10.842,
+                "thresholdDelta": 0.799,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e1-063ad846",
+                "edgeIndex": 1,
+                "length": 7.981,
+                "thresholdDelta": 1.034,
+                "ok": false,
+                "reason": "ground_above_floor"
+              },
+              {
+                "edgeId": "e3-d404c05f",
+                "edgeIndex": 3,
+                "length": 2.157,
+                "thresholdDelta": 0.972,
+                "ok": false,
+                "reason": "too_narrow"
+              }
+            ]
+          }
+        ]
+      },
+      "facadeChecks": {
+        "summary": {
+          "windows": 1107,
+          "entrances": 25,
+          "balconies": 27,
+          "buildingsWithEntrance": 25,
+          "entranceFallbacks": [
+            {
+              "buildingId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_068d8fef-557c-418d-88d2-e1e67b2a10da",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_1cbbd7bf-ddeb-4032-ac9a-7880065d4bb1",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_1d88a3ee-cc4a-49bc-8410-fa570916bf1a",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_23c52a67-f809-4dcb-884f-427add38902e",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_24e10df3-7626-4f00-8b08-f0abc8950f1b",
+              "reason": "no_street_facing_edge"
+            },
+            {
+              "buildingId": "bldg_250e4ead-d9f5-4bdf-8d3b-dd21e2925f3e",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_2f9fdb3c-65b8-4eac-9c0f-cf334ad2930d",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_2fb623dc-e0c1-4ada-8fae-d00f226bdb01",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_34b2b7ae-52e5-427e-9a9f-137c5e59529e",
+              "reason": "no_street_facing_edge"
+            },
+            {
+              "buildingId": "bldg_41285b0c-f965-409c-b340-c9d7a86823d3",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_4737d316-98a8-4a82-ae13-32968508ca7c",
+              "reason": "no_street_facing_edge"
+            },
+            {
+              "buildingId": "bldg_4ab5a9ca-8e4d-452e-949a-43919e339527",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_58976896-70f7-4e06-8010-e22c4adb46df",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_62bf8f03-c1b7-4437-a6e0-bf905a1d3fdb",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_63d81acd-9f87-4d60-8cd2-932127749744",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_683b292e-7413-4279-a68f-e8c2e4555b58",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_68655ba8-7589-4747-8109-c11f8b50adc3",
+              "reason": "threshold_too_high"
+            },
+            {
+              "buildingId": "bldg_68f3f6a6-77bc-4afe-944d-95587447c0ce",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_6feb9baa-3ac7-47ad-b592-3cbfd4fba184",
+              "reason": "no_street_facing_edge"
+            },
+            {
+              "buildingId": "bldg_75e98a42-e34e-4eb9-b3dd-4e5963890162",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_76f28ca3-b73b-423d-ac41-4b6633164b40",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_77078b70-6127-4802-9407-d0909a172302",
+              "reason": "insufficient_margin_for_entrance"
+            },
+            {
+              "buildingId": "bldg_79de3c00-df30-447e-a344-3b0fee4b4a68",
+              "reason": "no_street_facing_edge"
+            },
+            {
+              "buildingId": "bldg_83ac478d-ad63-4773-b7f0-0974934c25c1",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_84801602-578b-4335-a0db-27daac609861",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_adf323c2-4daa-4f44-b0a7-08e85a4bfdec",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_afa10758-fc77-4695-9c6a-fd1468d91aa9",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_b90a1a19-9ffa-4e63-8559-875f8f17a10b",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_d3efe528-b2dd-4356-aa41-04aec035f886",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_d65280eb-60c7-46d3-9ed4-a9ace53ea431",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_e8134c08-a57c-44d8-a83c-3a0e60431216",
+              "reason": "insufficient_margin_for_entrance"
+            },
+            {
+              "buildingId": "bldg_ed823b3c-0614-4bf5-8492-7ddac8540121",
+              "reason": "no_street_facing_edge"
+            },
+            {
+              "buildingId": "bldg_ed8e023e-4444-487d-bcd6-7fc20091188b",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_f1910209-1ca5-4087-a069-4c2b96232d34",
+              "reason": "threshold_above_floor"
+            },
+            {
+              "buildingId": "bldg_fc998a47-a71a-4c9a-ae9d-526033a9bc4f",
+              "reason": "insufficient_margin_for_entrance"
+            }
+          ],
+          "edgeFallbacks": [
+            "bldg_02c68924-9429-4939-ab7f-676971c24e81:short_edge:e2-4d5d2fc5",
+            "bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32:insufficient_margin:e24-a306400d",
+            "bldg_1a1add04-5b76-4865-9152-59df9a8da13e:short_edge:e1-df27bc95",
+            "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:short_edge:e1-5276ee79",
+            "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:short_edge:e7-d56106ef",
+            "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:short_edge:e9-2fe63db3",
+            "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:insufficient_margin:e16-68f42bc9",
+            "bldg_4ab5a9ca-8e4d-452e-949a-43919e339527:insufficient_margin:e6-8fd6dab2",
+            "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9:short_edge:e1-fd5fcf16",
+            "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9:insufficient_margin:e3-37f4182d",
+            "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9:insufficient_margin:e5-36af1dcb",
+            "bldg_62faa3a5-8ce6-46f9-b9b1-c872a09111c4:short_edge:e6-1382e98a",
+            "bldg_6d25e4a5-18d1-4619-929a-cfac52dde699:short_edge:e3-781d1b66",
+            "bldg_76f28ca3-b73b-423d-ac41-4b6633164b40:insufficient_margin:e6-93486828",
+            "bldg_84801602-578b-4335-a0db-27daac609861:insufficient_margin:e6-5c49440c",
+            "bldg_84801602-578b-4335-a0db-27daac609861:insufficient_margin:e9-2369aff1",
+            "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8:insufficient_margin:e13-9627e093",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e4-7b46baa8",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e5-a31ee364",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:insufficient_margin:e6-dc779039",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e7-96c6a325",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e8-acafea3a",
+            "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e9-6c86aa0f",
+            "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e4-efedc023",
+            "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e5-780d0d1f",
+            "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:insufficient_margin:e6-0d545941",
+            "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e7-73c26486",
+            "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e8-ae7a1916",
+            "bldg_b01fa963-2a7a-4a87-a951-e2d8aedc45ba:insufficient_margin:e3-4fa7913e",
+            "bldg_b2a06661-50cf-4f98-a8ef-743cc69f0352:insufficient_margin:e6-94831838",
+            "bldg_b59732c2-d961-4716-9a49-f13aeb94e661:short_edge:e5-0973e0f1",
+            "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e2-08cc365a",
+            "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e3-829e9da0",
+            "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e4-827b720c",
+            "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e5-a6fd9bd1",
+            "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e6-e67d01f2",
+            "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e7-f3579bfc",
+            "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32:insufficient_margin:e3-ba0f4dc0",
+            "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32:short_edge:e7-ef685ed5",
+            "bldg_d3efe528-b2dd-4356-aa41-04aec035f886:short_edge:e3-d87d8f21",
+            "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397:short_edge:e11-b1fe9c8e",
+            "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397:insufficient_margin:e14-820e8445",
+            "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397:insufficient_margin:e16-b850e0f0",
+            "bldg_e8134c08-a57c-44d8-a83c-3a0e60431216:short_edge:e0-d4075195"
+          ]
+        },
+        "windowModules": 1107,
+        "entranceModules": 25,
+        "balconyModules": 27,
+        "fallbackEdgeReasons": [
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81:short_edge:e2-4d5d2fc5",
+          "bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32:insufficient_margin:e24-a306400d",
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e:short_edge:e1-df27bc95",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:short_edge:e1-5276ee79",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:short_edge:e7-d56106ef",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:short_edge:e9-2fe63db3",
+          "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163:insufficient_margin:e16-68f42bc9",
+          "bldg_4ab5a9ca-8e4d-452e-949a-43919e339527:insufficient_margin:e6-8fd6dab2",
+          "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9:short_edge:e1-fd5fcf16",
+          "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9:insufficient_margin:e3-37f4182d",
+          "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9:insufficient_margin:e5-36af1dcb",
+          "bldg_62faa3a5-8ce6-46f9-b9b1-c872a09111c4:short_edge:e6-1382e98a",
+          "bldg_6d25e4a5-18d1-4619-929a-cfac52dde699:short_edge:e3-781d1b66",
+          "bldg_76f28ca3-b73b-423d-ac41-4b6633164b40:insufficient_margin:e6-93486828",
+          "bldg_84801602-578b-4335-a0db-27daac609861:insufficient_margin:e6-5c49440c",
+          "bldg_84801602-578b-4335-a0db-27daac609861:insufficient_margin:e9-2369aff1",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8:insufficient_margin:e13-9627e093",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e4-7b46baa8",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e5-a31ee364",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:insufficient_margin:e6-dc779039",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e7-96c6a325",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e8-acafea3a",
+          "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b:short_edge:e9-6c86aa0f",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e4-efedc023",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e5-780d0d1f",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:insufficient_margin:e6-0d545941",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e7-73c26486",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499:short_edge:e8-ae7a1916",
+          "bldg_b01fa963-2a7a-4a87-a951-e2d8aedc45ba:insufficient_margin:e3-4fa7913e",
+          "bldg_b2a06661-50cf-4f98-a8ef-743cc69f0352:insufficient_margin:e6-94831838",
+          "bldg_b59732c2-d961-4716-9a49-f13aeb94e661:short_edge:e5-0973e0f1",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e2-08cc365a",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e3-829e9da0",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e4-827b720c",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e5-a6fd9bd1",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e6-e67d01f2",
+          "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e:short_edge:e7-f3579bfc",
+          "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32:insufficient_margin:e3-ba0f4dc0",
+          "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32:short_edge:e7-ef685ed5",
+          "bldg_d3efe528-b2dd-4356-aa41-04aec035f886:short_edge:e3-d87d8f21",
+          "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397:short_edge:e11-b1fe9c8e",
+          "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397:insufficient_margin:e14-820e8445",
+          "bldg_d60e042d-6bcd-41cd-aa56-b42124e8d397:insufficient_margin:e16-b850e0f0",
+          "bldg_e8134c08-a57c-44d8-a83c-3a0e60431216:short_edge:e0-d4075195"
+        ],
+        "entranceFallbacks": [
+          {
+            "buildingId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_068d8fef-557c-418d-88d2-e1e67b2a10da",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_1cbbd7bf-ddeb-4032-ac9a-7880065d4bb1",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_1d88a3ee-cc4a-49bc-8410-fa570916bf1a",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_23c52a67-f809-4dcb-884f-427add38902e",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_24e04f92-cc0a-40e6-81b3-9612fda18163",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_24e10df3-7626-4f00-8b08-f0abc8950f1b",
+            "reason": "no_street_facing_edge"
+          },
+          {
+            "buildingId": "bldg_250e4ead-d9f5-4bdf-8d3b-dd21e2925f3e",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_2f9fdb3c-65b8-4eac-9c0f-cf334ad2930d",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_2fb623dc-e0c1-4ada-8fae-d00f226bdb01",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_34b2b7ae-52e5-427e-9a9f-137c5e59529e",
+            "reason": "no_street_facing_edge"
+          },
+          {
+            "buildingId": "bldg_41285b0c-f965-409c-b340-c9d7a86823d3",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_4737d316-98a8-4a82-ae13-32968508ca7c",
+            "reason": "no_street_facing_edge"
+          },
+          {
+            "buildingId": "bldg_4ab5a9ca-8e4d-452e-949a-43919e339527",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_58976896-70f7-4e06-8010-e22c4adb46df",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_5b1a1a62-257c-4b36-9077-b0f13525a7c9",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_62bf8f03-c1b7-4437-a6e0-bf905a1d3fdb",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_63d81acd-9f87-4d60-8cd2-932127749744",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_683b292e-7413-4279-a68f-e8c2e4555b58",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_68655ba8-7589-4747-8109-c11f8b50adc3",
+            "reason": "threshold_too_high"
+          },
+          {
+            "buildingId": "bldg_68f3f6a6-77bc-4afe-944d-95587447c0ce",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_6feb9baa-3ac7-47ad-b592-3cbfd4fba184",
+            "reason": "no_street_facing_edge"
+          },
+          {
+            "buildingId": "bldg_75e98a42-e34e-4eb9-b3dd-4e5963890162",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_76f28ca3-b73b-423d-ac41-4b6633164b40",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_77078b70-6127-4802-9407-d0909a172302",
+            "reason": "insufficient_margin_for_entrance"
+          },
+          {
+            "buildingId": "bldg_79de3c00-df30-447e-a344-3b0fee4b4a68",
+            "reason": "no_street_facing_edge"
+          },
+          {
+            "buildingId": "bldg_83ac478d-ad63-4773-b7f0-0974934c25c1",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_84801602-578b-4335-a0db-27daac609861",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_909bf4f9-6137-4b6e-b534-3978a38c2d8b",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_adf323c2-4daa-4f44-b0a7-08e85a4bfdec",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_afa10758-fc77-4695-9c6a-fd1468d91aa9",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_b90a1a19-9ffa-4e63-8559-875f8f17a10b",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_be49e054-1b3a-4ba8-b5d1-26095076cf32",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_d3efe528-b2dd-4356-aa41-04aec035f886",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_d65280eb-60c7-46d3-9ed4-a9ace53ea431",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_e8134c08-a57c-44d8-a83c-3a0e60431216",
+            "reason": "insufficient_margin_for_entrance"
+          },
+          {
+            "buildingId": "bldg_ed823b3c-0614-4bf5-8492-7ddac8540121",
+            "reason": "no_street_facing_edge"
+          },
+          {
+            "buildingId": "bldg_ed8e023e-4444-487d-bcd6-7fc20091188b",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_f1910209-1ca5-4087-a069-4c2b96232d34",
+            "reason": "threshold_above_floor"
+          },
+          {
+            "buildingId": "bldg_fc998a47-a71a-4c9a-ae9d-526033a9bc4f",
+            "reason": "insufficient_margin_for_entrance"
+          }
+        ],
+        "inferredPartsNote": "门窗、阳台、遮阳与入口位置为规则生成/艺术演绎；用途保持未知，不按面积判学校。"
+      },
+      "fallbacks": {
+        "shortEdgePlainWallCount": 28,
+        "insufficientMarginPlainWallCount": 16,
+        "roofFlatFallbackCount": 31,
+        "roofPyramidCount": 40,
+        "roofOutsideTriangles": 0
+      }
+    },
+    "b3b": {
+      "correction": {
+        "id": "corr-b3b-sample-window-e12-f0-s1",
+        "record": {
+          "id": "corr-b3b-sample-window-e12-f0-s1",
+          "target": {
+            "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "edgeId": "e12-8f2a0917",
+            "moduleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+            "part": "facade-module/window"
+          },
+          "original": {
+            "kind": "window",
+            "width": 1.541,
+            "height": 1.4,
+            "params": {
+              "frameDepth": 0.14,
+              "frameBar": 0.12,
+              "awning": false
+            }
+          },
+          "new": {
+            "kind": "window",
+            "widthScale": 1.05,
+            "frameDepth": 0.26,
+            "frameBar": 0.14,
+            "awning": true
+          },
+          "reason": "自检样本：加深一扇临街窗的窗框出挑并加遮阳板，检验校正独立保存、重建复用、撤销与失效报告。",
+          "author": "B 线执行者自检记录",
+          "createdAt": "2026-12-20",
+          "appliesOnlyTo": "副本；不进入干净初稿"
+        },
+        "targetBuilding": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "targetModuleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+        "originalFromClean": {
+          "width": 1.541,
+          "height": 1.4,
+          "frameDepth": 0.14,
+          "frameBar": 0.12,
+          "awning": false
+        },
+        "applied": {
+          "correctionId": "corr-b3b-sample-window-e12-f0-s1",
+          "target": {
+            "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "edgeId": "e12-8f2a0917",
+            "moduleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+            "part": "facade-module/window"
+          },
+          "original": {
+            "kind": "window",
+            "width": 1.541,
+            "height": 1.4,
+            "params": {
+              "frameDepth": 0.14,
+              "frameBar": 0.12,
+              "awning": false
+            }
+          },
+          "newValue": {
+            "kind": "window",
+            "widthScale": 1.05,
+            "frameDepth": 0.26,
+            "frameBar": 0.14,
+            "awning": true
+          },
+          "reason": "自检样本：加深一扇临街窗的窗框出挑并加遮阳板，检验校正独立保存、重建复用、撤销与失效报告。",
+          "applied": true
+        },
+        "changedObjects": [
+          "facade:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1"
+        ],
+        "otherObjectChanges": 0,
+        "buildingShellsUnchanged": 71,
+        "baseHeightFootprintRouteTerrainUnchanged": true,
+        "glbReadback": {
+          "node": "facade:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+          "extras": {
+            "id": "facade:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+            "kind": "facade-module",
+            "layer": "facade",
+            "geometryHash": "d9403cacb3c789a8d881019b07c91e5b753d9acae4f17834796c7297f068f204",
+            "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "moduleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+            "edgeId": "e12-8f2a0917",
+            "edgeIndex": 12,
+            "floor": 0,
+            "slot": 1,
+            "moduleKind": "window",
+            "baseKind": "window",
+            "source": "correction:corr-b3b-sample-window-e12-f0-s1",
+            "correctionId": "corr-b3b-sample-window-e12-f0-s1",
+            "wallSegment": {
+              "a": [
+                29.82,
+                -56.68
+              ],
+              "b": [
+                39.25,
+                -62.03
+              ]
+            }
+          },
+          "geometryHashClean": "469e9f66b58d6b0f110c68618021ddbfd8262eedd502c011f51d306f467ae18e",
+          "geometryHashCorrected": "d9403cacb3c789a8d881019b07c91e5b753d9acae4f17834796c7297f068f204",
+          "bboxClean": {
+            "min": [
+              32.5052,
+              30.465,
+              -59.4158
+            ],
+            "max": [
+              34.3043,
+              32.185,
+              -58.2417
+            ]
+          },
+          "bboxCorrected": {
+            "min": [
+              32.1708,
+              30.41,
+              -59.8768
+            ],
+            "max": [
+              34.397,
+              32.435,
+              -58.2068
+            ]
+          }
+        },
+        "webReadback": {
+          "htmlEmbedsCorrection": true,
+          "browserVisual": "静态检查不判断浏览器行为，见 browser-suite.json"
+        }
+      },
+      "rebuild": {
+        "emptyOutputRebuildMatchesDist": true,
+        "hashes": {
+          "rebuiltHashes": {
+            "styled": "d9a5a4dcbe31b781aabee19d05034a2c8b86417e9d5161fabf705cd556d50411",
+            "scene": "6056d7c569503a19fdc8e4262c3951d74342794c7154096d95ea793c57dd7449"
+          },
+          "distCorrHashes": {
+            "styled": "d9a5a4dcbe31b781aabee19d05034a2c8b86417e9d5161fabf705cd556d50411",
+            "scene": "6056d7c569503a19fdc8e4262c3951d74342794c7154096d95ea793c57dd7449"
+          }
+        },
+        "inputOrderPermutation": {
+          "correctionPersisted": true,
+          "otherGeometryStable": true
+        },
+        "unrelatedAppearanceParameter": {
+          "changed": "template variation.wall.colors / palette.terrain",
+          "appearanceChanged": true,
+          "correctionPersisted": true
+        },
+        "undo": {
+          "restoresOriginalModuleHash": true,
+          "allOtherObjectsUnchanged": true,
+          "byteIdenticalToCleanDraft": true
+        }
+      },
+      "invalidations": {
+        "deletedTarget": {
+          "invalid": [
+            {
+              "correctionId": "corr-b3b-sample-window-e12-f0-s1",
+              "target": {
+                "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+                "edgeId": "e12-8f2a0917",
+                "moduleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+                "part": "facade-module/window"
+              },
+              "applied": false,
+              "reason": "building_missing",
+              "message": "目标建筑 bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8 不存在，未迁移到邻栋",
+              "originalReason": "自检样本：加深一扇临街窗的窗框出挑并加遮阳板，检验校正独立保存、重建复用、撤销与失效报告。"
+            }
+          ],
+          "applied": 0,
+          "noMigrationToNeighbor": true,
+          "otherObjectsUnchanged": true
+        },
+        "splitWallSegment": {
+          "insertedMidpointOnEdgeIndex": 12,
+          "invalid": [
+            {
+              "correctionId": "corr-b3b-sample-window-e12-f0-s1",
+              "target": {
+                "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+                "edgeId": "e12-8f2a0917",
+                "moduleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+                "part": "facade-module/window"
+              },
+              "applied": false,
+              "reason": "wall_segment_changed",
+              "message": "目标墙段 e12-8f2a0917 的端点已变化（可能被拆分），校正判为失效",
+              "originalReason": "自检样本：加深一扇临街窗的窗框出挑并加遮阳板，检验校正独立保存、重建复用、撤销与失效报告。"
+            }
+          ],
+          "applied": 0,
+          "noMigrationToNeighbor": true
+        }
+      },
+      "cleanVsCorrected": {
+        "cleanDraft": "dist/kamakura（corrections.applied=0、invalid=0；用于 B4/B5）",
+        "correctedCopy": "dist/corrected-b3b/kamakura（仅 1 个部位校正，不进入初稿）",
+        "editTime": {
+          "humanMinutes": "未测（无人工编辑会话）",
+          "automatedRebuildMs": 443.73
+        },
+        "cleanSceneSha256": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866",
+        "correctedSceneSha256": "6056d7c569503a19fdc8e4262c3951d74342794c7154096d95ea793c57dd7449"
+      }
+    }
+  },
+  "ok": true
+}

@@ -1,0 +1,856 @@
+{
+  "compressionlevel": -1,
+  "height": 1300,
+  "width": 1400,
+  "infinite": false,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.10.2",
+  "type": "map",
+  "version": "1.10",
+  "tileheight": 10,
+  "tilewidth": 10,
+  "properties": [
+    {
+      "name": "mapKind",
+      "type": "string",
+      "value": "fictional"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "value": "内陆弯路"
+    },
+    {
+      "name": "author",
+      "type": "string",
+      "value": "KANATA B-line original authoring (project license)"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "value": "generation/input/authoring/draw-drawn-map.mjs"
+    },
+    {
+      "name": "license",
+      "type": "string",
+      "value": "PolyForm Noncommercial License 1.0.0 (project original)"
+    },
+    {
+      "name": "axis",
+      "type": "string",
+      "value": "X east, Y up, Z south"
+    },
+    {
+      "name": "pixelsPerMetre",
+      "type": "int",
+      "value": 10
+    },
+    {
+      "name": "pixelOrigin",
+      "type": "string",
+      "value": "700,750"
+    },
+    {
+      "name": "elevationModel",
+      "type": "string",
+      "value": "plane"
+    },
+    {
+      "name": "elevationRefA",
+      "type": "string",
+      "value": "-52,-50"
+    },
+    {
+      "name": "elevA_Metres",
+      "type": "float",
+      "value": 22.4
+    },
+    {
+      "name": "elevationRefB",
+      "type": "string",
+      "value": "-52,26"
+    },
+    {
+      "name": "elevB_Metres",
+      "type": "float",
+      "value": 16.8
+    },
+    {
+      "name": "terrainStepMetres",
+      "type": "int",
+      "value": 2
+    },
+    {
+      "name": "terrainExtentLocal",
+      "type": "string",
+      "value": "-65,-70,65,50"
+    },
+    {
+      "name": "routeConnectionToleranceMetres",
+      "type": "float",
+      "value": 0.05
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "terrain",
+      "type": "objectgroup",
+      "draworder": "topobject",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "terrain-extent",
+          "type": "terrain",
+          "x": 50,
+          "y": 50,
+          "width": 1300,
+          "height": 1200,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "role",
+              "type": "string",
+              "value": "terrain-extent"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1300,
+              "y": 0
+            },
+            {
+              "x": 1300,
+              "y": 1200
+            },
+            {
+              "x": 0,
+              "y": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "roads",
+      "type": "objectgroup",
+      "draworder": "topobject",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 2,
+          "name": "road-main",
+          "type": "road",
+          "x": 180,
+          "y": 250,
+          "width": 940,
+          "height": 760,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "residential"
+            },
+            {
+              "name": "knownLengthMetres",
+              "type": "float",
+              "value": 223.554219
+            }
+          ],
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 180,
+              "y": 40
+            },
+            {
+              "x": 380,
+              "y": 100
+            },
+            {
+              "x": 620,
+              "y": 160
+            },
+            {
+              "x": 820,
+              "y": 240
+            },
+            {
+              "x": 940,
+              "y": 360
+            },
+            {
+              "x": 920,
+              "y": 500
+            },
+            {
+              "x": 820,
+              "y": 420
+            },
+            {
+              "x": 640,
+              "y": 380
+            },
+            {
+              "x": 520,
+              "y": 500
+            },
+            {
+              "x": 320,
+              "y": 620
+            },
+            {
+              "x": 120,
+              "y": 680
+            },
+            {
+              "x": 0,
+              "y": 760
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "road-branch-north",
+          "type": "road",
+          "x": 800,
+          "y": 150,
+          "width": 140,
+          "height": 260,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "service"
+            },
+            {
+              "name": "connectsTo",
+              "type": "string",
+              "value": "road-main"
+            }
+          ],
+          "polyline": [
+            {
+              "x": 0,
+              "y": 260
+            },
+            {
+              "x": 80,
+              "y": 140
+            },
+            {
+              "x": 140,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "walk",
+      "type": "objectgroup",
+      "draworder": "topobject",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 4,
+          "name": "walk-main",
+          "type": "walk",
+          "x": 180,
+          "y": 250,
+          "width": 940,
+          "height": 760,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "routeId",
+              "type": "string",
+              "value": "walk-main"
+            },
+            {
+              "name": "widthMetres",
+              "type": "float",
+              "value": 3.6
+            }
+          ],
+          "polyline": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 180,
+              "y": 40
+            },
+            {
+              "x": 380,
+              "y": 100
+            },
+            {
+              "x": 620,
+              "y": 160
+            },
+            {
+              "x": 820,
+              "y": 240
+            },
+            {
+              "x": 940,
+              "y": 360
+            },
+            {
+              "x": 920,
+              "y": 500
+            },
+            {
+              "x": 820,
+              "y": 420
+            },
+            {
+              "x": 640,
+              "y": 380
+            },
+            {
+              "x": 520,
+              "y": 500
+            },
+            {
+              "x": 320,
+              "y": 620
+            },
+            {
+              "x": 120,
+              "y": 680
+            },
+            {
+              "x": 0,
+              "y": 760
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "buildings",
+      "type": "objectgroup",
+      "draworder": "topobject",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 5,
+          "name": "bldg-inland-entry",
+          "type": "building",
+          "x": 200,
+          "y": 320,
+          "width": 100,
+          "height": 80,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "sourceId",
+              "type": "string",
+              "value": "bldg-inland-entry"
+            },
+            {
+              "name": "heightMetres",
+              "type": "float",
+              "value": 7.5
+            },
+            {
+              "name": "baseMetres",
+              "type": "float",
+              "value": 21.58
+            },
+            {
+              "name": "baseSource",
+              "type": "string",
+              "value": "author from plane elevation at footprint centroid"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 100,
+              "y": 0
+            },
+            {
+              "x": 100,
+              "y": 30
+            },
+            {
+              "x": 70,
+              "y": 30
+            },
+            {
+              "x": 70,
+              "y": 60
+            },
+            {
+              "x": 100,
+              "y": 60
+            },
+            {
+              "x": 100,
+              "y": 80
+            },
+            {
+              "x": 8,
+              "y": 80
+            },
+            {
+              "x": 8,
+              "y": 70
+            },
+            {
+              "x": 0,
+              "y": 70
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "bldg-inland-concave",
+          "type": "building",
+          "x": 620,
+          "y": 450,
+          "width": 120,
+          "height": 70,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "sourceId",
+              "type": "string",
+              "value": "bldg-inland-concave"
+            },
+            {
+              "name": "heightMetres",
+              "type": "float",
+              "value": 8.6
+            },
+            {
+              "name": "baseMetres",
+              "type": "float",
+              "value": 20.71
+            },
+            {
+              "name": "baseSource",
+              "type": "string",
+              "value": "author from plane elevation at footprint centroid"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 120,
+              "y": 0
+            },
+            {
+              "x": 120,
+              "y": 25
+            },
+            {
+              "x": 80,
+              "y": 25
+            },
+            {
+              "x": 80,
+              "y": 50
+            },
+            {
+              "x": 120,
+              "y": 50
+            },
+            {
+              "x": 120,
+              "y": 70
+            },
+            {
+              "x": 0,
+              "y": 70
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "bldg-inland-boundary-block",
+          "type": "building",
+          "x": 930,
+          "y": 710,
+          "width": 90,
+          "height": 80,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "sourceId",
+              "type": "string",
+              "value": "bldg-inland-boundary-block"
+            },
+            {
+              "name": "heightMetres",
+              "type": "float",
+              "value": 9.2
+            },
+            {
+              "name": "baseMetres",
+              "type": "float",
+              "value": 18.77
+            },
+            {
+              "name": "baseSource",
+              "type": "string",
+              "value": "author from plane elevation at footprint centroid"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 90,
+              "y": 0
+            },
+            {
+              "x": 90,
+              "y": 80
+            },
+            {
+              "x": 0,
+              "y": 80
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "bldg-inland-hairpin",
+          "type": "building",
+          "x": 920,
+          "y": 550,
+          "width": 60,
+          "height": 70,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "sourceId",
+              "type": "string",
+              "value": "bldg-inland-hairpin"
+            },
+            {
+              "name": "heightMetres",
+              "type": "float",
+              "value": 6.8
+            },
+            {
+              "name": "baseMetres",
+              "type": "float",
+              "value": 19.98
+            },
+            {
+              "name": "baseSource",
+              "type": "string",
+              "value": "author from plane elevation at footprint centroid"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 60,
+              "y": 0
+            },
+            {
+              "x": 60,
+              "y": 70
+            },
+            {
+              "x": 0,
+              "y": 70
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "bldg-inland-south",
+          "type": "building",
+          "x": 360,
+          "y": 790,
+          "width": 100,
+          "height": 60,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "sourceId",
+              "type": "string",
+              "value": "bldg-inland-south"
+            },
+            {
+              "name": "heightMetres",
+              "type": "float",
+              "value": 6.2
+            },
+            {
+              "name": "baseMetres",
+              "type": "float",
+              "value": 18.25
+            },
+            {
+              "name": "baseSource",
+              "type": "string",
+              "value": "author from plane elevation at footprint centroid"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 100,
+              "y": 0
+            },
+            {
+              "x": 100,
+              "y": 60
+            },
+            {
+              "x": 0,
+              "y": 60
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "bldg-inland-small",
+          "type": "building",
+          "x": 560,
+          "y": 870,
+          "width": 60,
+          "height": 60,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "sourceId",
+              "type": "string",
+              "value": "bldg-inland-small"
+            },
+            {
+              "name": "heightMetres",
+              "type": "float",
+              "value": 4.6
+            },
+            {
+              "name": "baseMetres",
+              "type": "float",
+              "value": 17.66
+            },
+            {
+              "name": "baseSource",
+              "type": "string",
+              "value": "author from plane elevation at footprint centroid"
+            }
+          ],
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 60,
+              "y": 0
+            },
+            {
+              "x": 60,
+              "y": 60
+            },
+            {
+              "x": 0,
+              "y": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "views",
+      "type": "objectgroup",
+      "draworder": "topobject",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 11,
+          "name": "view-start",
+          "type": "view",
+          "x": 180,
+          "y": 250,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "point": true,
+          "visible": true,
+          "properties": [
+            {
+              "name": "routeId",
+              "type": "string",
+              "value": "walk-main"
+            },
+            {
+              "name": "atMetres",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "bearingDeg",
+              "type": "float",
+              "value": 102.53
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "入口高侧"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "view-branch",
+          "type": "view",
+          "x": 413.263868,
+          "y": 305.97916,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "point": true,
+          "visible": true,
+          "properties": [
+            {
+              "name": "routeId",
+              "type": "string",
+              "value": "walk-main"
+            },
+            {
+              "name": "atMetres",
+              "type": "int",
+              "value": 24
+            },
+            {
+              "name": "bearingDeg",
+              "type": "float",
+              "value": 106.7
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "支路口前"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "view-hairpin",
+          "type": "view",
+          "x": 911.342123,
+          "y": 650.298249,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "point": true,
+          "visible": true,
+          "properties": [
+            {
+              "name": "routeId",
+              "type": "string",
+              "value": "walk-main"
+            },
+            {
+              "name": "atMetres",
+              "type": "float",
+              "value": 138.6
+            },
+            {
+              "name": "bearingDeg",
+              "type": "float",
+              "value": 282.53
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "回弯外侧"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "view-end",
+          "type": "view",
+          "x": 180,
+          "y": 1010,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "point": true,
+          "visible": true,
+          "properties": [
+            {
+              "name": "routeId",
+              "type": "string",
+              "value": "walk-main"
+            },
+            {
+              "name": "atMetres",
+              "type": "float",
+              "value": 223.6
+            },
+            {
+              "name": "bearingDeg",
+              "type": "float",
+              "value": 236.31
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "终点低侧"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

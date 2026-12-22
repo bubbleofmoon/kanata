@@ -1,0 +1,839 @@
+{
+  "schema": "kanata.b5-browser/1",
+  "startedAt": "2026-12-22T12:37:58.536Z",
+  "ok": true,
+  "shots": [
+    {
+      "version": "reference",
+      "name": "hill-summer",
+      "file": "stills/reference-hill-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "646764d8a7eb8b7e69959160b469bb788cf260fb29790cc0a5c9af55504aa183",
+      "camera": {
+        "m": 0,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -6.030427403433858,
+          21.817299013577998,
+          -98.7635849105957
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "reference",
+      "name": "middle-summer",
+      "file": "stills/reference-middle-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "74fe79f5af7b81b6c553c7c17d60dc16d806b0d929473d7e1141d3ac154ed130",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "reference",
+      "name": "reverse-summer",
+      "file": "stills/reference-reverse-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "a0619a777b9581f540cb28856b5158466ebb08e8cc76da18f1726b24fcbfdcbe",
+      "camera": {
+        "m": 58,
+        "bearing": 355,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          0.08726646259971638,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "reference",
+      "name": "end-summer",
+      "file": "stills/reference-end-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "be4672f04ed690e05e3894adb28c88325c9717be2d51a150cc34cbec36654459",
+      "camera": {
+        "m": 92.54560596748617,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          0.6047187072745093,
+          12.37329378187302,
+          -6.665875637460413
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "reference",
+      "name": "middle-spring",
+      "file": "stills/reference-middle-spring.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "71d2e5be4f1a95dc31a4e5142f549b3a6da1e3334f37f1ce073d8648ebc1e59e",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "spring",
+        "white": false
+      }
+    },
+    {
+      "version": "reference",
+      "name": "middle-white",
+      "file": "stills/reference-middle-white.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "024caee17dada8170154eadb4e163796c6e436f9eb0034a12324065e1acf8d97",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": true
+      }
+    },
+    {
+      "version": "auto",
+      "name": "hill-summer",
+      "file": "stills/auto-hill-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "51816e6bcce563ba9de1b85fc3da996bf095ae0d518792a71b597a2d9e1b5573",
+      "camera": {
+        "m": 0,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -6.030427403433858,
+          21.817299013577998,
+          -98.7635849105957
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "auto",
+      "name": "middle-summer",
+      "file": "stills/auto-middle-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "ffe08b3d743483b3e8c5a905c702f9f035a22383b05b204d7dc6544fb792b60a",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "auto",
+      "name": "reverse-summer",
+      "file": "stills/auto-reverse-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "e46b319315f9fed388d3c1c8093848f17b20bab09a97cb65e8a171c60097b143",
+      "camera": {
+        "m": 58,
+        "bearing": 355,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          0.08726646259971638,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "auto",
+      "name": "end-summer",
+      "file": "stills/auto-end-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "8f0e9bf48b135b38c1829e887d24f734fc257b8098f5bb25f6d7a8059e7213fd",
+      "camera": {
+        "m": 92.54560596748617,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          0.6047187072745093,
+          12.37329378187302,
+          -6.665875637460413
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "auto",
+      "name": "middle-spring",
+      "file": "stills/auto-middle-spring.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "5ee0e71095fc35b5a0272e9662a4e0a824dd336b418ef6a0df38d293b68dc515",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "spring",
+        "white": false
+      }
+    },
+    {
+      "version": "auto",
+      "name": "middle-white",
+      "file": "stills/auto-middle-white.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "2d652a6a0762c8c6004d66c4c3a86eb00561d7a877080338f58ad0c585d80226",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": true
+      }
+    },
+    {
+      "version": "auto",
+      "name": "middle-restoration-summer",
+      "file": "stills/auto-middle-restoration-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "338b66e2b00f411337eac7b1f3ec306321e3dbc525e398ccb65eca3089fd091a",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ]
+      }
+    },
+    {
+      "version": "repaired",
+      "name": "hill-summer",
+      "file": "stills/repaired-hill-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "49aa781a13ede17f6afd9ebfd85d03b8823f764bce2ef14d655186b77d83f0d8",
+      "camera": {
+        "m": 0,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -6.030427403433858,
+          21.817299013577998,
+          -98.7635849105957
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "repaired",
+      "name": "middle-summer",
+      "file": "stills/repaired-middle-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "325c04b0247a1f63c8e17e997f2c2d67d5b3304487faa3d627d8015bf339c17c",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "repaired",
+      "name": "reverse-summer",
+      "file": "stills/repaired-reverse-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "e46b319315f9fed388d3c1c8093848f17b20bab09a97cb65e8a171c60097b143",
+      "camera": {
+        "m": 58,
+        "bearing": 355,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          0.08726646259971638,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "repaired",
+      "name": "end-summer",
+      "file": "stills/repaired-end-summer.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "8f0e9bf48b135b38c1829e887d24f734fc257b8098f5bb25f6d7a8059e7213fd",
+      "camera": {
+        "m": 92.54560596748617,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          0.6047187072745093,
+          12.37329378187302,
+          -6.665875637460413
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": false
+      }
+    },
+    {
+      "version": "repaired",
+      "name": "middle-spring",
+      "file": "stills/repaired-middle-spring.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "6aa6372c30d8f0af6bb5ef7fe3e7cd2369f66cdf238d00c754468ac236417231",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "spring",
+        "white": false
+      }
+    },
+    {
+      "version": "repaired",
+      "name": "middle-white",
+      "file": "stills/repaired-middle-white.webp",
+      "buffer": [
+        1440,
+        900
+      ],
+      "pngSha256": "c8d54b148cc977eb0c78e1f7b918982756fc2729a8f5fe08bd6a34ab4735d77a",
+      "camera": {
+        "m": 58,
+        "bearing": 175,
+        "pitch": -0.09,
+        "time": 4.6,
+        "zoom": 1,
+        "eye": [
+          -0.5343882855062243,
+          16.103317435716033,
+          -41.06675607391408
+        ],
+        "fov": 56,
+        "rotation": [
+          -0.09,
+          3.2288591161895095,
+          0
+        ],
+        "season": "summer",
+        "white": true
+      }
+    }
+  ],
+  "motion": [
+    {
+      "version": "reference",
+      "kind": "walk",
+      "frames": 57,
+      "stepSeconds": 0.25,
+      "video": "motion/reference-walk.mp4",
+      "videoBytes": 7380984,
+      "frameMetadata": "motion/reference-walk-frames.json",
+      "ffmpegExit": 0,
+      "note": "逐帧机位与时刻见 frameMetadata；两版同时间步，不裁掉缺失景物。"
+    },
+    {
+      "version": "reference",
+      "kind": "train",
+      "frames": 67,
+      "stepSeconds": 0.25,
+      "video": "motion/reference-train.mp4",
+      "videoBytes": 1038932,
+      "frameMetadata": "motion/reference-train-frames.json",
+      "ffmpegExit": 0,
+      "note": "逐帧机位与时刻见 frameMetadata；两版同时间步，不裁掉缺失景物。"
+    },
+    {
+      "version": "auto",
+      "kind": "walk",
+      "frames": 57,
+      "stepSeconds": 0.25,
+      "video": "motion/auto-walk.mp4",
+      "videoBytes": 484728,
+      "frameMetadata": "motion/auto-walk-frames.json",
+      "ffmpegExit": 0,
+      "note": "逐帧机位与时刻见 frameMetadata；两版同时间步，不裁掉缺失景物。"
+    },
+    {
+      "version": "auto",
+      "kind": "train",
+      "frames": 67,
+      "stepSeconds": 0.25,
+      "video": "motion/auto-train.mp4",
+      "videoBytes": 70559,
+      "frameMetadata": "motion/auto-train-frames.json",
+      "ffmpegExit": 0,
+      "note": "逐帧机位与时刻见 frameMetadata；两版同时间步，不裁掉缺失景物。"
+    },
+    {
+      "version": "repaired",
+      "kind": "walk",
+      "frames": 57,
+      "stepSeconds": 0.25,
+      "video": "motion/repaired-walk.mp4",
+      "videoBytes": 485234,
+      "frameMetadata": "motion/repaired-walk-frames.json",
+      "ffmpegExit": 0,
+      "note": "逐帧机位与时刻见 frameMetadata；两版同时间步，不裁掉缺失景物。"
+    },
+    {
+      "version": "repaired",
+      "kind": "train",
+      "frames": 67,
+      "stepSeconds": 0.25,
+      "video": "motion/repaired-train.mp4",
+      "videoBytes": 70559,
+      "frameMetadata": "motion/repaired-train-frames.json",
+      "ffmpegExit": 0,
+      "note": "逐帧机位与时刻见 frameMetadata；两版同时间步，不裁掉缺失景物。"
+    }
+  ],
+  "pairs": [
+    {
+      "pairId": "pair-01",
+      "station": "hill"
+    },
+    {
+      "pairId": "pair-02",
+      "station": "middle"
+    },
+    {
+      "pairId": "pair-03",
+      "station": "reverse"
+    },
+    {
+      "pairId": "pair-04",
+      "station": "end"
+    }
+  ],
+  "browser": "Chrome 159.0.8154.110",
+  "reference": {
+    "errors": [],
+    "requests": [],
+    "cameraStations": [
+      {
+        "id": "hill",
+        "m": 0,
+        "bearingDeg": 175,
+        "label": "坡顶朝海"
+      },
+      {
+        "id": "middle",
+        "m": 58,
+        "bearingDeg": 175,
+        "label": "58 米朝海"
+      },
+      {
+        "id": "reverse",
+        "m": 58,
+        "bearingDeg": 355,
+        "label": "58 米回望"
+      },
+      {
+        "id": "end",
+        "m": 92.545606,
+        "bearingDeg": 175,
+        "label": "终点道口前"
+      }
+    ]
+  },
+  "auto": {
+    "errors": [],
+    "requests": [],
+    "cameraStations": [
+      {
+        "id": "hill",
+        "m": 0,
+        "bearingDeg": 175,
+        "label": "坡顶朝海"
+      },
+      {
+        "id": "middle",
+        "m": 58,
+        "bearingDeg": 175,
+        "label": "58 米朝海"
+      },
+      {
+        "id": "reverse",
+        "m": 58,
+        "bearingDeg": 355,
+        "label": "58 米回望"
+      },
+      {
+        "id": "end",
+        "m": 92.545606,
+        "bearingDeg": 175,
+        "label": "终点道口前"
+      }
+    ]
+  },
+  "repaired": {
+    "errors": [],
+    "requests": [],
+    "cameraStations": [
+      {
+        "id": "hill",
+        "m": 0,
+        "bearingDeg": 175,
+        "label": "坡顶朝海"
+      },
+      {
+        "id": "middle",
+        "m": 58,
+        "bearingDeg": 175,
+        "label": "58 米朝海"
+      },
+      {
+        "id": "reverse",
+        "m": 58,
+        "bearingDeg": 355,
+        "label": "58 米回望"
+      },
+      {
+        "id": "end",
+        "m": 92.545606,
+        "bearingDeg": 175,
+        "label": "终点道口前"
+      }
+    ]
+  },
+  "cameraChecks": [
+    {
+      "station": "hill",
+      "version": "reference",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "hill",
+      "version": "auto",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "hill",
+      "version": "repaired",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "middle",
+      "version": "reference",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "middle",
+      "version": "auto",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "middle",
+      "version": "repaired",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "reverse",
+      "version": "reference",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "reverse",
+      "version": "auto",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "reverse",
+      "version": "repaired",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "end",
+      "version": "reference",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "end",
+      "version": "auto",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    },
+    {
+      "station": "end",
+      "version": "repaired",
+      "distance": 0,
+      "height": 0,
+      "same": true
+    }
+  ],
+  "finishedAt": "2026-12-22T12:40:17.643Z"
+}

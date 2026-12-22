@@ -1,0 +1,25 @@
+{
+  "name": "kanata-generation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/generate.mjs",
+    "generate": "node tools/generate.mjs --clean",
+    "build:variants": "node tools/build-variants.mjs",
+    "check": "node tools/verify-all.mjs",
+    "test": "node tools/verify-all.mjs",
+    "test:node": "node tools/verify-all.mjs",
+    "test:browser": "node tools/check-browser.mjs && node tools/browser-suite.mjs",
+    "b5": "node tools/b5-browser.mjs",
+    "perf": "node tools/perf.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

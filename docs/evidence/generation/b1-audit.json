@@ -1,0 +1,2471 @@
+{
+  "ticket": "B1",
+  "generatedAt": "2026-12-22T12:49:24.340Z",
+  "checks": {
+    "inventory": {
+      "files": [
+        {
+          "group": "kamakura",
+          "key": "kamakura",
+          "path": "examples/kamakura/data/kamakura.json",
+          "bytes": 16133,
+          "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+          "expected": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+          "matches": true,
+          "license": "ODbL 1.0",
+          "source": "OpenStreetMap / 原样片 b384281 快照",
+          "attribution": "© OpenStreetMap contributors"
+        },
+        {
+          "group": "kamakura",
+          "key": "terrain",
+          "path": "examples/kamakura/data/terrain.json",
+          "bytes": 56518,
+          "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+          "expected": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+          "matches": true,
+          "license": "CC BY 4.0",
+          "source": "Kanagawa FY2021 09md5232 0.5g（旧版重采样为 2 米并取整为分米）",
+          "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）"
+        },
+        {
+          "group": "kamakura",
+          "key": "plateau",
+          "path": "examples/kamakura/data/plateau.json",
+          "bytes": 16024,
+          "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+          "expected": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+          "matches": true,
+          "license": "PDL 1.0 / CC BY 4.0 兼容",
+          "source": "Kamakura City / MLIT PLATEAU 2024 LOD1（筛选后）",
+          "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。"
+        },
+        {
+          "group": "kamakura",
+          "key": "earth-reference",
+          "path": "examples/kamakura/assets/earth.webp",
+          "bytes": 2793046,
+          "sha256": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+          "expected": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+          "matches": true,
+          "license": "公有领域",
+          "source": "Natural Earth I",
+          "attribution": null
+        },
+        {
+          "group": "drawn",
+          "key": "map",
+          "path": "generation/input/drawn-map.json",
+          "bytes": 18485,
+          "sha256": "73575c00050170c100105df7d85a696df5a6110b469d9019c4286c3ab9adb709",
+          "expected": "73575c00050170c100105df7d85a696df5a6110b469d9019c4286c3ab9adb709",
+          "matches": true,
+          "license": "PolyForm Noncommercial 1.0.0（项目原创）",
+          "source": "generation/input/authoring/draw-drawn-map.mjs（原创作者脚本）",
+          "attribution": null
+        },
+        {
+          "group": "drawn",
+          "key": "notes",
+          "path": "generation/input/drawn-map.notes.json",
+          "bytes": 3149,
+          "sha256": "f061a2b14e563764c36462a4caf1342490cadfee3385b7408460f3e6e6509600",
+          "expected": "f061a2b14e563764c36462a4caf1342490cadfee3385b7408460f3e6e6509600",
+          "matches": true,
+          "license": "PolyForm Noncommercial 1.0.0（项目原创）",
+          "source": "原创",
+          "attribution": null
+        }
+      ],
+      "allHashesMatch": true
+    },
+    "b1a": {
+      "targetId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+      "sourceBase": 29.33,
+      "sourceHeight": 7.4,
+      "sourceTop": 36.73,
+      "exportedExtras": {
+        "id": "building:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "kind": "building",
+        "layer": "building",
+        "geometryHash": "7cd270ec60a5801ac9a1ae2f2b5d23b4f883aa7949d49d2582f4a9154c425635",
+        "sourceId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "source": "Kamakura City / MLIT PLATEAU 2024, 52397460 LOD1",
+        "base": 29.33,
+        "height": 7.4,
+        "top": 36.73,
+        "eave": 36.73,
+        "roofType": "flat",
+        "roofReason": "fan_unsafe_contour_triangulated_flat",
+        "footprintArea": 115.537,
+        "usage": "unknown",
+        "centroid": [
+          37.2029,
+          -54.2279
+        ],
+        "wallSegmentCount": 14,
+        "shortEdgeCount": 1,
+        "concave": true,
+        "fanUnsafe": true,
+        "roofTrianglesInside": true
+      },
+      "bbox": {
+        "min": [
+          29.81999969482422,
+          28.13835906982422,
+          -62.029998779296875
+        ],
+        "max": [
+          44.02000045776367,
+          36.72999954223633,
+          -49.869998931884766
+        ],
+        "center": [
+          36.920000076293945,
+          32.43417930603027,
+          -55.94999885559082
+        ]
+      },
+      "footprintSpanErrors": {
+        "xMin": 3.051757815342171e-7,
+        "xMax": 4.5776366874861196e-7,
+        "zMin": 0.0000012207031261368684,
+        "zMax": 0.0000010681152318170462
+      },
+      "topError": 4.5776366874861196e-7,
+      "baseInExtras": 29.33,
+      "heightInExtras": 7.4,
+      "wallDepthBelowBase": 1.1916409301757795,
+      "stats": {
+        "vertices": 92,
+        "triangles": 40,
+        "missingNormal": 0,
+        "missingUv": 0,
+        "missingColor": 0,
+        "nonUnitNormals": 0,
+        "colorComps": 4,
+        "materials": [
+          "roof",
+          "wall"
+        ]
+      },
+      "wallEdgeCountFromExtras": 14,
+      "shortEdgeCountFromExtras": 1,
+      "concaveFromExtras": true,
+      "fanUnsafeFromExtras": true,
+      "roofTypeFromExtras": "flat",
+      "roofTrianglesInside": true,
+      "markers": {
+        "roles": [
+          {
+            "role": "origin",
+            "readbackCenter": [
+              0,
+              10.300000190734863,
+              0
+            ],
+            "expected": [
+              0,
+              10.3,
+              0
+            ],
+            "horizontalError": 0,
+            "verticalError": 1.9073486257070726e-7,
+            "extras": {
+              "id": "marker:origin",
+              "kind": "marker",
+              "layer": "marker",
+              "geometryHash": "ca12a4805982f8bd5aeabf56baff6946280530d4e59852070f3d18ad7a919da5",
+              "markerId": "marker-origin",
+              "role": "origin",
+              "expectedPosition": [
+                0,
+                10.3,
+                0
+              ],
+              "toleranceMetres": 0.01,
+              "source": "computed from input",
+              "note": "局部米制原点 (0,0)，Y 取该处地面高程"
+            }
+          },
+          {
+            "role": "east-1m",
+            "readbackCenter": [
+              1.0000000298023224,
+              10.300000190734863,
+              0
+            ],
+            "expected": [
+              1,
+              10.3,
+              0
+            ],
+            "horizontalError": 2.9802322387695312e-8,
+            "verticalError": 1.9073486257070726e-7,
+            "extras": {
+              "id": "marker:east-1m",
+              "kind": "marker",
+              "layer": "marker",
+              "geometryHash": "ead6b6c6114e1004eab03bfb458a7583b10f039ed188b2aff6b4040f6aa98837",
+              "markerId": "marker-east-1m",
+              "role": "east-1m",
+              "expectedPosition": [
+                1,
+                10.3,
+                0
+              ],
+              "toleranceMetres": 0.01,
+              "source": "computed from input",
+              "note": "原点向东 1 米"
+            }
+          },
+          {
+            "role": "south-1m",
+            "readbackCenter": [
+              0,
+              10.300000190734863,
+              1.0000000298023224
+            ],
+            "expected": [
+              0,
+              10.3,
+              1
+            ],
+            "horizontalError": 2.9802322387695312e-8,
+            "verticalError": 1.9073486257070726e-7,
+            "extras": {
+              "id": "marker:south-1m",
+              "kind": "marker",
+              "layer": "marker",
+              "geometryHash": "6f7cc48ff9a4abe6ac932703037f46458791a153d3983b2eed11b2fe944eec5b",
+              "markerId": "marker-south-1m",
+              "role": "south-1m",
+              "expectedPosition": [
+                0,
+                10.3,
+                1
+              ],
+              "toleranceMetres": 0.01,
+              "source": "computed from input",
+              "note": "原点向南 1 米"
+            }
+          },
+          {
+            "role": "known-elevation",
+            "readbackCenter": [
+              -10.821988582611084,
+              22.05759048461914,
+              -98.47908401489258
+            ],
+            "expected": [
+              -10.82198849679791,
+              22.05759079743833,
+              -98.47908132791194
+            ],
+            "horizontalError": 0.000002688350579839149,
+            "verticalError": 3.128191892187715e-7,
+            "extras": {
+              "id": "marker:known-elevation",
+              "kind": "marker",
+              "layer": "marker",
+              "geometryHash": "63329e23ccaa235a4e6897b51632a637c5e7caed54f19f727e7995e981e99a5f",
+              "markerId": "marker-elevation",
+              "role": "known-elevation",
+              "expectedPosition": [
+                -10.821988497,
+                22.057590797,
+                -98.479081328
+              ],
+              "toleranceMetres": 0.01,
+              "source": "computed from input",
+              "note": "路线最高节点（已知非零标高）"
+            }
+          }
+        ],
+        "maxHorizontalError": 0.000002688350579839149,
+        "maxVerticalError": 3.128191892187715e-7
+      },
+      "sampleNodeCount": 23,
+      "noOtherBuildings": true,
+      "localOriginDeclared": true,
+      "sourceMapping": true
+    },
+    "b1b": {
+      "buildings": {
+        "count": 71,
+        "uniqueIds": 71,
+        "sourceBaseHeightMismatches": 0
+      },
+      "terrain": {
+        "step": 2,
+        "cols": 111,
+        "rows": 129,
+        "xmin": -110,
+        "zmin": -192,
+        "missingCount": 852,
+        "sampleMissing": [
+          {
+            "row": 114,
+            "col": 0,
+            "x": -110,
+            "z": 36
+          },
+          {
+            "row": 114,
+            "col": 1,
+            "x": -108,
+            "z": 36
+          },
+          {
+            "row": 114,
+            "col": 2,
+            "x": -106,
+            "z": 36
+          },
+          {
+            "row": 114,
+            "col": 3,
+            "x": -104,
+            "z": 36
+          },
+          {
+            "row": 114,
+            "col": 4,
+            "x": -102,
+            "z": 36
+          }
+        ],
+        "fill": {
+          "method": "8-neighbor iterative average for render mesh only; raw sample ignores null weights",
+          "filledCells": 852,
+          "passes": 14,
+          "remainingUnfilled": 0
+        },
+        "grading": {
+          "rule": "road/route corridor cross-section graded toward route profile and road bed; outside corridor untouched",
+          "affectedVertices": 3261,
+          "maxDeltaMetres": 6.05,
+          "routeCorridorRule": "inner=halfWidth+0.8m target=routeY-0.045m; outer=halfWidth+4.0m blend to filled terrain"
+        },
+        "rawDecimetresSha256": "c33e6de969f08d73e97cc78843579ae89ccf1bf21d31ffc09f31ae667ca58ac0"
+      },
+      "layers": {
+        "sourceLayerExpect": {
+          "terrain": 1,
+          "road": 51,
+          "building": 71,
+          "rail": 4,
+          "coast": 1
+        },
+        "geometryLayerCounts": {
+          "building": 71,
+          "coast": 2,
+          "facade": 1159,
+          "terrain": 1,
+          "marker": 4,
+          "rail": 4,
+          "road": 52
+        },
+        "sourceRoadIds": 51,
+        "exportedRoadNodes": 51,
+        "railNodes": 4,
+        "coastNodes": 1,
+        "seaNodes": 1
+      },
+      "route": {
+        "lengthMetres": 92.54560596748617,
+        "startElevationMetres": 20.177299013577997,
+        "endElevationMetres": 10.73329378187302,
+        "nodeCount": 5,
+        "viewpoints": [
+          {
+            "id": "view-0",
+            "m": 0,
+            "bearingDeg": 174,
+            "x": -6.030427403433858,
+            "y": 20.177299013577997,
+            "z": -98.7635849105957
+          },
+          {
+            "id": "view-1",
+            "m": 28.880699456907795,
+            "bearingDeg": 171,
+            "x": -4.3186227230373575,
+            "y": 17.492837647527264,
+            "z": -69.9336607716666
+          },
+          {
+            "id": "view-2",
+            "m": 52.94514112425047,
+            "bearingDeg": 175,
+            "x": -0.9800790855136685,
+            "y": 15.01019281627838,
+            "z": -46.101928162783786
+          },
+          {
+            "id": "view-3",
+            "m": 82.34745425432666,
+            "bearingDeg": 185,
+            "x": 1.6123455069671526,
+            "y": 11.82921356885291,
+            "z": -16.81412605795947
+          },
+          {
+            "id": "view-4",
+            "m": 92.54560596748617,
+            "bearingDeg": 184,
+            "x": 0.6047187072745093,
+            "y": 10.73329378187302,
+            "z": -6.665875637460413
+          }
+        ],
+        "walkable": true,
+        "endRestriction": "route length clamp in viewer; ends north of crossing"
+      },
+      "routeProfileSamples": {
+        "sampleCount": 2001,
+        "maxHorizontalErrorMetres": 1.4238583238573986e-14,
+        "maxVerticalErrorMetres": 3.552713678800501e-15,
+        "worstHorizontal": {
+          "m": 8.005194916187554,
+          "i": 173
+        },
+        "worstVertical": {
+          "m": 0.7866376507236325,
+          "i": 17
+        },
+        "comparisonTarget": "原始快照剖面（非实地测量）"
+      },
+      "verticalRays": {
+        "count": 187,
+        "streetSurfaceLiftMetres": 0.01,
+        "maxResidualMetres": 4.3344648915401296e-7,
+        "worstResidual": {
+          "m": 0,
+          "routeY": 20.177299013577997,
+          "roadHit": 20.187299447024486,
+          "residual": 4.3344648915401296e-7
+        },
+        "terrainAboveRoadCount": 0,
+        "topHitNotRouteCount": 0,
+        "maxTerrainBelowRoadMetres": 0.09873638657797557,
+        "sampling": "0 至终点每 0.5 米并在终点另取，共 187 处；读回自 base.glb 三角面",
+        "perRay": [
+          {
+            "m": 0,
+            "road": 20.187299447024486,
+            "terrain": 20.08856306044651,
+            "routeY": 20.177299013577997,
+            "residual": 4.3344648915401296e-7
+          },
+          {
+            "m": 0.5,
+            "road": 20.140824438653954,
+            "terrain": 20.070676445354202,
+            "routeY": 20.13082400749208,
+            "residual": 4.3116187399029615e-7
+          },
+          {
+            "m": 1,
+            "road": 20.0943494308985,
+            "terrain": 20.039349222761498,
+            "routeY": 20.08434900140616,
+            "residual": 4.294923401457901e-7
+          },
+          {
+            "m": 1.5,
+            "road": 20.047874423143046,
+            "terrain": 19.992874118050548,
+            "routeY": 20.037873995320243,
+            "residual": 4.278228027485703e-7
+          },
+          {
+            "m": 2,
+            "road": 20.001399415387596,
+            "terrain": 19.9463990133396,
+            "routeY": 19.991398989234323,
+            "residual": 4.261532724567779e-7
+          },
+          {
+            "m": 2.5,
+            "road": 19.95492440763214,
+            "terrain": 19.899923908628647,
+            "routeY": 19.944923983148406,
+            "residual": 4.2448373505955816e-7
+          },
+          {
+            "m": 3,
+            "road": 19.90844939987669,
+            "terrain": 19.8534488039177,
+            "routeY": 19.898448977062486,
+            "residual": 4.2281420476776577e-7
+          },
+          {
+            "m": 3.5,
+            "road": 19.86197439212124,
+            "terrain": 19.80697369920675,
+            "routeY": 19.85197397097657,
+            "residual": 4.211446709232597e-7
+          },
+          {
+            "m": 4,
+            "road": 19.81549938436579,
+            "terrain": 19.760498594495804,
+            "routeY": 19.80549896489065,
+            "residual": 4.194751406314673e-7
+          },
+          {
+            "m": 4.5,
+            "road": 19.769024376610336,
+            "terrain": 19.714023489784857,
+            "routeY": 19.759023958804733,
+            "residual": 4.1780560323424754e-7
+          },
+          {
+            "m": 5,
+            "road": 19.72254936885488,
+            "terrain": 19.6675483850739,
+            "routeY": 19.712548952718816,
+            "residual": 4.161360658370278e-7
+          },
+          {
+            "m": 5.5,
+            "road": 19.67607436109943,
+            "terrain": 19.62107328036295,
+            "routeY": 19.666073946632896,
+            "residual": 4.144665355452354e-7
+          },
+          {
+            "m": 6,
+            "road": 19.629599353343977,
+            "terrain": 19.574598175652007,
+            "routeY": 19.61959894054698,
+            "residual": 4.127969981480156e-7
+          },
+          {
+            "m": 6.5,
+            "road": 19.583124345588526,
+            "terrain": 19.528123147068364,
+            "routeY": 19.57312393446106,
+            "residual": 4.1112746785622323e-7
+          },
+          {
+            "m": 7,
+            "road": 19.536649337833072,
+            "terrain": 19.481648546619134,
+            "routeY": 19.526648928375142,
+            "residual": 4.0945793045900347e-7
+          },
+          {
+            "m": 7.5,
+            "road": 19.490174330077622,
+            "terrain": 19.435173946169908,
+            "routeY": 19.48017392228922,
+            "residual": 4.077884001672111e-7
+          },
+          {
+            "m": 8,
+            "road": 19.443699322322168,
+            "terrain": 19.388699345720674,
+            "routeY": 19.433698916203305,
+            "residual": 4.061188627699913e-7
+          },
+          {
+            "m": 8.5,
+            "road": 19.397224314566714,
+            "terrain": 19.342224559445892,
+            "routeY": 19.387223910117385,
+            "residual": 4.0444932892548524e-7
+          },
+          {
+            "m": 9,
+            "road": 19.350749306811263,
+            "terrain": 19.295749454734946,
+            "routeY": 19.340748904031468,
+            "residual": 4.0277979508097916e-7
+          },
+          {
+            "m": 9.5,
+            "road": 19.304274299055812,
+            "terrain": 19.249274350023995,
+            "routeY": 19.29427389794555,
+            "residual": 4.011102612364731e-7
+          },
+          {
+            "m": 10,
+            "road": 19.25779929130036,
+            "terrain": 19.202799245313045,
+            "routeY": 19.24779889185963,
+            "residual": 3.99440727391967e-7
+          },
+          {
+            "m": 10.5,
+            "road": 19.211324283544908,
+            "terrain": 19.156324140602095,
+            "routeY": 19.201323885773714,
+            "residual": 3.9777119354746093e-7
+          },
+          {
+            "m": 11,
+            "road": 19.164849275789457,
+            "terrain": 19.10984903589115,
+            "routeY": 19.154848879687794,
+            "residual": 3.9610166325566853e-7
+          },
+          {
+            "m": 11.5,
+            "road": 19.118374268034003,
+            "terrain": 19.063373931180198,
+            "routeY": 19.108373873601877,
+            "residual": 3.944321258584488e-7
+          },
+          {
+            "m": 12,
+            "road": 19.07189926027855,
+            "terrain": 19.01689882646925,
+            "routeY": 19.061898867515957,
+            "residual": 3.927625920139427e-7
+          },
+          {
+            "m": 12.5,
+            "road": 19.0254242525231,
+            "terrain": 18.9704237217583,
+            "routeY": 19.01542386143004,
+            "residual": 3.910930581694366e-7
+          },
+          {
+            "m": 13,
+            "road": 18.978949244767648,
+            "terrain": 18.92394861704735,
+            "routeY": 18.96894885534412,
+            "residual": 3.8942352787764423e-7
+          },
+          {
+            "m": 13.5,
+            "road": 18.932474237012194,
+            "terrain": 18.8774735123364,
+            "routeY": 18.922473849258203,
+            "residual": 3.8775399048042447e-7
+          },
+          {
+            "m": 14,
+            "road": 18.88599922925674,
+            "terrain": 18.830998407625454,
+            "routeY": 18.875998843172283,
+            "residual": 3.860844566359184e-7
+          },
+          {
+            "m": 14.5,
+            "road": 18.839524221501286,
+            "terrain": 18.784523302914504,
+            "routeY": 18.829523837086366,
+            "residual": 3.8441491923869864e-7
+          },
+          {
+            "m": 15,
+            "road": 18.793049213745835,
+            "terrain": 18.738048198203558,
+            "routeY": 18.78304883100045,
+            "residual": 3.8274538539419256e-7
+          },
+          {
+            "m": 15.5,
+            "road": 18.746574205990385,
+            "terrain": 18.691573093492607,
+            "routeY": 18.73657382491453,
+            "residual": 3.8107585510240016e-7
+          },
+          {
+            "m": 16,
+            "road": 18.70009919823493,
+            "terrain": 18.645098109138477,
+            "routeY": 18.690098818828613,
+            "residual": 3.794063177051804e-7
+          },
+          {
+            "m": 16.5,
+            "road": 18.653624190479476,
+            "terrain": 18.598623508689247,
+            "routeY": 18.643623812742693,
+            "residual": 3.7773678386067433e-7
+          },
+          {
+            "m": 17,
+            "road": 18.60714918272403,
+            "terrain": 18.552148908240017,
+            "routeY": 18.597148806656776,
+            "residual": 3.7606725356888193e-7
+          },
+          {
+            "m": 17.5,
+            "road": 18.560674174968575,
+            "terrain": 18.50567430779079,
+            "routeY": 18.550673800570856,
+            "residual": 3.7439771972437585e-7
+          },
+          {
+            "m": 18,
+            "road": 18.51419916721312,
+            "terrain": 18.459199477286493,
+            "routeY": 18.50419879448494,
+            "residual": 3.727281823271561e-7
+          },
+          {
+            "m": 18.5,
+            "road": 18.467724159457667,
+            "terrain": 18.412724372575543,
+            "routeY": 18.457723788399022,
+            "residual": 3.7105864492993634e-7
+          },
+          {
+            "m": 19,
+            "road": 18.421249151702217,
+            "terrain": 18.366249267864596,
+            "routeY": 18.411248782313102,
+            "residual": 3.6938911463814394e-7
+          },
+          {
+            "m": 19.5,
+            "road": 18.374774143946766,
+            "terrain": 18.319774163153646,
+            "routeY": 18.364773776227185,
+            "residual": 3.6771958079363787e-7
+          },
+          {
+            "m": 20,
+            "road": 18.328299136191312,
+            "terrain": 18.273299058442696,
+            "routeY": 18.318298770141265,
+            "residual": 3.660500469491318e-7
+          },
+          {
+            "m": 20.5,
+            "road": 18.28182412843586,
+            "terrain": 18.22682395373175,
+            "routeY": 18.27182376405535,
+            "residual": 3.643805131046257e-7
+          },
+          {
+            "m": 21,
+            "road": 18.235349120680407,
+            "terrain": 18.1803488490208,
+            "routeY": 18.225348757969428,
+            "residual": 3.6271097926011964e-7
+          },
+          {
+            "m": 21.5,
+            "road": 18.188874112924957,
+            "terrain": 18.133873744309852,
+            "routeY": 18.17887375188351,
+            "residual": 3.6104144541561356e-7
+          },
+          {
+            "m": 22,
+            "road": 18.142399105169503,
+            "terrain": 18.087398639598902,
+            "routeY": 18.13239874579759,
+            "residual": 3.593719115711075e-7
+          },
+          {
+            "m": 22.5,
+            "road": 18.095924097414056,
+            "terrain": 18.040923534887952,
+            "routeY": 18.085923739711674,
+            "residual": 3.577023812793151e-7
+          },
+          {
+            "m": 23,
+            "road": 18.0494490896586,
+            "terrain": 17.994448430177002,
+            "routeY": 18.039448733625754,
+            "residual": 3.56032847434809e-7
+          },
+          {
+            "m": 23.5,
+            "road": 18.002974081903147,
+            "terrain": 17.947973325466055,
+            "routeY": 17.992973727539837,
+            "residual": 3.5436331003758925e-7
+          },
+          {
+            "m": 24,
+            "road": 17.956499074147693,
+            "terrain": 17.901498220755105,
+            "routeY": 17.94649872145392,
+            "residual": 3.526937726403695e-7
+          },
+          {
+            "m": 24.5,
+            "road": 17.910024066392243,
+            "terrain": 17.855023116044155,
+            "routeY": 17.900023715368,
+            "residual": 3.510242423485771e-7
+          },
+          {
+            "m": 25,
+            "road": 17.86354905863679,
+            "terrain": 17.808548011333208,
+            "routeY": 17.853548709282084,
+            "residual": 3.4935470495135734e-7
+          },
+          {
+            "m": 25.5,
+            "road": 17.81707405088134,
+            "terrain": 17.76207307120859,
+            "routeY": 17.807073703196163,
+            "residual": 3.476851782122786e-7
+          },
+          {
+            "m": 26,
+            "road": 17.770599043125888,
+            "terrain": 17.71559847075936,
+            "routeY": 17.760598697110247,
+            "residual": 3.4601564081505887e-7
+          },
+          {
+            "m": 26.5,
+            "road": 17.724124035370433,
+            "terrain": 17.66912387031013,
+            "routeY": 17.714123691024326,
+            "residual": 3.443461069705528e-7
+          },
+          {
+            "m": 27,
+            "road": 17.677649027614983,
+            "terrain": 17.6226492698609,
+            "routeY": 17.66764868493841,
+            "residual": 3.426765731260467e-7
+          },
+          {
+            "m": 27.5,
+            "road": 17.631174019859525,
+            "terrain": 17.576174395127094,
+            "routeY": 17.621173678852493,
+            "residual": 3.410070321761133e-7
+          },
+          {
+            "m": 28,
+            "road": 17.584699012104075,
+            "terrain": 17.529699290416147,
+            "routeY": 17.574698672766573,
+            "residual": 3.393375018843209e-7
+          },
+          {
+            "m": 28.5,
+            "road": 17.538224004348628,
+            "terrain": 17.483224185705197,
+            "routeY": 17.528223666680656,
+            "residual": 3.376679715925285e-7
+          },
+          {
+            "m": 29,
+            "road": 17.490530144919042,
+            "terrain": 17.43647636614573,
+            "routeY": 17.480529825024362,
+            "residual": 3.198946794211871e-7
+          },
+          {
+            "m": 29.5,
+            "road": 17.438946880308745,
+            "terrain": 17.385387942200186,
+            "routeY": 17.428946562350582,
+            "residual": 3.1795816269643284e-7
+          },
+          {
+            "m": 30,
+            "road": 17.387363615698447,
+            "terrain": 17.333264368655936,
+            "routeY": 17.377363299676798,
+            "residual": 3.1602164952439227e-7
+          },
+          {
+            "m": 30.5,
+            "road": 17.33578035108815,
+            "terrain": 17.28114079511169,
+            "routeY": 17.325780037003017,
+            "residual": 3.14085132799638e-7
+          },
+          {
+            "m": 31,
+            "road": 17.28419708647786,
+            "terrain": 17.229197395997772,
+            "routeY": 17.274196774329237,
+            "residual": 3.121486231803111e-7
+          },
+          {
+            "m": 31.5,
+            "road": 17.232613821867563,
+            "terrain": 17.17761404902707,
+            "routeY": 17.222613511655453,
+            "residual": 3.1021211000827054e-7
+          },
+          {
+            "m": 32,
+            "road": 17.181030557257266,
+            "terrain": 17.12603070205637,
+            "routeY": 17.171030248981673,
+            "residual": 3.082755932835163e-7
+          },
+          {
+            "m": 32.5,
+            "road": 17.129447292646972,
+            "terrain": 17.074447355085663,
+            "routeY": 17.11944698630789,
+            "residual": 3.063390836641894e-7
+          },
+          {
+            "m": 33,
+            "road": 17.07786402803668,
+            "terrain": 17.022864008114965,
+            "routeY": 17.067863723634108,
+            "residual": 3.044025704921488e-7
+          },
+          {
+            "m": 33.5,
+            "road": 17.026280763426378,
+            "terrain": 16.97128066114426,
+            "routeY": 17.016280460960324,
+            "residual": 3.0246605376739455e-7
+          },
+          {
+            "m": 34,
+            "road": 16.974697498816084,
+            "terrain": 16.919697314173558,
+            "routeY": 16.964697198286544,
+            "residual": 3.0052954059535397e-7
+          },
+          {
+            "m": 34.5,
+            "road": 16.92311423420579,
+            "terrain": 16.868113967202856,
+            "routeY": 16.91311393561276,
+            "residual": 2.985930309760271e-7
+          },
+          {
+            "m": 35,
+            "road": 16.871530969595494,
+            "terrain": 16.81653062023215,
+            "routeY": 16.86153067293898,
+            "residual": 2.966565142512728e-7
+          },
+          {
+            "m": 35.5,
+            "road": 16.8199477049852,
+            "terrain": 16.76494727326145,
+            "routeY": 16.8099474102652,
+            "residual": 2.9472000107923224e-7
+          },
+          {
+            "m": 36,
+            "road": 16.768364440374903,
+            "terrain": 16.713363926290747,
+            "routeY": 16.758364147591415,
+            "residual": 2.9278348790719166e-7
+          },
+          {
+            "m": 36.5,
+            "road": 16.71678117576461,
+            "terrain": 16.661780579320045,
+            "routeY": 16.706780884917634,
+            "residual": 2.908469747351511e-7
+          },
+          {
+            "m": 37,
+            "road": 16.665197911154312,
+            "terrain": 16.610197232349343,
+            "routeY": 16.65519762224385,
+            "residual": 2.889104615631105e-7
+          },
+          {
+            "m": 37.5,
+            "road": 16.61361464654402,
+            "terrain": 16.558613885378637,
+            "routeY": 16.60361435957007,
+            "residual": 2.8697394839106993e-7
+          },
+          {
+            "m": 38,
+            "road": 16.56203138193372,
+            "terrain": 16.507030538407935,
+            "routeY": 16.552031096896286,
+            "residual": 2.8503743521902936e-7
+          },
+          {
+            "m": 38.5,
+            "road": 16.510448117323424,
+            "terrain": 16.455447191437234,
+            "routeY": 16.500447834222506,
+            "residual": 2.831009184942751e-7
+          },
+          {
+            "m": 39,
+            "road": 16.45886485271313,
+            "terrain": 16.403863844466528,
+            "routeY": 16.448864571548725,
+            "residual": 2.811644053222345e-7
+          },
+          {
+            "m": 39.5,
+            "road": 16.407281588102833,
+            "terrain": 16.352280497495826,
+            "routeY": 16.39728130887494,
+            "residual": 2.7922789215019395e-7
+          },
+          {
+            "m": 40,
+            "road": 16.35569832349254,
+            "terrain": 16.300697438639574,
+            "routeY": 16.34569804620116,
+            "residual": 2.7729137897815337e-7
+          },
+          {
+            "m": 40.5,
+            "road": 16.304115058882243,
+            "terrain": 16.249114630048172,
+            "routeY": 16.294114783527377,
+            "residual": 2.753548658061128e-7
+          },
+          {
+            "m": 41,
+            "road": 16.252531794271945,
+            "terrain": 16.19753182145677,
+            "routeY": 16.242531520853596,
+            "residual": 2.7341834908135854e-7
+          },
+          {
+            "m": 41.5,
+            "road": 16.20094852966165,
+            "terrain": 16.145949012865373,
+            "routeY": 16.190948258179812,
+            "residual": 2.7148183946203164e-7
+          },
+          {
+            "m": 42,
+            "road": 16.149365265051358,
+            "terrain": 16.094365402849434,
+            "routeY": 16.139364995506032,
+            "residual": 2.6954532628999106e-7
+          },
+          {
+            "m": 42.5,
+            "road": 16.09778200044106,
+            "terrain": 16.04278178668908,
+            "routeY": 16.087781732832248,
+            "residual": 2.676088131179505e-7
+          },
+          {
+            "m": 43,
+            "road": 16.046198735830767,
+            "terrain": 15.991198193942704,
+            "routeY": 16.036198470158467,
+            "residual": 2.656722999459099e-7
+          },
+          {
+            "m": 43.5,
+            "road": 15.994615471220472,
+            "terrain": 15.939614934931512,
+            "routeY": 15.984615207484685,
+            "residual": 2.6373578677386933e-7
+          },
+          {
+            "m": 44,
+            "road": 15.943032206610175,
+            "terrain": 15.888031824073824,
+            "routeY": 15.933031944810903,
+            "residual": 2.617992718254719e-7
+          },
+          {
+            "m": 44.5,
+            "road": 15.89144894199988,
+            "terrain": 15.836448713216132,
+            "routeY": 15.88144868213712,
+            "residual": 2.5986275865343134e-7
+          },
+          {
+            "m": 45,
+            "road": 15.839865677389584,
+            "terrain": 15.784865588166731,
+            "routeY": 15.829865419463339,
+            "residual": 2.5792624548139076e-7
+          },
+          {
+            "m": 45.5,
+            "road": 15.788282412779289,
+            "terrain": 15.733282241196026,
+            "routeY": 15.778282156789558,
+            "residual": 2.5598973053299334e-7
+          },
+          {
+            "m": 46,
+            "road": 15.736699148168995,
+            "terrain": 15.681698894225324,
+            "routeY": 15.726698894115774,
+            "residual": 2.5405322091366644e-7
+          },
+          {
+            "m": 46.5,
+            "road": 15.685115883558698,
+            "terrain": 15.630115547254624,
+            "routeY": 15.675115631441994,
+            "residual": 2.521167041889122e-7
+          },
+          {
+            "m": 47,
+            "road": 15.6335326189484,
+            "terrain": 15.57853220028392,
+            "routeY": 15.623532368768211,
+            "residual": 2.5018018924051477e-7
+          },
+          {
+            "m": 47.5,
+            "road": 15.581949354338107,
+            "terrain": 15.526948853313217,
+            "routeY": 15.57194910609443,
+            "residual": 2.4824367784483103e-7
+          },
+          {
+            "m": 48,
+            "road": 15.53036608972781,
+            "terrain": 15.475365506342515,
+            "routeY": 15.520365843420647,
+            "residual": 2.463071628964336e-7
+          },
+          {
+            "m": 48.5,
+            "road": 15.478782825117515,
+            "terrain": 15.423782159371815,
+            "routeY": 15.468782580746865,
+            "residual": 2.4437064972439304e-7
+          },
+          {
+            "m": 49,
+            "road": 15.427199560507221,
+            "terrain": 15.372199033500472,
+            "routeY": 15.417199318073083,
+            "residual": 2.424341383287093e-7
+          },
+          {
+            "m": 49.5,
+            "road": 15.375616295896926,
+            "terrain": 15.32061595571942,
+            "routeY": 15.3656160553993,
+            "residual": 2.404976251566687e-7
+          },
+          {
+            "m": 50,
+            "road": 15.324033031286628,
+            "terrain": 15.269032877938368,
+            "routeY": 15.31403279272552,
+            "residual": 2.3856110843191447e-7
+          },
+          {
+            "m": 50.5,
+            "road": 15.272449766676335,
+            "terrain": 15.217449725163318,
+            "routeY": 15.262449530051736,
+            "residual": 2.3662459881258757e-7
+          },
+          {
+            "m": 51,
+            "road": 15.220866502066038,
+            "terrain": 15.165866378192614,
+            "routeY": 15.210866267377956,
+            "residual": 2.3468808208783332e-7
+          },
+          {
+            "m": 51.5,
+            "road": 15.169283237455744,
+            "terrain": 15.114283031221914,
+            "routeY": 15.159283004704173,
+            "residual": 2.3275157069214958e-7
+          },
+          {
+            "m": 52,
+            "road": 15.117699972845445,
+            "terrain": 15.06269968425121,
+            "routeY": 15.107699742030391,
+            "residual": 2.3081505396739532e-7
+          },
+          {
+            "m": 52.5,
+            "road": 15.066116708235151,
+            "terrain": 15.011969658541394,
+            "routeY": 15.056116479356609,
+            "residual": 2.2887854257171159e-7
+          },
+          {
+            "m": 53,
+            "road": 15.014257964311803,
+            "terrain": 14.961548262681227,
+            "routeY": 15.004257740880593,
+            "residual": 2.2343120932057092e-7
+          },
+          {
+            "m": 53.5,
+            "road": 14.960163924944283,
+            "terrain": 14.906470142587853,
+            "routeY": 14.950163710364137,
+            "residual": 2.1458014543875026e-7
+          },
+          {
+            "m": 54,
+            "road": 14.906069885576763,
+            "terrain": 14.851069574150346,
+            "routeY": 14.896069679847681,
+            "residual": 2.057290815569296e-7
+          },
+          {
+            "m": 54.5,
+            "road": 14.851975846209239,
+            "terrain": 14.796975600315088,
+            "routeY": 14.841975649331225,
+            "residual": 1.9687801412239525e-7
+          },
+          {
+            "m": 55,
+            "road": 14.79788180684172,
+            "terrain": 14.74288162647983,
+            "routeY": 14.787881618814769,
+            "residual": 1.8802695201693143e-7
+          },
+          {
+            "m": 55.5,
+            "road": 14.7437877674742,
+            "terrain": 14.68878765264457,
+            "routeY": 14.733787588298313,
+            "residual": 1.7917588813511076e-7
+          },
+          {
+            "m": 56,
+            "road": 14.689693728106679,
+            "terrain": 14.634693678809313,
+            "routeY": 14.679693557781857,
+            "residual": 1.7032482247693326e-7
+          },
+          {
+            "m": 56.5,
+            "road": 14.635599688739159,
+            "terrain": 14.580599704974055,
+            "routeY": 14.6255995272654,
+            "residual": 1.614737585951126e-7
+          },
+          {
+            "m": 57,
+            "road": 14.581505649371639,
+            "terrain": 14.526505731138796,
+            "routeY": 14.571505496748946,
+            "residual": 1.526226929369351e-7
+          },
+          {
+            "m": 57.5,
+            "road": 14.527411610004119,
+            "terrain": 14.47241175730354,
+            "routeY": 14.51741146623249,
+            "residual": 1.4377162905511442e-7
+          },
+          {
+            "m": 58,
+            "road": 14.473317570636599,
+            "terrain": 14.418317593279088,
+            "routeY": 14.463317435716034,
+            "residual": 1.3492056517329376e-7
+          },
+          {
+            "m": 58.5,
+            "road": 14.419223531269079,
+            "terrain": 14.364223360932254,
+            "routeY": 14.409223405199578,
+            "residual": 1.260695012914731e-7
+          },
+          {
+            "m": 59,
+            "road": 14.365129491901559,
+            "terrain": 14.310129128585416,
+            "routeY": 14.355129374683122,
+            "residual": 1.1721843740965243e-7
+          },
+          {
+            "m": 59.5,
+            "road": 14.311035452534039,
+            "terrain": 14.25603510003973,
+            "routeY": 14.301035344166666,
+            "residual": 1.0836737352783177e-7
+          },
+          {
+            "m": 60,
+            "road": 14.256941413166516,
+            "terrain": 14.201941105182922,
+            "routeY": 14.24694131365021,
+            "residual": 9.951630609329742e-8
+          },
+          {
+            "m": 60.5,
+            "road": 14.202847373798997,
+            "terrain": 14.147847110326111,
+            "routeY": 14.192847283133753,
+            "residual": 9.06652439878336e-8
+          },
+          {
+            "m": 61,
+            "road": 14.148753334431476,
+            "terrain": 14.093753115469305,
+            "routeY": 14.138753252617297,
+            "residual": 8.18141783296561e-8
+          },
+          {
+            "m": 61.5,
+            "road": 14.094659295063957,
+            "terrain": 14.039659120612498,
+            "routeY": 14.084659222100843,
+            "residual": 7.296311444783543e-8
+          },
+          {
+            "m": 62,
+            "road": 14.040565255696436,
+            "terrain": 13.985565125755688,
+            "routeY": 14.030565191584387,
+            "residual": 6.411204878965793e-8
+          },
+          {
+            "m": 62.5,
+            "road": 13.986471216328916,
+            "terrain": 13.931471130898883,
+            "routeY": 13.97647116106793,
+            "residual": 5.526098490783726e-8
+          },
+          {
+            "m": 63,
+            "road": 13.932377176961396,
+            "terrain": 13.877377136042075,
+            "routeY": 13.922377130551475,
+            "residual": 4.64099210260166e-8
+          },
+          {
+            "m": 63.5,
+            "road": 13.878283137593874,
+            "terrain": 13.823283141185264,
+            "routeY": 13.868283100035018,
+            "residual": 3.7558855367839095e-8
+          },
+          {
+            "m": 64,
+            "road": 13.824189098226354,
+            "terrain": 13.769189146328458,
+            "routeY": 13.814189069518562,
+            "residual": 2.870779148601843e-8
+          },
+          {
+            "m": 64.5,
+            "road": 13.770095058858836,
+            "terrain": 13.71509515147165,
+            "routeY": 13.760095039002106,
+            "residual": 1.9856729380554605e-8
+          },
+          {
+            "m": 65,
+            "road": 13.716001019491316,
+            "terrain": 13.661001156614843,
+            "routeY": 13.70600100848565,
+            "residual": 1.1005665498733941e-8
+          },
+          {
+            "m": 65.5,
+            "road": 13.661906980123796,
+            "terrain": 13.606907161758032,
+            "routeY": 13.651906977969194,
+            "residual": 2.1546016169132765e-9
+          },
+          {
+            "m": 66,
+            "road": 13.607812940756276,
+            "terrain": 13.552813166901224,
+            "routeY": 13.597812947452738,
+            "residual": 6.696462264907388e-9
+          },
+          {
+            "m": 66.5,
+            "road": 13.553718901388754,
+            "terrain": 13.498719172044417,
+            "routeY": 13.543718916936282,
+            "residual": 1.5547527923084892e-8
+          },
+          {
+            "m": 67,
+            "road": 13.499624862021232,
+            "terrain": 13.444625177187607,
+            "routeY": 13.489624886419827,
+            "residual": 2.4398595357619235e-8
+          },
+          {
+            "m": 67.5,
+            "road": 13.445530822653712,
+            "terrain": 13.390530993386472,
+            "routeY": 13.435530855903371,
+            "residual": 3.32496592394399e-8
+          },
+          {
+            "m": 68,
+            "road": 13.391436783286192,
+            "terrain": 13.336436761039637,
+            "routeY": 13.381436825386915,
+            "residual": 4.2100723121260564e-8
+          },
+          {
+            "m": 68.5,
+            "road": 13.337342743918672,
+            "terrain": 13.2823425286928,
+            "routeY": 13.327342794870459,
+            "residual": 5.095178700308123e-8
+          },
+          {
+            "m": 69,
+            "road": 13.283248704551152,
+            "terrain": 13.228248451743962,
+            "routeY": 13.273248764354003,
+            "residual": 5.980285088490189e-8
+          },
+          {
+            "m": 69.5,
+            "road": 13.229154665183632,
+            "terrain": 13.174154477908704,
+            "routeY": 13.219154733837547,
+            "residual": 6.865391476672256e-8
+          },
+          {
+            "m": 70,
+            "road": 13.175060625816112,
+            "terrain": 13.120060504073445,
+            "routeY": 13.16506070332109,
+            "residual": 7.750497864854322e-8
+          },
+          {
+            "m": 70.5,
+            "road": 13.120966586448592,
+            "terrain": 13.065966530238187,
+            "routeY": 13.110966672804635,
+            "residual": 8.635604253036389e-8
+          },
+          {
+            "m": 71,
+            "road": 13.066872547081072,
+            "terrain": 13.011872556402928,
+            "routeY": 13.056872642288178,
+            "residual": 9.520710641218455e-8
+          },
+          {
+            "m": 71.5,
+            "road": 13.012778507713552,
+            "terrain": 12.95777858256767,
+            "routeY": 13.002778611771724,
+            "residual": 1.0405817207036205e-7
+          },
+          {
+            "m": 72,
+            "road": 12.958684468346032,
+            "terrain": 12.903684608732412,
+            "routeY": 12.948684581255268,
+            "residual": 1.1290923595218272e-7
+          },
+          {
+            "m": 72.5,
+            "road": 12.90459042897851,
+            "terrain": 12.849590577266746,
+            "routeY": 12.894590550738812,
+            "residual": 1.2176030161036022e-7
+          },
+          {
+            "m": 73,
+            "road": 12.850496389610989,
+            "terrain": 12.79549634491991,
+            "routeY": 12.840496520222356,
+            "residual": 1.3061136726853773e-7
+          },
+          {
+            "m": 73.5,
+            "road": 12.796402350243469,
+            "terrain": 12.741402290374786,
+            "routeY": 12.7864024897059,
+            "residual": 1.394624311503584e-7
+          },
+          {
+            "m": 74,
+            "road": 12.742308310875949,
+            "terrain": 12.687308295517978,
+            "routeY": 12.732308459189444,
+            "residual": 1.4831349503217905e-7
+          },
+          {
+            "m": 74.5,
+            "road": 12.688214271508429,
+            "terrain": 12.63321430066117,
+            "routeY": 12.678214428672987,
+            "residual": 1.5716455891399972e-7
+          },
+          {
+            "m": 75,
+            "road": 12.634120232140909,
+            "terrain": 12.579120305804363,
+            "routeY": 12.624120398156531,
+            "residual": 1.6601562279582038e-7
+          },
+          {
+            "m": 75.5,
+            "road": 12.580026192773387,
+            "terrain": 12.525026310947553,
+            "routeY": 12.570026367640075,
+            "residual": 1.748666884539979e-7
+          },
+          {
+            "m": 76,
+            "road": 12.525932153405867,
+            "terrain": 12.470932316090746,
+            "routeY": 12.515932337123619,
+            "residual": 1.8371775233581855e-7
+          },
+          {
+            "m": 76.5,
+            "road": 12.471838114038349,
+            "terrain": 12.416838321233937,
+            "routeY": 12.461838306607163,
+            "residual": 1.9256881444128238e-7
+          },
+          {
+            "m": 77,
+            "road": 12.417744074670827,
+            "terrain": 12.362744326377129,
+            "routeY": 12.407744276090709,
+            "residual": 2.0141988187581672e-7
+          },
+          {
+            "m": 77.5,
+            "road": 12.363650035303307,
+            "terrain": 12.308650331520322,
+            "routeY": 12.353650245574253,
+            "residual": 2.1027094575763738e-7
+          },
+          {
+            "m": 78,
+            "road": 12.309555995935785,
+            "terrain": 12.254556336663514,
+            "routeY": 12.299556215057796,
+            "residual": 2.191220114158149e-7
+          },
+          {
+            "m": 78.5,
+            "road": 12.255461956568269,
+            "terrain": 12.200462341806706,
+            "routeY": 12.24546218454134,
+            "residual": 2.2797307174492187e-7
+          },
+          {
+            "m": 79,
+            "road": 12.201367917200745,
+            "terrain": 12.146368346949895,
+            "routeY": 12.191368154024884,
+            "residual": 2.3682413917945622e-7
+          },
+          {
+            "m": 79.5,
+            "road": 12.147273877833225,
+            "terrain": 12.092274185433991,
+            "routeY": 12.137274123508428,
+            "residual": 2.456752030612769e-7
+          },
+          {
+            "m": 80,
+            "road": 12.093179838465707,
+            "terrain": 12.038180073693962,
+            "routeY": 12.083180092991972,
+            "residual": 2.545262651667407e-7
+          },
+          {
+            "m": 80.5,
+            "road": 12.039085799098185,
+            "terrain": 11.984086099858702,
+            "routeY": 12.029086062475518,
+            "residual": 2.6337733260127505e-7
+          },
+          {
+            "m": 81,
+            "road": 11.984991759730665,
+            "terrain": 11.929992126023444,
+            "routeY": 11.974992031959061,
+            "residual": 2.722283964830957e-7
+          },
+          {
+            "m": 81.5,
+            "road": 11.930897720363141,
+            "terrain": 11.870460681153492,
+            "routeY": 11.920898001442605,
+            "residual": 2.8107946391763006e-7
+          },
+          {
+            "m": 82,
+            "road": 11.876803680995625,
+            "terrain": 11.816937239897305,
+            "routeY": 11.86680397092615,
+            "residual": 2.8993052424673704e-7
+          },
+          {
+            "m": 82.5,
+            "road": 11.82282031810194,
+            "terrain": 11.765558693085762,
+            "routeY": 11.81282060806892,
+            "residual": 2.8996698041815205e-7
+          },
+          {
+            "m": 83,
+            "road": 11.76908903810299,
+            "terrain": 11.713526277115228,
+            "routeY": 11.759089313526315,
+            "residual": 2.754233252490884e-7
+          },
+          {
+            "m": 83.5,
+            "road": 11.715357758104041,
+            "terrain": 11.660357698668314,
+            "routeY": 11.70535801898371,
+            "residual": 2.6087966830366793e-7
+          },
+          {
+            "m": 84,
+            "road": 11.661626478105093,
+            "terrain": 11.606626558689946,
+            "routeY": 11.651626724441105,
+            "residual": 2.4633601135824745e-7
+          },
+          {
+            "m": 84.5,
+            "road": 11.607895198106142,
+            "terrain": 11.552895418711582,
+            "routeY": 11.5978954298985,
+            "residual": 2.3179235796554065e-7
+          },
+          {
+            "m": 85,
+            "road": 11.554163918107193,
+            "terrain": 11.499164278733216,
+            "routeY": 11.544164135355894,
+            "residual": 2.1724870102012017e-7
+          },
+          {
+            "m": 85.5,
+            "road": 11.500432638108245,
+            "terrain": 11.445432984739432,
+            "routeY": 11.49043284081329,
+            "residual": 2.027050440746997e-7
+          },
+          {
+            "m": 86,
+            "road": 11.446701358109294,
+            "terrain": 11.391701607509109,
+            "routeY": 11.436701546270685,
+            "residual": 1.881613906819929e-7
+          },
+          {
+            "m": 86.5,
+            "road": 11.392970078110345,
+            "terrain": 11.337970230278788,
+            "routeY": 11.38297025172808,
+            "residual": 1.7361773551292925e-7
+          },
+          {
+            "m": 87,
+            "road": 11.339238798111397,
+            "terrain": 11.284238853048466,
+            "routeY": 11.329238957185474,
+            "residual": 1.5907407679115193e-7
+          },
+          {
+            "m": 87.5,
+            "road": 11.285507518112448,
+            "terrain": 11.230507475818143,
+            "routeY": 11.27550766264287,
+            "residual": 1.445304216220883e-7
+          },
+          {
+            "m": 88,
+            "road": 11.231776238113499,
+            "terrain": 11.176776098587823,
+            "routeY": 11.221776368100265,
+            "residual": 1.2998676645302465e-7
+          },
+          {
+            "m": 88.5,
+            "road": 11.178044958114551,
+            "terrain": 11.12304487049233,
+            "routeY": 11.168045073557659,
+            "residual": 1.1544310773124733e-7
+          },
+          {
+            "m": 89,
+            "road": 11.124313678115602,
+            "terrain": 11.069313706957056,
+            "routeY": 11.114313779015054,
+            "residual": 1.0089945256218369e-7
+          },
+          {
+            "m": 89.5,
+            "road": 11.070582398116652,
+            "terrain": 11.015582543421779,
+            "routeY": 11.06058248447245,
+            "residual": 8.635579739312005e-8
+          },
+          {
+            "m": 90,
+            "road": 11.016851118117703,
+            "terrain": 10.961851379886504,
+            "routeY": 11.006851189929844,
+            "residual": 7.181214044769957e-8
+          },
+          {
+            "m": 90.5,
+            "road": 10.963119838118754,
+            "terrain": 10.908120166110526,
+            "routeY": 10.953119895387239,
+            "residual": 5.726848527863593e-8
+          },
+          {
+            "m": 91,
+            "road": 10.909388558119804,
+            "terrain": 10.854388788880206,
+            "routeY": 10.899388600844635,
+            "residual": 4.272483010957229e-8
+          },
+          {
+            "m": 91.5,
+            "road": 10.855657278120855,
+            "terrain": 10.812054429695767,
+            "routeY": 10.845657306302028,
+            "residual": 2.8181173164151807e-8
+          },
+          {
+            "m": 92,
+            "road": 10.801925998121906,
+            "terrain": 10.777634887212582,
+            "routeY": 10.791926011759424,
+            "residual": 1.3637517995088166e-8
+          },
+          {
+            "m": 92.5,
+            "road": 10.748194718122956,
+            "terrain": 10.743215344729396,
+            "routeY": 10.73819471721682,
+            "residual": 9.061371739754742e-10
+          },
+          {
+            "m": 92.5456,
+            "road": 10.743293784105713,
+            "terrain": 10.740075871658641,
+            "routeY": 10.73329378187302,
+            "residual": 2.2326938162869903e-9
+          }
+        ]
+      },
+      "crossSections": {
+        "worstFoundation": {
+          "buildingId": "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "wallBottom": 20.7609,
+          "minGroundAtFootprint": 22.2608,
+          "wallBelowMinGroundMetres": 1.5
+        },
+        "maxTerrainOverRoadInsideCarriageway": 0,
+        "typicalSections": [
+          {
+            "m": 0,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 20.3098,
+                  "node": "road:670830281"
+                },
+                "terrain": 20.174
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 20.1762,
+                  "node": "road:670830281"
+                },
+                "terrain": 20.0879
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 20.1873,
+                  "node": "route:walk-main"
+                },
+                "terrain": 20.0879
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 20.1873,
+                  "node": "route:walk-main"
+                },
+                "terrain": 20.0886
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 20.1905,
+                  "node": "road:165632713"
+                },
+                "terrain": 20.0959
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 20.1623,
+                  "node": "route:walk-main"
+                },
+                "terrain": 20.098
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 20.3638,
+                  "node": "layer:terrain"
+                },
+                "terrain": 20.3638
+              }
+            ]
+          },
+          {
+            "m": 20,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 18.7638,
+                  "node": "layer:terrain"
+                },
+                "terrain": 18.7638
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 18.4079,
+                  "node": "layer:terrain"
+                },
+                "terrain": 18.4079
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 18.3211,
+                  "node": "route:walk-main"
+                },
+                "terrain": 18.2733
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 18.3283,
+                  "node": "route:walk-main"
+                },
+                "terrain": 18.2733
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 18.3355,
+                  "node": "route:walk-main"
+                },
+                "terrain": 18.2733
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 18.3033,
+                  "node": "route:walk-main"
+                },
+                "terrain": 18.301
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 19.0034,
+                  "node": "layer:terrain"
+                },
+                "terrain": 19.0034
+              }
+            ]
+          },
+          {
+            "m": 40,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 16.3289,
+                  "node": "layer:terrain"
+                },
+                "terrain": 16.3289
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 16.3307,
+                  "node": "route:walk-main"
+                },
+                "terrain": 16.3087
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 16.3653,
+                  "node": "route:walk-main"
+                },
+                "terrain": 16.3007
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 16.3557,
+                  "node": "route:walk-main"
+                },
+                "terrain": 16.3007
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 16.3461,
+                  "node": "route:walk-main"
+                },
+                "terrain": 16.3007
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 16.3307,
+                  "node": "route:walk-main"
+                },
+                "terrain": 16.3007
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 16.7104,
+                  "node": "layer:terrain"
+                },
+                "terrain": 16.7104
+              }
+            ]
+          },
+          {
+            "m": 58,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 14.4374,
+                  "node": "road:436897489"
+                },
+                "terrain": 14.4057
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 14.4885,
+                  "node": "road:436897489"
+                },
+                "terrain": 14.4125
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 14.5089,
+                  "node": "road:436897489"
+                },
+                "terrain": 14.4161
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 14.4733,
+                  "node": "route:walk-main"
+                },
+                "terrain": 14.4183
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 14.4748,
+                  "node": "route:walk-main"
+                },
+                "terrain": 14.4183
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 14.4483,
+                  "node": "route:walk-main"
+                },
+                "terrain": 14.4183
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 14.6925,
+                  "node": "layer:terrain"
+                },
+                "terrain": 14.6925
+              }
+            ]
+          },
+          {
+            "m": 75,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 12.6236,
+                  "node": "layer:terrain"
+                },
+                "terrain": 12.6236
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 12.6091,
+                  "node": "route:walk-main"
+                },
+                "terrain": 12.5877
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 12.6533,
+                  "node": "route:walk-main"
+                },
+                "terrain": 12.5791
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 12.6341,
+                  "node": "route:walk-main"
+                },
+                "terrain": 12.5791
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 12.6145,
+                  "node": "route:walk-main"
+                },
+                "terrain": 12.5791
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 12.6091,
+                  "node": "route:walk-main"
+                },
+                "terrain": 12.5797
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 12.5871,
+                  "node": "layer:terrain"
+                },
+                "terrain": 12.5871
+              }
+            ]
+          },
+          {
+            "m": 90,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 11.0496,
+                  "node": "layer:terrain"
+                },
+                "terrain": 11.0496
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 10.9919,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.9637
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 11.01,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.9619
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 11.0169,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.9619
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 11.0241,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.9619
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 10.9919,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.9613
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 10.9477,
+                  "node": "layer:terrain"
+                },
+                "terrain": 10.9477
+              }
+            ]
+          },
+          {
+            "m": 92.546,
+            "offsets": [
+              {
+                "off": -4.2,
+                "top": {
+                  "y": 10.9386,
+                  "node": "layer:terrain"
+                },
+                "terrain": 10.9386
+              },
+              {
+                "off": -3.2,
+                "top": {
+                  "y": 10.7195,
+                  "node": "layer:terrain"
+                },
+                "terrain": 10.7195
+              },
+              {
+                "off": -2.8,
+                "top": {
+                  "y": 10.7433,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.7231
+              },
+              {
+                "off": 0,
+                "top": {
+                  "y": 10.7433,
+                  "node": "route:walk-main"
+                },
+                "terrain": 10.7401
+              },
+              {
+                "off": 2.8,
+                "top": {
+                  "y": 10.7441,
+                  "node": "layer:terrain"
+                },
+                "terrain": 10.7441
+              },
+              {
+                "off": 3.2,
+                "top": {
+                  "y": 10.75,
+                  "node": "layer:terrain"
+                },
+                "terrain": 10.75
+              },
+              {
+                "off": 4.2,
+                "top": {
+                  "y": 10.772,
+                  "node": "road:390569674"
+                },
+                "terrain": 10.7507
+              }
+            ]
+          }
+        ],
+        "railVsTerrain": [
+          {
+            "railId": "feature:1080901865",
+            "maxAboveTerrain": 0.0666,
+            "minAboveTerrain": -0.0685,
+            "terrainAboveRailPoints": 2
+          },
+          {
+            "railId": "feature:1080901866",
+            "maxAboveTerrain": null,
+            "minAboveTerrain": null,
+            "terrainAboveRailPoints": 0
+          },
+          {
+            "railId": "feature:243590741",
+            "maxAboveTerrain": null,
+            "minAboveTerrain": null,
+            "terrainAboveRailPoints": 0
+          },
+          {
+            "railId": "feature:631842930",
+            "maxAboveTerrain": null,
+            "minAboveTerrain": null,
+            "terrainAboveRailPoints": 0
+          }
+        ],
+        "openings": [
+          {
+            "roadId": "feature:670830281",
+            "sourceId": "670830281",
+            "side": "left",
+            "mStart": 0,
+            "mEnd": 0.108,
+            "minCenterDistanceMetres": 0,
+            "widthMetres": 3.45,
+            "connectsToRoute": true
+          },
+          {
+            "roadId": "feature:436897489",
+            "sourceId": "436897489",
+            "side": "left",
+            "mStart": 52.945,
+            "mEnd": 59.885,
+            "minCenterDistanceMetres": 0,
+            "widthMetres": 4.34,
+            "connectsToRoute": true
+          },
+          {
+            "roadId": "feature:1340191882",
+            "sourceId": "1340191882",
+            "side": "left",
+            "mStart": 81.273,
+            "mEnd": 82.338,
+            "minCenterDistanceMetres": 0.048,
+            "widthMetres": 5.6,
+            "connectsToRoute": true
+          },
+          {
+            "roadId": "feature:390569674",
+            "sourceId": "390569674",
+            "side": "right",
+            "mStart": 92.511,
+            "mEnd": 92.546,
+            "minCenterDistanceMetres": 0,
+            "widthMetres": 1.54,
+            "connectsToRoute": true
+          }
+        ],
+        "note": "路肩按路线断面生成；挡墙/边沟为简化路基过渡，输入无独立证据，保留最差断面供复查。"
+      },
+      "connectivity": {
+        "connectionCount": 144,
+        "planarCrossingCount": 0,
+        "planarAutoConnectedGuard": true,
+        "automatedConnections": 144,
+        "criticalOpenings": [
+          {
+            "roadId": "feature:670830281",
+            "sourceId": "670830281",
+            "side": "left",
+            "mStart": 0,
+            "mEnd": 0.108
+          },
+          {
+            "roadId": "feature:436897489",
+            "sourceId": "436897489",
+            "side": "left",
+            "mStart": 52.945,
+            "mEnd": 59.885
+          },
+          {
+            "roadId": "feature:1340191882",
+            "sourceId": "1340191882",
+            "side": "left",
+            "mStart": 81.273,
+            "mEnd": 82.338
+          },
+          {
+            "roadId": "feature:390569674",
+            "sourceId": "390569674",
+            "side": "right",
+            "mStart": 92.511,
+            "mEnd": 92.546
+          }
+        ],
+        "routeCriticalFeaturesPresent": false,
+        "planarCrossingGuardTest": {
+          "syntheticCrossing": {
+            "kind": "planar_crossing",
+            "roads": [
+              "a",
+              "b"
+            ],
+            "point": [
+              0,
+              0
+            ],
+            "elevationMetres": 5,
+            "layerEvidence": null,
+            "status": "needs-review: planar crossing without level/layer evidence; not auto-connected",
+            "autoConnected": false
+          },
+          "autoConnected": false,
+          "status": "needs-review: planar crossing without level/layer evidence; not auto-connected"
+        }
+      }
+    },
+    "b1c": {
+      "rebuild": {
+        "objectComparison": {
+          "countA": 1293,
+          "countB": 1293,
+          "onlyA": [],
+          "onlyB": [],
+          "diffCount": 0,
+          "diffs": []
+        },
+        "hashesA": {
+          "base": "418ab6e4dd0f627c728115c68bc1cc3db0353698e295137db2b3b18e215ebe6d",
+          "styled": "b3f7b8dc78ce61120001fb586dd0618dae8812350cb64d0184c04219749b8273",
+          "scene": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866",
+          "html": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd"
+        },
+        "hashesB": {
+          "base": "418ab6e4dd0f627c728115c68bc1cc3db0353698e295137db2b3b18e215ebe6d",
+          "styled": "b3f7b8dc78ce61120001fb586dd0618dae8812350cb64d0184c04219749b8273",
+          "scene": "bac52cf1a40a2658b5858a6acb924afdc2ece3f23e95564b66828579dd3ea866",
+          "html": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd"
+        },
+        "byteIdenticalToClean": true,
+        "differingObjects": 0
+      },
+      "inputOrderPermutation": {
+        "permuted": [
+          "features reversed",
+          "buildings reversed"
+        ],
+        "objectComparison": {
+          "countA": 1293,
+          "countB": 1293,
+          "onlyA": [],
+          "onlyB": [],
+          "diffCount": 0,
+          "diffs": []
+        },
+        "routeOrderUnchanged": true,
+        "appearanceUnchanged": true
+      },
+      "diagnostics": {
+        "missingHeight": {
+          "code": "building_missing_height",
+          "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+          "field": "height",
+          "buildBlocked": true,
+          "threw": "输入校验失败（kamakura）：building_missing_height:建筑缺高，不得估算为实测值"
+        },
+        "invalidGrid": {
+          "code": "invalid_terrain_grid",
+          "row": 5,
+          "col": 5,
+          "value": "bad",
+          "buildBlocked": true
+        },
+        "missingProvenance": {
+          "code": "missing_provenance",
+          "file": "examples/kamakura/data/plateau.json",
+          "field": "source",
+          "buildBlocked": true
+        },
+        "brokenRoute": {
+          "code": "route_disconnected",
+          "from": {
+            "x": 40,
+            "z": 0,
+            "object": "walk-main-a"
+          },
+          "to": {
+            "x": 38,
+            "z": 0,
+            "object": "walk-main-b"
+          },
+          "gapMetres": 2,
+          "routeWalkable": false,
+          "notAutoConnected": true
+        },
+        "restored": {
+          "errors": 0,
+          "rebuildOk": true
+        }
+      },
+      "environment": {
+        "startedAt": "2026-12-22T12:37:39.414Z",
+        "maps": {
+          "kamakura": {
+            "readMs": 31.22,
+            "geometryMs": 183.29,
+            "dressingMs": 2.08,
+            "exportMs": 131.48,
+            "viewerMs": 151.42,
+            "totalMs": 499.59,
+            "wallMs": 499.77
+          },
+          "kamakuraSample": {
+            "wallMs": 24.66,
+            "objects": 23,
+            "target": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "initialView": {
+              "m": 48.5,
+              "bearing": 81.95225011545006,
+              "pitch": -0.03
+            }
+          },
+          "drawn": {
+            "readMs": 2.48,
+            "geometryMs": 12.15,
+            "dressingMs": 0.21,
+            "exportMs": 10.65,
+            "viewerMs": 8.03,
+            "totalMs": 33.54,
+            "wallMs": 33.57
+          },
+          "drawnChunks": {
+            "wallMs": 62.13,
+            "boundaryX": 27,
+            "leftBuildingIds": [
+              "bldg-inland-concave",
+              "bldg-inland-entry",
+              "bldg-inland-hairpin",
+              "bldg-inland-small",
+              "bldg-inland-south"
+            ],
+            "rightBuildingIds": [
+              "bldg-inland-boundary-block"
+            ],
+            "leftBytes": 1121936,
+            "rightBytes": 419844
+          },
+          "unitySync": {
+            "files": 13
+          },
+          "totalWallMs": 628.33
+        },
+        "finishedAt": "2026-12-22T12:37:40.044Z"
+      },
+      "cleanCopyNote": "在空输出目录重建两次；未另换物理机器，显卡机需按同一命令复跑。同机位实拍另由 b5-browser.mjs 采集。"
+    }
+  },
+  "ok": true
+}

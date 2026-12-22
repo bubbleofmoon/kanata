@@ -1,0 +1,597 @@
+{
+  "ticket": "B5",
+  "generatedAt": "2026-12-22T12:49:27.453Z",
+  "checks": {
+    "b5a": {
+      "referenceLock": {
+        "handTunedBaseline": {
+          "path": "examples/baselines/Kanata-Kamakura.html",
+          "bytes": 4444612,
+          "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35"
+        },
+        "referenceEvidenceReadOnly": {
+          "html": {
+            "path": "examples/baselines/Kanata-Kamakura.html",
+            "bytes": 4444612,
+            "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35"
+          },
+          "hill": {
+            "path": "examples/kamakura/evidence/hill.webp",
+            "bytes": 297740,
+            "sha256": "53180b615a541c91471e851538a437347d5135e129f1f2e3709ae44351655e7d"
+          },
+          "middle": {
+            "path": "examples/kamakura/evidence/middle.webp",
+            "bytes": 313588,
+            "sha256": "eefe97d9fd1cd15ec2d0a0c784ed0fcc0bdcc541339e636e682d29f7b07211e1"
+          },
+          "reverse": {
+            "path": "examples/kamakura/evidence/reverse.webp",
+            "bytes": 252098,
+            "sha256": "7d219e2e24219983e13792b93ebdcc5ae8c49523918f0ca5c3ffb37cc7cafa82"
+          },
+          "end": {
+            "path": "examples/kamakura/evidence/end.webp",
+            "bytes": 131400,
+            "sha256": "26b5e4f501f0e8489e6c2092ae2a5783767c07db1ce189b0caceb204d592cea3"
+          }
+        },
+        "note": "既有参照与图像保持只读，本脚本未改写 examples/。"
+      },
+      "cameraClock": {
+        "frozen": {
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "eyeHeightMetres": 1.64,
+          "verticalFovDeg": 56,
+          "pitchRad": -0.09,
+          "zoom": 1,
+          "simTimeSeconds": 4.6,
+          "cameraStations": [
+            {
+              "id": "hill",
+              "m": 0,
+              "bearingDeg": 175,
+              "label": "坡顶朝海"
+            },
+            {
+              "id": "middle",
+              "m": 58,
+              "bearingDeg": 175,
+              "label": "58 米朝海"
+            },
+            {
+              "id": "reverse",
+              "m": 58,
+              "bearingDeg": 355,
+              "label": "58 米回望"
+            },
+            {
+              "id": "end",
+              "m": 92.545606,
+              "bearingDeg": 175,
+              "label": "终点道口前"
+            }
+          ],
+          "motion": {
+            "walkFromM": 53,
+            "walkToM": 63,
+            "walkSpeedMetresPerSecond": 2,
+            "lookBackDeg": 355,
+            "trainTimeFrom": 4.6,
+            "trainTimeTo": 21,
+            "sampleStepSeconds": 0.25
+          },
+          "criteria": [
+            "布局与远景",
+            "近景与视差",
+            "回望与定位",
+            "过车遮挡"
+          ],
+          "scores": {
+            "0": "缺失",
+            "1": "部分成立",
+            "2": "成立"
+          }
+        },
+        "routeVsReference": [
+          {
+            "id": "hill",
+            "m": 0,
+            "bearingDeg": 175,
+            "referenceEye": [
+              -6.030427,
+              21.817299,
+              -98.763585
+            ],
+            "viewerRouteEye": [
+              -6.030427,
+              21.817299,
+              -98.763585
+            ],
+            "horizontalDiff": 0,
+            "verticalDiff": 0
+          },
+          {
+            "id": "middle",
+            "m": 58,
+            "bearingDeg": 175,
+            "referenceEye": [
+              -0.534388,
+              16.103317,
+              -41.066756
+            ],
+            "viewerRouteEye": [
+              -0.534388,
+              16.103317,
+              -41.066756
+            ],
+            "horizontalDiff": 0,
+            "verticalDiff": 0
+          },
+          {
+            "id": "reverse",
+            "m": 58,
+            "bearingDeg": 355,
+            "referenceEye": [
+              -0.534388,
+              16.103317,
+              -41.066756
+            ],
+            "viewerRouteEye": [
+              -0.534388,
+              16.103317,
+              -41.066756
+            ],
+            "horizontalDiff": 0,
+            "verticalDiff": 0
+          },
+          {
+            "id": "end",
+            "m": 92.545606,
+            "bearingDeg": 175,
+            "referenceEye": [
+              0.604719,
+              12.373294,
+              -6.665876
+            ],
+            "viewerRouteEye": [
+              0.604719,
+              12.373294,
+              -6.665876
+            ],
+            "horizontalDiff": 0,
+            "verticalDiff": 0
+          }
+        ],
+        "staticViewerChecks": {
+          "eyeHeight1_64": true,
+          "verticalFov56": true,
+          "yawFormula": true,
+          "pitchParam": true,
+          "poseSignature": true,
+          "hideUiWhenClean": true,
+          "offlineNoRemoteFetch": true
+        },
+        "simulatedTrainTiming": {
+          "railCrossing": {
+            "railId": "feature:1080901865",
+            "anchor": [
+              -0.554295,
+              10.3,
+              -0.086426
+            ],
+            "distance": 6.680753326217299,
+            "distanceToRouteMetres": 6.6808,
+            "routeM": 92.5456,
+            "demo": {
+              "passTimeSeconds": 13.4,
+              "speedMetresPerSecond": 9.6,
+              "periodSeconds": 30,
+              "note": "网页演示时序（艺术演绎），使模拟时间 4.6–21 秒内可见列车通过；非实测时刻。"
+            }
+          },
+          "window": [
+            4.6,
+            21
+          ],
+          "note": "网页列车时序为艺术演绎；录制情况另见 motionClips。"
+        }
+      },
+      "status": {
+        "imagesCaptured": true,
+        "anonymousPairs": true,
+        "motionClips": true,
+        "independentReview": "未测：无独立评审者，需单独记录。",
+        "selfCheck": "未测：本脚本不自动评分。",
+        "blocker": {
+          "schema": "kanata.browser-status/1",
+          "checkedAt": "2026-12-22T12:37:41.874Z",
+          "environment": {
+            "node": "v26.8.1",
+            "platform": "win32",
+            "arch": "x64",
+            "three": "0.180.0",
+            "esbuild": "0.28.2",
+            "playwrightCore": "1.66.1",
+            "sharp": "0.35.6",
+            "ffmpegInstaller": "1.1.0"
+          },
+          "status": "available",
+          "browser": "Chrome 159.0.8154.110",
+          "webglRenderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "retest": [
+          "显卡机上运行 node tools/check-browser.mjs 确认浏览器可用。",
+          "运行 node tools/b5-browser.mjs 拍摄四机位、春景/白模/还原对照、两段逐帧片并生成匿名图对与空白评分表。",
+          "由保管人隐藏版本名，独立评审填 score-sheet.md 后揭盲；缺独立评审时只报告自检。"
+        ]
+      },
+      "revealTable": {
+        "status": "未测",
+        "reason": "无独立评审",
+        "columns": [
+          "观察项",
+          "手调",
+          "自动初稿",
+          "分差",
+          "原因与定位",
+          "只改规则后",
+          "单处手修后",
+          "人工分钟/机器分钟"
+        ],
+        "rows": [
+          {
+            "item": "布局与远景",
+            "handTuned": "未测",
+            "autoDraft": "未测",
+            "diff": "—",
+            "reason": "缺独立评审意见",
+            "ruleOnly": "未测",
+            "singleFix": "未测",
+            "time": "未测"
+          },
+          {
+            "item": "近景与视差",
+            "handTuned": "未测",
+            "autoDraft": "未测",
+            "diff": "—",
+            "reason": "缺独立评审意见",
+            "ruleOnly": "未测",
+            "singleFix": "未测",
+            "time": "未测"
+          },
+          {
+            "item": "回望与定位",
+            "handTuned": "未测",
+            "autoDraft": "未测",
+            "diff": "—",
+            "reason": "缺独立评审意见",
+            "ruleOnly": "未测",
+            "singleFix": "未测",
+            "time": "未测"
+          },
+          {
+            "item": "过车遮挡",
+            "handTuned": "未测",
+            "autoDraft": "未测",
+            "diff": "—",
+            "reason": "缺独立评审意见",
+            "ruleOnly": "未测",
+            "singleFix": "未测",
+            "time": "未测"
+          }
+        ]
+      }
+    },
+    "b5b": {
+      "singleFix": {
+        "correctionId": "corr-b5b-window-e13-f1-s1",
+        "target": {
+          "buildingId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "edgeId": "e13-d40106fe",
+          "moduleId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499/e13-d40106fe/f1/s1",
+          "part": "facade-module/window"
+        },
+        "original": {
+          "kind": "window",
+          "width": 1.4986,
+          "height": 1.4,
+          "params": {
+            "frameDepth": 0.14,
+            "frameBar": 0.12,
+            "awning": false
+          }
+        },
+        "newValue": {
+          "kind": "window",
+          "widthScale": 1.08,
+          "frameDepth": 0.3,
+          "frameBar": 0.15,
+          "awning": true
+        },
+        "reason": "候选缺口：默认窗框仅出挑 0.14 米，近景遮挡层次偏弱。只改这一扇窗，记录前后值与影响范围；是否改善画面未在本机验证。",
+        "changedObjects": [
+          "facade:bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499/e13-d40106fe/f1/s1"
+        ],
+        "otherObjectsChanged": 0,
+        "baseHeightFootprintRouteTerrainUnchanged": true,
+        "glbReadback": {
+          "node": "facade:bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499/e13-d40106fe/f1/s1",
+          "extras": {
+            "id": "facade:bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499/e13-d40106fe/f1/s1",
+            "kind": "facade-module",
+            "layer": "facade",
+            "geometryHash": "cb53f07edddc5c6049b6b01ebe4f14cb889773111f81617395e3af47539af184",
+            "buildingId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+            "moduleId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499/e13-d40106fe/f1/s1",
+            "edgeId": "e13-d40106fe",
+            "edgeIndex": 13,
+            "floor": 1,
+            "slot": 1,
+            "moduleKind": "window",
+            "baseKind": "window",
+            "source": "correction:corr-b5b-window-e13-f1-s1",
+            "correctionId": "corr-b5b-window-e13-f1-s1",
+            "wallSegment": {
+              "a": [
+                11.16,
+                -3.34
+              ],
+              "b": [
+                12.06,
+                -13.87
+              ]
+            }
+          },
+          "cleanGeometryHash": "bfa09250043369c88930d5100f80dac198603ecb59864a2234c336844023e772",
+          "correctedGeometryHash": "cb53f07edddc5c6049b6b01ebe4f14cb889773111f81617395e3af47539af184",
+          "cleanBBox": {
+            "min": [
+              11.197925567626953,
+              20.149999618530273,
+              -8.356316566467285
+            ],
+            "max": [
+              11.616961479187012,
+              21.8700008392334,
+              -6.462398529052734
+            ],
+            "center": [
+              11.407443523406982,
+              21.010000228881836,
+              -7.40935754776001
+            ]
+          },
+          "correctedBBox": {
+            "min": [
+              10.727252960205078,
+              20.06399917602539,
+              -8.539907455444336
+            ],
+            "max": [
+              11.624621391296387,
+              22.150999069213867,
+              -6.320535659790039
+            ],
+            "center": [
+              11.175937175750732,
+              21.10749912261963,
+              -7.4302215576171875
+            ]
+          },
+          "sizeDelta": {
+            "x": 0.4783,
+            "y": 0.367,
+            "z": 0.3255
+          }
+        },
+        "collisionOrNewOverlap": {
+          "overlapsWithSameBuildingModules": [],
+          "overlapsWithOtherBuildings": [],
+          "addedCollisionObjects": 0,
+          "note": "仅该窗模块加宽/加深窗框并加遮阳板；未新增碰撞体或路线；AABB 列表见左。窗框外挑增大可能更靠近视线，画面遮挡收益须显卡机复拍。"
+        },
+        "humanMinutes": "未测（无人工编辑会话；自动化脚本应用耗时不冒充人工工时）",
+        "machineWait": {
+          "correctionBuildTotalMs": 456.95,
+          "wallMs": 456.98,
+          "rebuildCount": 1,
+          "note": "从空输出构建含校正副本 1 次；机器等待为实测脚本耗时。"
+        },
+        "screenshotsBeforeAfter": "已拍摄，见 b5/stills/auto-* 和 repaired-*",
+        "visualGain": "未测（未看画面；不声称改善或等效）",
+        "ruleExperiment": "未测（本轮未改通用规则，也未把单处手修当作自动生成）"
+      },
+      "costAccounting": {
+        "buildTimings": {
+          "kamakura": {
+            "readMs": 31.22,
+            "geometryMs": 183.29,
+            "dressingMs": 2.08,
+            "exportMs": 131.48,
+            "viewerMs": 151.42,
+            "totalMs": 499.59,
+            "wallMs": 499.77
+          },
+          "kamakuraSample": {
+            "wallMs": 24.66,
+            "objects": 23,
+            "target": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+            "initialView": {
+              "m": 48.5,
+              "bearing": 81.95225011545006,
+              "pitch": -0.03
+            }
+          },
+          "drawn": {
+            "readMs": 2.48,
+            "geometryMs": 12.15,
+            "dressingMs": 0.21,
+            "exportMs": 10.65,
+            "viewerMs": 8.03,
+            "totalMs": 33.54,
+            "wallMs": 33.57
+          },
+          "drawnChunks": {
+            "wallMs": 62.13,
+            "boundaryX": 27,
+            "leftBuildingIds": [
+              "bldg-inland-concave",
+              "bldg-inland-entry",
+              "bldg-inland-hairpin",
+              "bldg-inland-small",
+              "bldg-inland-south"
+            ],
+            "rightBuildingIds": [
+              "bldg-inland-boundary-block"
+            ],
+            "leftBytes": 1121936,
+            "rightBytes": 419844
+          },
+          "unitySync": {
+            "files": 13
+          },
+          "totalWallMs": 628.33
+        },
+        "packageSizesBytes": {
+          "kamakura": {
+            "base.glb": 7446440,
+            "styled.glb": 7446756,
+            "scene.json": 3379105,
+            "index.html": 12696604
+          },
+          "drawn": {
+            "base.glb": 699908,
+            "styled.glb": 700220,
+            "scene.json": 185749,
+            "index.html": 1681843
+          },
+          "correctedB5bHtmlBytes": 12699498
+        },
+        "browserStartup": null,
+        "perfRuns": {
+          "status": "未测",
+          "reason": "浏览器实走独立采样。",
+          "script": "generation/tools/perf.mjs",
+          "plan": "显卡机对参照、自动初稿、B5b 单处手修各跑 3 次；预热 2.8 秒后实走转头 30 秒，报每次平均 FPS、P50/P95 帧间隔及中位。",
+          "browserStatus": {
+            "schema": "kanata.browser-status/1",
+            "checkedAt": "2026-12-22T12:37:41.874Z",
+            "environment": {
+              "node": "v26.8.1",
+              "platform": "win32",
+              "arch": "x64",
+              "three": "0.180.0",
+              "esbuild": "0.28.2",
+              "playwrightCore": "1.66.1",
+              "sharp": "0.35.6",
+              "ffmpegInstaller": "1.1.0"
+            },
+            "status": "available",
+            "browser": "Chrome 159.0.8154.110",
+            "webglRenderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+          }
+        }
+      },
+      "geometryAndFailures": {
+        "b1": {
+          "routeMaxHorizontalError": 1.4238583238573986e-14,
+          "routeMaxVerticalError": 3.552713678800501e-15,
+          "rayResidual": 4.3344648915401296e-7,
+          "terrainPokes": 0
+        },
+        "b2": {
+          "rotationMaxError": 0,
+          "chunksMaxBoundaryDiff": 0.000001,
+          "chunkFaultsDetected": [
+            "boundaryOffset",
+            "buildingId",
+            "buildingDrop",
+            "buildingDuplicate"
+          ]
+        },
+        "b3": {
+          "risks": {
+            "totalEdges": 599,
+            "shortEdgesBelow1m": 75,
+            "shortBuildings": 25,
+            "concaveBuildings": 45,
+            "fanUnsafeBuildings": 24,
+            "exactMatchWithGenerator": true
+          },
+          "shellViolations": 0,
+          "roofViolations": 0,
+          "facadeViolations": 0,
+          "windowDepthViolations": 0,
+          "shortEdgesWithModules": 0,
+          "roofFlatFallback": 31
+        },
+        "b4": {
+          "localTextureBytes": 3976,
+          "missingAttributes": {
+            "normal": 0,
+            "uv": 0,
+            "color": 0
+          },
+          "templateColorMismatch": 0
+        },
+        "knownDefectsAndGaps": [
+          "Unity 编辑器未安装：Unity 内重开/编辑/UnityGLTF 导出未实测。",
+          "浏览器证据按测试运行分别核对，不能代替独立评审。",
+          "挡墙、边沟等土木细部仅为简化路基过渡，输入无独立证据。",
+          "真实地物用途、树种未知；还原模式留空，未编造。",
+          "近景美术层次与手调样片差距未盲评。"
+        ]
+      },
+      "recommendations": {
+        "reusableNow": [
+          "两输入共用米制基础模型与拓扑/里程采样（旋转 90° 逆变换误差 0）。",
+          "轮廓剖分、短边素墙、凹角、24 栋扇形不安全屋面回退平顶，全量 71 栋零违规。",
+          "模板 pigment 映射 COLOR_0 与私有参数分离；缺模板/贴图回退副本结构就绪。",
+          "校正独立保存、重放、撤销与失效报告；删楼/拆墙失效定位准确。"
+        ],
+        "needsRuleOrToolFix": [
+          "入口门槛检查使 45 栋无入口（多为 ground_above_floor/too_narrow），可评估坡地台阶/挡墙规则。",
+          "闸口/支路横断面与路肩细部较简化，需美术与土木规则补强。",
+          "UnityGLTF 导出需在显卡机实际编译、检查和记录版本/警告。"
+        ],
+        "remainsManual": [
+          "Astra 样片级近景层次、道具陈设与空气感需要人工美术与规则迭代。",
+          "根据四组实拍和列车片段调整光照、材质、轮廓与列车时序。",
+          "人工校正（如 B3b/B5b 单处窗框）目前仍依赖人工选择目标与参数。"
+        ]
+      },
+      "browserAndReview": {
+        "status": "浏览器交互已复测，独立评审待办",
+        "blocker": {
+          "schema": "kanata.browser-status/1",
+          "checkedAt": "2026-12-22T12:37:41.874Z",
+          "environment": {
+            "node": "v26.8.1",
+            "platform": "win32",
+            "arch": "x64",
+            "three": "0.180.0",
+            "esbuild": "0.28.2",
+            "playwrightCore": "1.66.1",
+            "sharp": "0.35.6",
+            "ffmpegInstaller": "1.1.0"
+          },
+          "status": "available",
+          "browser": "Chrome 159.0.8154.110",
+          "webglRenderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "retest": [
+          "显卡机：node tools/check-browser.mjs",
+          "node tools/browser-suite.mjs（离线回读/切换/校正/回退/分块）",
+          "node tools/b5-browser.mjs（四机位、两段逐帧片、匿名图对与空白评分表）",
+          "node tools/perf.mjs（三版本×3 次×30 秒实走）"
+        ]
+      }
+    }
+  },
+  "ok": true
+}

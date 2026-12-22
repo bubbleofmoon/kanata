@@ -1,0 +1,32 @@
+{
+  "schema": "kanata.dressing-design/1",
+  "designId": "kamakura-free-v1",
+  "title": "海边街区自由演绎指定（原创主题，不复制手调样片摆位）",
+  "license": "PolyForm Noncommercial License 1.0.0 (project original)",
+  "note": "本文件只列出自由演绎模式允许出现的指定物。位置由路线里程与横向偏移计算，属于艺术演绎，不是来源实测。",
+  "theme": "seaside-summer-flower-walk",
+  "items": [
+    { "id": "kamakura-cherry-01", "kind": "tree", "species": "cherry", "anchor": { "routeId": "walk-main", "m": 6.0, "lateral": -4.6 }, "scale": 1.0 },
+    { "id": "kamakura-cherry-02", "kind": "tree", "species": "cherry", "anchor": { "routeId": "walk-main", "m": 18.0, "lateral": 4.5 }, "scale": 1.12 },
+    { "id": "kamakura-cherry-03", "kind": "tree", "species": "cherry", "anchor": { "routeId": "walk-main", "m": 31.0, "lateral": -4.8 }, "scale": 0.94 },
+    { "id": "kamakura-cherry-04", "kind": "tree", "species": "cherry", "anchor": { "routeId": "walk-main", "m": 45.0, "lateral": 4.7 }, "scale": 1.08 },
+    { "id": "kamakura-cherry-05", "kind": "tree", "species": "cherry", "anchor": { "routeId": "walk-main", "m": 56.0, "lateral": -4.4 }, "scale": 1.02 },
+    { "id": "kamakura-cherry-06", "kind": "tree", "species": "cherry", "anchor": { "routeId": "walk-main", "m": 71.0, "lateral": 4.6 }, "scale": 0.9 },
+    { "id": "kamakura-hydrangea-01", "kind": "shrub", "species": "hydrangea", "anchor": { "routeId": "walk-main", "m": 10.0, "lateral": 3.4 }, "scale": 1.0 },
+    { "id": "kamakura-hydrangea-02", "kind": "shrub", "species": "hydrangea", "anchor": { "routeId": "walk-main", "m": 23.0, "lateral": -3.3 }, "scale": 1.15 },
+    { "id": "kamakura-hydrangea-03", "kind": "shrub", "species": "hydrangea", "anchor": { "routeId": "walk-main", "m": 38.0, "lateral": 3.5 }, "scale": 0.95 },
+    { "id": "kamakura-hydrangea-04", "kind": "shrub", "species": "hydrangea", "anchor": { "routeId": "walk-main", "m": 50.0, "lateral": -3.5 }, "scale": 1.05 },
+    { "id": "kamakura-hydrangea-05", "kind": "shrub", "species": "hydrangea", "anchor": { "routeId": "walk-main", "m": 62.0, "lateral": 3.2 }, "scale": 1.08 },
+    { "id": "kamakura-hydrangea-06", "kind": "shrub", "species": "hydrangea", "anchor": { "routeId": "walk-main", "m": 78.0, "lateral": -3.4 }, "scale": 0.9 }
+  ],
+  "optionalItems": [
+    { "id": "kamakura-prop-sign-01", "kind": "sign", "label": "下坡方向牌", "anchor": { "routeId": "walk-main", "m": 66.0, "lateral": -3.0 }, "enabledByDefault": true }
+  ],
+  "weather": {
+    "default": "breeze",
+    "options": ["breeze", "mist"]
+  },
+  "exclusions": [
+    "不引入送花任务、人物或手调样片摆位"
+  ]
+}

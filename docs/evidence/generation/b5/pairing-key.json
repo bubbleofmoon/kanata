@@ -1,0 +1,39 @@
+{
+  "schema": "kanata.b5-pairing-key/1",
+  "roundId": "b-line-2026-12-20-r1",
+  "note": "保管人对照表；揭盲前不交给评审。左右由固定种子随机。",
+  "pairs": [
+    {
+      "pairId": "pair-01",
+      "station": "hill",
+      "left": "auto",
+      "right": "reference",
+      "leftFile": "stills/pair-01-L.webp",
+      "rightFile": "stills/pair-01-R.webp"
+    },
+    {
+      "pairId": "pair-02",
+      "station": "middle",
+      "left": "reference",
+      "right": "auto",
+      "leftFile": "stills/pair-02-L.webp",
+      "rightFile": "stills/pair-02-R.webp"
+    },
+    {
+      "pairId": "pair-03",
+      "station": "reverse",
+      "left": "auto",
+      "right": "reference",
+      "leftFile": "stills/pair-03-L.webp",
+      "rightFile": "stills/pair-03-R.webp"
+    },
+    {
+      "pairId": "pair-04",
+      "station": "end",
+      "left": "reference",
+      "right": "auto",
+      "leftFile": "stills/pair-04-L.webp",
+      "rightFile": "stills/pair-04-R.webp"
+    }
+  ]
+}

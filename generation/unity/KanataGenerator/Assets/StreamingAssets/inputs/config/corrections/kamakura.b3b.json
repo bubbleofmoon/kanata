@@ -1,0 +1,34 @@
+{
+  "schema": "kanata.corrections/1",
+  "mapId": "kamakura",
+  "round": "b3b",
+  "note": "独立人工校正记录（自检样本）；不属于基础输入、生成规则、风格模板或 B4/B5 干净初稿。按稳定 moduleId 重放。",
+  "corrections": [
+    {
+      "id": "corr-b3b-sample-window-e12-f0-s1",
+      "target": {
+        "buildingId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "edgeId": "e12-8f2a0917",
+        "moduleId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8/e12-8f2a0917/f0/s1",
+        "part": "facade-module/window"
+      },
+      "original": {
+        "kind": "window",
+        "width": 1.541,
+        "height": 1.4,
+        "params": { "frameDepth": 0.14, "frameBar": 0.12, "awning": false }
+      },
+      "new": {
+        "kind": "window",
+        "widthScale": 1.05,
+        "frameDepth": 0.26,
+        "frameBar": 0.14,
+        "awning": true
+      },
+      "reason": "自检样本：加深一扇临街窗的窗框出挑并加遮阳板，检验校正独立保存、重建复用、撤销与失效报告。",
+      "author": "B 线执行者自检记录",
+      "createdAt": "2026-12-20",
+      "appliesOnlyTo": "副本；不进入干净初稿"
+    }
+  ]
+}

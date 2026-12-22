@@ -1,0 +1,4 @@
+kamakura len=92.54561 buildings=71 objects=1307 views=5 json=2170613
+drawn len=223.5542 buildings=6 objects=73 views=4 json=106388
+kamakura.b3b.json: applied=1 invalid=0
+kamakura.b5b.json: applied=1 invalid=0
