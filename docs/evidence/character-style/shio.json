@@ -1,0 +1,210 @@
+{
+  "browser": "159.0.8154.110",
+  "errors": [],
+  "network": [],
+  "rig": {
+    "size": [
+      0.756400507111495,
+      1.7710955153037473,
+      0.6068166584276533
+    ],
+    "sole": {
+      "FootL": 0.000024305754903246324,
+      "FootR": 0.000018517277079937132
+    },
+    "verts": 127834,
+    "mixed": 22933,
+    "defect": 2.9802322387695312e-8
+  },
+  "file": {
+    "file": "Kanata-Shio.glb",
+    "sha256": "4d80e0e0a952eaea10e08db18d9997f9d380771581edd5cf922332eb77a35df4",
+    "bytes": 10445952,
+    "skins": 1,
+    "joints": 34,
+    "parts": 17,
+    "animations": [
+      "海风",
+      "招手",
+      "望远",
+      "微笑",
+      "眨眼",
+      "闭目"
+    ],
+    "shapes": [
+      "Smile",
+      "BlinkRight",
+      "BlinkLeft",
+      "SoftBrow"
+    ],
+    "triangles": 233104,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0
+  },
+  "validation": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "readback": {
+    "face": true,
+    "slots": 17,
+    "unrecognized": 0
+  },
+  "clips": [
+    {
+      "clip": "海风",
+      "count": 34,
+      "moved": true,
+      "valid": true,
+      "weights": {
+        "Smile": [
+          0.2834306035217701,
+          0.2834306035217701,
+          0.2834306035217701
+        ],
+        "BlinkRight": [
+          0,
+          0
+        ],
+        "BlinkLeft": [
+          0,
+          0
+        ],
+        "SoftBrow": [
+          1
+        ]
+      }
+    },
+    {
+      "clip": "招手",
+      "count": 34,
+      "moved": true,
+      "valid": true,
+      "weights": {
+        "Smile": [
+          0.8834305975613056,
+          0.8834305975613056,
+          0.8834305975613056
+        ],
+        "BlinkRight": [
+          0,
+          0
+        ],
+        "BlinkLeft": [
+          0,
+          0
+        ],
+        "SoftBrow": [
+          1
+        ]
+      }
+    },
+    {
+      "clip": "望远",
+      "count": 34,
+      "moved": true,
+      "valid": true,
+      "weights": {
+        "Smile": [
+          0.2834306035217701,
+          0.2834306035217701,
+          0.2834306035217701
+        ],
+        "BlinkRight": [
+          0,
+          0
+        ],
+        "BlinkLeft": [
+          0,
+          0
+        ],
+        "SoftBrow": [
+          1
+        ]
+      }
+    },
+    {
+      "clip": "微笑",
+      "count": 34,
+      "moved": true,
+      "valid": true,
+      "weights": {
+        "Smile": [
+          1,
+          1,
+          1
+        ],
+        "BlinkRight": [
+          0,
+          0
+        ],
+        "BlinkLeft": [
+          0,
+          0
+        ],
+        "SoftBrow": [
+          0
+        ]
+      }
+    },
+    {
+      "clip": "眨眼",
+      "count": 34,
+      "moved": true,
+      "valid": true,
+      "weights": {
+        "Smile": [
+          0.9100000262260437,
+          0.9100000262260437,
+          0.9100000262260437
+        ],
+        "BlinkRight": [
+          1,
+          1
+        ],
+        "BlinkLeft": [
+          0,
+          0
+        ],
+        "SoftBrow": [
+          0
+        ]
+      }
+    },
+    {
+      "clip": "闭目",
+      "count": 34,
+      "moved": true,
+      "valid": true,
+      "weights": {
+        "Smile": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "BlinkRight": [
+          1,
+          1
+        ],
+        "BlinkLeft": [
+          1,
+          1
+        ],
+        "SoftBrow": [
+          0
+        ]
+      }
+    }
+  ],
+  "blink": [
+    0,
+    0.9967446649087583,
+    0
+  ],
+  "pass": true
+}

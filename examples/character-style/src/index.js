@@ -37,7 +37,10 @@ function bake(root, rows, forward, quality) {
       sources.push({ row, proxy });
     }
     if (!sources.length) return null;
+    // Models with a painted nose supply their own mark. Avoid projecting a second tip.
+    const painted=sources.every(({row})=>row.slots.filter(s=>s.role==='face').every(s=>s.material.userData.paintedNose===true));
     const result = bakeFaceShadowMap(assembly, {
+      ...(painted?{noseRadius:0,sphereBlend:.96}:{}),
       isFaceMaterial: (slot) => slot.face,
       isWeightEligible: () => false,
       size: quality,

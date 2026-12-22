@@ -1,13 +1,13 @@
 {
   "preview": {
     "archive": "彼方-离线试玩.zip",
-    "sha256": "708e6aa7d2f11043185f7faa4ea3b00bbffa9723bcc1953ad040d8df35756b9a",
-    "bytes": 32359849,
-    "members": 73,
+    "sha256": "d00417ea3915d8ba46fbd318d0d7f8b768334aa916c49a67f8133aa74bfcf503",
+    "bytes": 36845205,
+    "members": 75,
     "allExtractedFilesMatched": true,
     "browser": {
       "version": "159.0.8154.110",
-      "files": 72,
+      "files": 74,
       "html": 29,
       "templateTransfer": true,
       "errors": []
@@ -32,13 +32,13 @@
   },
   "kit": {
     "archive": "彼方-人物风格模板.zip",
-    "sha256": "4c20c6ed29cbe6f13644fc01267778810b6089072f3f39f5a27d440a43018ffb",
-    "bytes": 472375,
-    "members": 20,
+    "sha256": "1dc02c14c7081f8693b1f5f5df3462afa6e5d2e7b7512630401c1c7b93c1a5d2",
+    "bytes": 4805229,
+    "members": 22,
     "allExtractedFilesMatched": true,
     "browser": {
       "browser": "159.0.8154.110",
-      "files": 19,
+      "files": 21,
       "three": "180",
       "faceBake": true,
       "slots": 4,

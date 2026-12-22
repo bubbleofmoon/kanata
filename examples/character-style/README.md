@@ -4,6 +4,12 @@
 
 用 Three.js r180 的 WebGLRenderer 在已有角色上切换晴空、暮色、月白。风格模板只存颜色、明暗、高光、边缘光和线宽。部位映射标明这份模型哪里是脸、头发、布料、皮革、眼睛或金属。两者各自导入导出，都不包含角色资产、动作或地图。
 
+## 新角色 · 汐
+
+[带动作的 GLB](models/Kanata-Shio.glb) · [部位与骨架说明](models/README.md) · [生成源码](shio/) · [同表情多角度](../../docs/evidence/character-style/shio-angles.png) · [全身与背面](../../docs/evidence/character-style/shio-poses.png) · [导出校验](../../docs/evidence/character-style/shio.json)
+
+![汐在三套画风下的实际面部表现](../../docs/evidence/character-style/shio-faces.png)
+
 ## 直接预览
 
 进入本目录后运行以下命令。需要 Node 22.12 以上或 Node 24/26，首次还原依赖需可用的 npm 缓存或网络。网页成品可断网打开。
@@ -14,7 +20,7 @@ npm run build
 Invoke-Item -LiteralPath .\dist\character-studio.html
 ```
 
-1. 默认显示自制角色「岚」。拖动环视，滚轮缩放，双击恢复。用右上角的转身按钮固定主光转人，或用光影区的太阳按钮固定姿势转灯。空格暂停动作，R 回正。
+1. 默认显示原创海岸测绘师「汐」。选择「特写」和表情，点击「切换到岚」查看初版。用「导出 GLB」保存汐的独立蒙皮模型和六段动作。拖动环视，滚轮缩放，双击恢复。用右上角的转身按钮固定主光转人，或用光影区的太阳按钮固定姿势转灯。空格暂停动作，R 回正。
 2. 选择模板，再切到「对比」并拖动中线。两侧使用同一姿势和相机。截图只保存透明背景的角色和所选对比结果，不含控件。
 3. 本地打开内嵌资源的 GLB 或 VRM。GLB 使用已有动作，VRM 还可以继续导入 VRMA。文件留在当前页面内存中。单文件上限 200 MiB，外链、Draco、Meshopt 和 BasisU 压缩需要先在制作端处理。
 4. 如果自动识别不准，打开「材质分配」手动改正，先保存映射再应用。角色换版本后按材质列表检查匹配。移除覆盖可点「恢复自动分配」。
@@ -60,6 +66,8 @@ look.dispose();      // 换模型时释放模板资源，材质与几何恢复�
 
 ```powershell
 npm test
+npm run export:shio
+npm run portraits
 # 下两项先按 lab/actors 的说明构建自制乘客
 node tools/passenger.mjs
 node tools/licensed-clips.mjs

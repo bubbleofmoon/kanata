@@ -34,8 +34,8 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,26.5vw,410px);
 .wind,#view,#split{position:absolute;inset:0;width:100%;height:100%}
 #view{cursor:grab;touch-action:none}
 #view:active{cursor:grabbing}
-.frames,.nav,.modes,.motion,#sample{position:absolute;display:flex;align-items:center;gap:3px}
-.frames,.modes,.motion,.nav button,#sample{background:#fffffff0;border:1px solid #fff9;box-shadow:0 3px 16px #1438310b;border-radius:12px;padding:4px;backdrop-filter:blur(12px)}
+.frames,.nav,.modes,.motion,:is(#sample,#cast){position:absolute;display:flex;align-items:center;gap:3px}
+.frames,.modes,.motion,.nav button,:is(#sample,#cast){background:#fffffff0;border:1px solid #fff9;box-shadow:0 3px 16px #1438310b;border-radius:12px;padding:4px;backdrop-filter:blur(12px)}
 .frames,.nav{top:26px}
 .frames{left:var(--pad)}
 .nav{right:var(--pad);gap:10px}
@@ -50,7 +50,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,26.5vw,410px);
 .motion label{position:relative;display:flex;align-items:center}
 .motion select{background:transparent;appearance:none;border:none;color:var(--ink);padding:6px 20px 6px 2px;width:74px;text-overflow:ellipsis;font-weight:600;font-size:13px}
 .motion label span{position:absolute;pointer-events:none;right:3px;top:1px;font-size:17px}
-#sample{left:var(--pad);top:84px;font-size:12px;padding:7px 11px}
+:is(#sample,#cast){left:var(--pad);top:84px;font-size:12px;padding:7px 11px}
 .caption{position:absolute;bottom:35px;left:var(--pad);pointer-events:none;max-width:min(22%,208px)}
 .caption span{display:flex;align-items:center;gap:9px;font:600 10px 'Segoe UI',sans-serif;letter-spacing:.16em;white-space:nowrap}
 .caption span:before{content:"";width:20px;height:3px;background:var(--accent)}
@@ -126,9 +126,14 @@ dialog p{color:var(--faint);font-size:13px;line-height:1.65;margin:14px 0}
   .motion label span{top:0}.orb{width:91%}.orbit{width:96%}
   #looks{grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}#looks button{flex-direction:column;align-items:stretch;position:relative;gap:7px;padding:10px}
   #looks .tints{width:100%;height:24px}#looks small{font-size:9px;margin-top:1px}#looks svg{position:absolute;right:9px;bottom:16px;width:16px}
-  #sample{top:58px}footer{padding-bottom:30px}
+  :is(#sample,#cast){top:58px}footer{padding-bottom:30px}
 }
 @media(max-height:620px) and (max-width:800px){#stage{position:relative;min-height:320px;height:72vh}}
+@media(max-width:440px){
+  .brand b,.brand i{display:none}
+  .brand strong,.tools button{white-space:nowrap}
+  header .tools{gap:6px}header .soft,header .dark{padding:0 9px}
+}
 @media(max-width:355px){:root{--pad:10px}.caption span{display:none}.modes button svg{display:none}}
 @media(min-width:801px) and (max-height:990px) {
   .panel{padding:clamp(12px,1.95vh,20px) 0}
@@ -142,6 +147,11 @@ dialog p{color:var(--faint);font-size:13px;line-height:1.65;margin:14px 0}
   input[type=range]{margin-top:2px}
 }
 #stage[data-photo=portrait] .caption{display:none}
+#shioTools{display:flex;position:absolute;align-items:center;gap:8px;left:var(--pad);top:82px}
+#shioTools[hidden],#expression[hidden]{display:none}
+#shioTools #cast,#expression{position:static;border:1px solid #fff9;background:#fffffff0;box-shadow:0 3px 15px #1438310e;font:600 12px 'Microsoft YaHei',sans-serif;color:var(--ink);height:33px;padding:5px 11px;border-radius:9px;cursor:pointer}
+#shioTools #cast:hover,#expression:hover{background:white}
+@media(max-width:800px){#shioTools{top:58px;flex-direction:column;align-items:flex-start;gap:6px}#shioTools #cast,#expression{height:29px;font-size:11px;padding:4px 7px}}
 @media(max-width:800px){
   .caption{bottom:66px;padding:8px 10px;background:#ffffffe6;border-radius:9px;max-width:38%}
   .caption span{display:none}.caption h1{margin:0;font-size:18px}

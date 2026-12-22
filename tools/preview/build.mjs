@@ -21,7 +21,7 @@ async function present(src){
 }
 
 const highlights=[
- ['examples/character-style/dist/character-studio.html','彼方-角色着色室.html','角色着色室','导入 GLB 或 VRM，切换人物风格。导出的 JSON 可带到坡地试验。','docs/evidence/character-style/desktop.png'],
+ ['examples/character-style/dist/character-studio.html','彼方-角色着色室.html','角色着色室 · 汐','切换表情、看侧脸，导出带动作的 GLB。也可以切回岚，对照两版人物。','docs/evidence/character-style/desktop.png'],
  ['examples/sakura/dist/Sakurazawa.html','樱花车站-送花委托.html','樱花车站 · 送花','沿坡进右手的原田花店，在柜台前按 E。两位收花人各有一封回信。','docs/evidence/flower/desktop-r1-guide.png'],
  ['production/dist/Kanata-Production.html','镰仓日坂-漫游.html','镰仓日坂 · 漫游','从地球进入，W / S 沿坡行走，拖动回望。按 B 查看白模。','docs/evidence/production/images/fixed-mid-summer-t10.2.png']
 ];
@@ -84,6 +84,12 @@ for(const f of ['idle.vrma','walk.vrma','run.vrma','orbit.glb','sources.json','L
   await copy('examples/character-style/samples/'+f,'样例/'+f);
 for(const f of ['daylight.json','moon.json','sunset.json'])await copy('examples/character-style/presets/'+f,'样例/风格模板/'+f);
 for(const ext of ['glb','vrm','meta.json'])await copy('lab/actors/dist/avatars/kanata-passenger.'+ext,'样例/kanata-passenger.'+ext);
+const shioModel='examples/character-style/models/Kanata-Shio.glb';
+const shioRecord=JSON.parse(await readFile(join(root,'docs/evidence/character-style/shio.json'),'utf8'));
+if(!shioRecord.pass || createHash('sha256').update(await readFile(join(root,shioModel))).digest('hex')!==shioRecord.file.sha256)
+  throw new Error('Shio sample and validated export differ');
+await copy(shioModel,'模型/Kanata-Shio.glb');
+await copy('examples/character-style/models/README.md','模型/汐的说明.md');
 for(const f of ['NOTICE','LICENSE'])await copy(f,f+'.txt');
 await copy('examples/character-style/vendor/toonlab/LICENSE','样例/LICENSE-ToonLab.txt');
 
@@ -112,6 +118,8 @@ await writeFile(join(out,'manifest.json'), JSON.stringify(hashes,null,2)+'\n');
 console.log('Offline entry: '+join(out,'开始.html')+' · '+hashes.length+' files');
 const portable=join(root,'dist/彼方-人物风格模板');
 const kit=[
+  [shioModel,'模型/Kanata-Shio.glb'],
+  ['examples/character-style/models/README.md','模型/汐的说明.md'],
   ['examples/character-style/dist/kanata-character-style.mjs','kanata-character-style.mjs'],
   ['examples/character-style/PORTABLE.md','使用说明.md'],
   ['examples/character-style/dist/character-studio.html','角色着色室.html'],

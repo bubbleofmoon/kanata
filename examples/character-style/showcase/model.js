@@ -55,8 +55,8 @@ export async function loadLocal(file) {
   model.traverse((o) => {
     if (o.isLight || o.isCamera) o.visible = false;
     if (!o.isMesh) return;
-    o.castShadow = true;
-    o.receiveShadow = true;
+    o.castShadow = o.userData.kanataCastShadow !== false;
+    o.receiveShadow = o.userData.kanataReceiveShadow !== false;
     o.userData.drape = null;
     o.userData.preserveTop = false;
     const label = (o.name || o.material?.name || '网格 ' + (nodes.length + 1)).trim().slice(0, 100);
@@ -127,6 +127,11 @@ export async function loadLocal(file) {
     model,
     head: vrm?.humanoid?.getRawBoneNode('head'),
     pose,
+    seek(seconds, index) {
+      pose(0,seconds,index,0,0);
+      if (clips[index]) mixer.setTime(seconds);
+      if (vrm) vrm.update(0);
+    },
     actions,
     nodes,
     isVrm: !!vrm,

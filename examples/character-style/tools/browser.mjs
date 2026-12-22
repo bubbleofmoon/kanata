@@ -37,8 +37,13 @@ async function create(options) {
 }
 async function capture(p,name,viewOnly=false){
   await tick(p);
-  return viewOnly ? p.locator('#view').screenshot({path:out+'/'+name+'.png'}) :
-                    p.screenshot({path:out+'/'+name+'.png'});
+  if (!viewOnly) return p.screenshot({path:out+'/'+name+'.png'});
+  // The camera and display buttons are layered over the canvas, with a hover
+  // transition. Compare the WebGL buffer itself, never the composited buttons.
+  const raw=await p.locator('#view').evaluate(el=>el.toDataURL('image/png').split(',')[1]);
+  const bytes=Buffer.from(raw,'base64');
+  await writeFile(out+'/'+name+'.png',bytes);
+  return bytes;
 }
 async function change(p,field,v){
   await p.locator('#'+field).evaluate((e,v)=>{
@@ -66,7 +71,9 @@ const ok=msg=>{status.checks.push(msg);console.log('OK',msg)};
 try {
   const p=await create({viewport:{width:1440,height:900}});
   const sample=await info(p);
-  status.sample=sample;assert(sample.face && sample.covered>1024 && sample.slots>100);
+  status.sample=sample;
+  assert(sample.face&&sample.covered>1024&&sample.slots===17&&sample.unrecognized===0);
+  assert.equal(await p.locator('#actorName').innerText(),'汐');
   assert.equal(await p.locator('#savePreset').evaluate(e=>e.getBoundingClientRect().bottom<=innerHeight),true);
   await capture(p,'desktop');ok('Desktop controls and face-bake coverage');
   const daylight=await capture(p,'daylight',true);
@@ -91,15 +98,17 @@ try {
   await p.click('[data-look=daylight]');
   await p.click('[data-frame=portrait]');
   await capture(p,'close');
-  await p.evaluate(()=>window.studioProbe.setTurn(0));
+  await p.evaluate(()=>{window.studioProbe.seek(.6);window.studioProbe.setTurn(0)});
   await change(p,'light',-81);
   const left=await capture(p,'light-left',true);
   await change(p,'light',81);
   const right=await capture(p,'light-right',true);
-  const cheek=async(buf,x)=> (await sharp(buf).extract({left:x,top:415,width:60,height:55}).removeAlpha().resize(1,1).raw().toBuffer())[1];
-  const lightDelta=[await cheek(left,435)-await cheek(left,560),await cheek(right,435)-await cheek(right,560)];
+  // Fixed 1440 x 900 viewport, Shio at 0.6 s. Sample the opaque cheek patches
+  // below the eyelids, well away from lashes, hair tips and the central nose.
+  const cheek=async(buf,x)=> (await sharp(buf).extract({left:x,top:464,width:34,height:25}).removeAlpha().resize(1,1).raw().toBuffer())[1];
+  const lightDelta=[await cheek(left,448)-await cheek(left,617),await cheek(right,448)-await cheek(right,617)];
   status.cheekGreenDifference=lightDelta;
-  assert(lightDelta[0]>5 && lightDelta[1]<-5,JSON.stringify(lightDelta));
+  assert(lightDelta[0]>20 && lightDelta[1]<-20,JSON.stringify(lightDelta));
   await p.click('#home');await p.click('[data-display=split]');
   await change(p,'divider',49);await capture(p,'split');
   assert.equal((await info(p)).mode,'split');ok('Left and right face illumination switches; split comparison');
@@ -143,6 +152,29 @@ try {
   await p.click('#sample');await p.click('#pause');await tick(p,3);
   assert.equal((await info(p)).actor,'sample');
   ok('VRM native MToon and outline, VRMA, external resource rejection, switch back');
+  await p.click('#cast');await tick(p,2);
+  const legacy=await info(p);assert(legacy.actor==='arashi'&&legacy.face&&legacy.slots>100);
+  assert(await p.locator('#downloadShio').isHidden());
+  await p.click('#cast');await tick(p,3);
+  assert.equal((await info(p)).actor,'sample');
+  await p.click('[data-frame=portrait]');
+  const emotions={};
+  for (const mood of ['soft','neutral','happy','wink','rest']) {
+    await p.selectOption('#expression',mood);
+    await p.evaluate(()=>window.studioProbe.seek(.6,0));
+    await tick(p);
+    emotions[mood]=await capture(p,'shio-'+mood,true);
+  }
+  const stats={};
+  for(const mood of ['neutral','happy','wink','rest']){
+    stats[mood]=await averageDifference(emotions.soft,emotions[mood]);
+    assert(stats[mood]>0,mood);
+  }
+  status.expressionDeltas=stats;
+  await p.selectOption('#expression','soft');
+  await p.click('[data-frame=half]');
+  await p.click('#pause');
+  ok('Switch original actors, verify face expressions and return to idle');
   const metrics=await p.evaluate(async()=>{
     const initial=window.studioProbe.status(),times=[];
     let start=performance.now(),last=start;

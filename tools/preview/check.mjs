@@ -52,6 +52,12 @@ try {
     await page.waitForFunction(()=>document.body && (document.body.innerText.trim() || document.querySelector('canvas')),null,{timeout:5000});
     await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(()=>done())))));
     if(f===studio){
+      assert.equal(await page.innerText('#actorName'),'汐');
+      await page.selectOption('#expression','wink');
+      await page.click('#cast');
+      assert.equal(await page.innerText('#actorName'),'岚');
+      await page.click('#cast');
+      await page.selectOption('#expression','soft');
       await page.click('[data-look=sunset]');
       await page.locator('#depth').evaluate(el=>{
         el.value='0.57';
@@ -62,6 +68,10 @@ try {
       const saved=JSON.parse(exported);
       assert.equal(saved.id,'sunset');
       assert.equal(saved.depth,.57);
+      await page.setInputFiles('#model',local('模型/Kanata-Shio.glb'));
+      await page.waitForFunction(()=>document.getElementById('actorName').textContent==='Kanata-Shio');
+      assert.equal(await page.locator('#action option').count(),6);
+      await page.selectOption('#action',{label:'闭目'});
       await page.setInputFiles('#model',local('样例/kanata-passenger.vrm'));
       await page.waitForFunction(()=>document.querySelector('#subtitle').textContent==='VRM 人形',null,{timeout:6000});
       await page.setInputFiles('#model',local('样例/walk.vrma'));

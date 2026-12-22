@@ -1,5 +1,7 @@
 import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { shioGLB } from '../shio/export.js';
+import { shio } from '../shio/shio.js';
 import { actor } from './actor.js';
 import { loadLocal } from './model.js';
 import { bindCharacter, presets, readPreset, roles } from '../src/index.js';
@@ -64,7 +66,8 @@ scene.add(sun,sun.target,sky,kicker);
 const floor=new T.Mesh(new T.PlaneGeometry(11,11),new T.ShadowMaterial({opacity:.126,depthWrite:false}));
 floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;floor.position.y=-.007;
 scene.add(floor);
-const demo=actor(), direction=new T.Vector3();
+const demo=shio(), direction=new T.Vector3();
+let first;
 let target=demo, style, current=presets.daylight, sourcePreset=current;
 let mode='styled', view='half', action=0, paused=false, sweep=false, spin=false, t=0, azimuth=-41, turn=-.22;
 let width=1,height=1,dpr=1,frames=0, divider=.50, overrides={}, temp={}, token=0;
@@ -88,7 +91,7 @@ function compare(display) {
 function fit(name){
   view=name;
   const aspect=width/height;
-  const [y,span]=name==='portrait'?[1.605,.69]:name==='half'?[1.364,1.21]:[.96,2.23];
+  const [y,span]=target===demo?(name==='portrait'?[1.586,.463]:name==='half'?[1.371,.942]:[.827,2.183]):name==='portrait'?[1.605,.69]:name==='half'?[1.364,1.21]:[.96,2.23];
   stage.dataset.photo=name;
   const zoom=Math.min(1,aspect/(name==='full'?.56:.88));
   const dist=span/(2*Math.tan(T.MathUtils.degToRad(camera.fov*.5)))/zoom;
@@ -169,7 +172,7 @@ function pause(on) {
   $('pause').title=paused?'播放':'暂停';$('pause').setAttribute('aria-label',$('pause').title);
 }
 function home(){
-  rotateSun(false);rotateActor(false);azimuth=-58;lightUI();turn=target===demo?-.15:0;fit(view);
+  rotateSun(false);rotateActor(false);azimuth=-58;lightUI();turn=target===demo?-.28:target===first?-.15:0;fit(view);
 }
 for(const b of all('[data-frame]')) b.onclick=()=>fit(b.dataset.frame);
 for(const b of all('[data-display]')) b.onclick=()=>compare(b.dataset.display);
@@ -196,18 +199,24 @@ function roleText() {
 }
 function setActor(next) {
   const h=bind(next);
+  clearTimeout(timer);$('message').hidden=true;
   if(style) {
     style.dispose();
     scene.remove(target.root);
-    if(target!==demo) target.dispose();
+    if(target!==demo&&target!==first) target.dispose();
   }
   style=h;target=next;overrides={};scene.add(target.root);
+  floor.position.y=next===demo?-.00025:-.007;
   action=0;t=0;actions();pause(false);roleText();
-  $('actorName').textContent=next===demo?'岚':next.title;
-  $('subtitle').textContent=next===demo?'旅拍摄影师':next.isVrm?'VRM 人形':'GLB 模型';
-  $('profile').textContent=next===demo?'01　/　ARASHI':'02　/　LOCAL';
-  $('sample').hidden=next===demo;
-  view=next===demo?'half':'full';home();compare(mode);
+  $('actorName').textContent=next===first?'岚':next.title;
+  $('subtitle').textContent=next===demo?next.job:next===first?'旅拍摄影师':next.isVrm?'VRM 人形':'GLB 模型';
+  $('profile').textContent=next===demo?'02　/　SHIO':next===first?'01　/　ARASHI':'03　/　LOCAL';
+  $('sample').hidden=next===demo||next===first;
+  $('shioTools').hidden=!$('sample').hidden;
+  $('expression').hidden=next!==demo;
+  $('downloadShio').hidden=next!==demo;
+  $('cast').textContent=next===demo?'切换到岚':'切换到汐';
+  view=next===demo||next===first?view:'full';home();compare(mode);
 }
 async function importFile(file){
   if(!file)return;
@@ -228,7 +237,9 @@ async function importFile(file){
   }catch(e){notify(e.message);}
   finally{if(request===token)$('busy').hidden=true;}
 }
-$('sample').onclick=()=>{token++;$('busy').hidden=true;setActor(demo);};
+$('sample').onclick=()=>{token++;$('busy').hidden=true;view='half';setActor(demo);};
+$('expression').onchange=()=>{demo.setExpression($('expression').value);demo.pose(0,t,action);};
+$('cast').onclick=()=>{token++;$('busy').hidden=true;setActor(target===demo?(first??=actor()):demo);};
 $('import').onclick=()=>$('model').click();
 $('model').onchange=()=>{importFile($('model').files[0]);$('model').value='';};
 document.ondragover=e=>e.preventDefault();
@@ -244,6 +255,15 @@ function download(blob, name){
   setTimeout(()=>URL.revokeObjectURL(link.href),10000);
 }
 function json(value,name) {download(new Blob([JSON.stringify(value,null,2)+'\n'],{type:'application/json'}),name);}
+$('downloadShio').onclick=async()=>{
+  const button=$('downloadShio');button.disabled=true;
+  try{
+    const bytes=await shioGLB();
+    download(new Blob([bytes],{type:'model/gltf-binary'}),'Kanata-Shio.glb');
+    notify('已导出汐的模型、面部形态键和动作。画风可另存为 JSON。');
+  }catch(e){notify('导出失败。'+e.message)}
+  finally{button.disabled=false}
+};
 $('savePreset').onclick=()=>json(current,'kanata-'+current.id.replace(/[^\w-]/g,'_')+'.json');
 $('openPreset').onclick=()=>$('presetFile').click();
 $('presetFile').onchange=()=>{loadJson($('presetFile').files[0]);$('presetFile').value='';};
@@ -348,13 +368,44 @@ if(location.search.includes('check')) {
   window.studioProbe={
     status:()=>({frames,azimuth,turn,mode,view,action,t,id:current.id,slots:style.report.slots.length,
       unrecognized:style.report.unrecognized,nativeMToon:style.report.nativeMToon,face:style.report.face,covered:style.report.coveredTexels,
-      actor:target===demo?'sample':target.isVrm?'vrm':'glb',
+      expression:target.expression,actor:target===demo?'sample':target===first?'arashi':target.isVrm?'vrm':'glb',
       programs:renderer.info.programs.length,calls:renderer.info.render.calls,
       materials:renderer.info.memory,angle:camera.position.toArray(),renderer:renderer.getContext().getParameter(renderer.getContext().VERSION)}),
+    seek:(time,index=0)=>{pause(true);t=time;action=index;actions();if(target.seek)target.seek(t,index);else target.pose(0,t,index,.77,0);},
     setAngle:(d)=>{azimuth=d;lightUI();}, setTurn:(v)=>{turn=v;},
+    rigStats:()=>{
+      const box=new T.Box3(),p=new T.Vector3();
+      const sole={FootL:Infinity,FootR:Infinity};
+      let verts=0,mixed=0,defect=0;
+      target.root.updateMatrixWorld(true);
+      target.root.traverse(m=>{
+        if(!m.isSkinnedMesh||m.userData.isKanataOutline)return;
+        const {skinWeight:sw,skinIndex:si}=m.geometry.attributes;
+        for(let i=0;i<sw.count;i++){
+          m.getVertexPosition(i,p).applyMatrix4(m.matrixWorld);box.expandByPoint(p);
+          verts++;
+          if(sw.getY(i)>.001)mixed++;
+          defect=Math.max(defect,Math.abs(sw.getX(i)+sw.getY(i)+sw.getZ(i)+sw.getW(i)-1));
+          if(p.y>.1)continue;
+          const bone=m.skeleton.bones[si.getX(i)].name;
+          if(Object.hasOwn(sole,bone))sole[bone]=Math.min(sole[bone],p.y);
+        }
+      });
+      return {size:box.getSize(p).toArray(),sole,verts,mixed,defect};
+    },
+    weights:()=>{
+      const channels={};
+      target.root.traverse(o=>{
+        if(o.userData.isKanataOutline||!o.morphTargetDictionary)return;
+        for(const [key,i] of Object.entries(o.morphTargetDictionary)){
+          (channels[key]??=[]).push(o.morphTargetInfluences[i]);
+        }
+      });
+      return channels;
+    },
     joints:()=> {
       target.root.updateMatrixWorld(true);
-      const mesh=target.nodes?.find(n=>n.isSkinnedMesh);
+      const mesh=target.nodes?.find(n=>n.isSkinnedMesh)??target.root.children.find(n=>n.isSkinnedMesh);
       return mesh?.skeleton.bones.map(b => [b.name, ...b.matrixWorld.elements]) ?? [];
     },
     samplePixel:()=>canvas.toDataURL('image/png').length

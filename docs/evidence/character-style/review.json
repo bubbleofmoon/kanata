@@ -9,6 +9,7 @@
     "Image and JSON export; valid template round trip; malformed template rejected",
     "Independent material map import, assignment and mismatch rejection on GLB",
     "VRM native MToon and outline, VRMA, external resource rejection, switch back",
+    "Switch original actors, verify face expressions and return to idle",
     "390x844 emulated touch, palette, framing, light sweep and role dialog",
     "No console errors or external HTTP requests"
   ],
@@ -16,49 +17,50 @@
   "sample": {
     "frames": 9,
     "azimuth": -58,
-    "turn": -0.15,
+    "turn": -0.28,
     "mode": "styled",
     "view": "half",
     "action": 0,
-    "t": 0.2804999999999995,
+    "t": 0.28059999999999996,
     "id": "daylight",
-    "slots": 267,
+    "slots": 17,
     "unrecognized": 0,
     "nativeMToon": 0,
     "face": true,
-    "covered": 11653,
+    "covered": 8852,
+    "expression": "soft",
     "actor": "sample",
-    "programs": 12,
-    "calls": 249,
+    "programs": 13,
+    "calls": 24,
     "materials": {
-      "geometries": 269,
-      "textures": 7
+      "geometries": 19,
+      "textures": 10
     },
     "angle": [
       0,
-      1.420144674137929,
-      2.3393614224137376
+      1.414709324824735,
+      1.8212218676973055
     ],
     "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
   },
   "rgbDelta": {
-    "daylight": 7.1038,
-    "warm": 3.6014,
-    "moon": 8.9157,
-    "restore": 0.0076
+    "daylight": 6.0795,
+    "warm": 3.9436,
+    "moon": 7.7373,
+    "restore": 0
   },
   "cheekGreenDifference": [
-    54,
+    65,
     -65
   ],
   "vrm": {
-    "frames": 225,
+    "frames": 165,
     "azimuth": -58,
     "turn": 0,
     "mode": "styled",
     "view": "full",
     "action": 0,
-    "t": 0.14720000000000072,
+    "t": 0.14669999999999983,
     "id": "sunset",
     "slots": 3,
     "unrecognized": 0,
@@ -66,11 +68,11 @@
     "face": true,
     "covered": 12372,
     "actor": "vrm",
-    "programs": 16,
+    "programs": 17,
     "calls": 5,
     "materials": {
-      "geometries": 271,
-      "textures": 8
+      "geometries": 21,
+      "textures": 10
     },
     "angle": [
       0,
@@ -79,12 +81,18 @@
     ],
     "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
   },
+  "expressionDeltas": {
+    "neutral": 0.0176,
+    "happy": 0.0549,
+    "wink": 0.4054,
+    "rest": 0.8142
+  },
   "shortSample": {
     "sampleFrames": 72,
-    "meanFps": 30.8,
-    "p50Ms": 32.3,
-    "p95Ms": 34.5,
-    "calls": 249
+    "meanFps": 30.9,
+    "p50Ms": 32.5,
+    "p95Ms": 33,
+    "calls": 24
   },
   "pass": true
 }
