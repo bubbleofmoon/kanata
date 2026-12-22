@@ -14,6 +14,11 @@ B4 · 两张地图套用同一画风，独立切换布景与季节 #19
 
 让制作者选一次三渲二模板，用它分别处理两张已生成的基础模型。先在普通查看器确认标准材质，再由离线 Three.js 在原地启用、撤下并重新套用模板。整个过程无需重新导入地图。
 
+## 可复用内容
+
+- 用 [UnityGLTF 材质支持表](https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/README.md#L230-L248)和 [Three.js GLTFLoader](https://github.com/mrdoob/three.js/blob/r180/examples/jsm/loaders/GLTFLoader.js) 核对标准层。参考[样片的着色方式](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/src/paint.js)，在网页按地物部位绑定同一风格模板。
+- 标准 GLB 保留颜色、UV、法线和透明度，私有描线等参数写入独立说明。自定义着色器不能当作通用材质直接交付。用两图同一时刻的原地切换验收。
+
 ## Acceptance criteria
 
 - [ ] 两张图均可在 Unity 复开并再导出。标准材质 GLB 和地物说明能独立读取。按部位逐一核对法线、顶点色、UV、本地贴图、透明玻璃和材质类别，记录丢失项和导出警告。

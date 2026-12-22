@@ -14,6 +14,11 @@ B5 · 盲评自动初稿与 Astra 手调版，量出差距和修正成本 #20
 
 根据上一单的证据选择一处具体缺口，例如窗框没有遮住窗后层次。在初稿副本中手修一次，同机位复拍。把改规则、手工操作和机器等待分别核算。
 
+## 可复用内容
+
+- 复用[日坂性能采样口径](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/tools/perf.mjs)与[镜头复拍方法](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/tools/film.mjs)。在独立副本记录一次校正前后的地物、人工时间和机器等待。
+- 把实走采样与录制分开。每版同一设备三次实走，保留逐次原始记录和中位表现。不能用视频输出帧率替代网页测量。
+
 ## Acceptance criteria
 
 - [ ] 保留初稿。只修改一处，记录目标标识、前后值、影响范围、人工分钟、机器等待与重烘次数。复拍原镜头，说明改善了什么、是否引入新的遮挡或穿插。

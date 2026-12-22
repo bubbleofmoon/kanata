@@ -14,6 +14,11 @@ A2 · 交花读回信，同页重玩另一条路线 #15
 
 用两次独立游玩分别到达长椅与站台。主动交出花束后，前者的信讲述给妹妹的惊喜，后者的信讲述离开故乡的第一份工作。文案可调整，内容应对应选择。
 
+## 可复用内容
+
+- 用 [game-narrative](https://github.com/mattstruble/skills/blob/1e9f5225a6d33039cc26e4646245f0e75fa013fb/game-narrative/SKILL.md) 的动机检查和[分支遍历方法](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/4a1a306d4edd3b7668012d3f5a2849246ed5be10/skills/disciplines/dialogue-systems/references/runner.md)校核两封回信。复用[现有列车时钟](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/sakura/src/train.js#L17-L36)，让交付只读当前持花、目标、范围和确认输入。
+- 第一人称文字交付即可完成。重读信件和重播列车只改表现。后续接花动作可单独试，不借动作结束事件发第二封信。
+
 ## Acceptance criteria
 
 - [ ] 交付前重新核对持花状态、选定对象与可交付范围。未选、错人、已离开或处于导览中时无法交出，正确返回后仍可操作。

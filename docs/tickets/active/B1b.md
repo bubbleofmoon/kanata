@@ -14,6 +14,11 @@ B1 · 从镰仓地图生成可重开的白模，在网页走到道口 #16
 
 把最小交接扩大到日坂全线，验证 Unity 基础模型能到达网页。在同一几何上从五个既有视点走到两个视点之间并回望。
 
+## 可复用内容
+
+- 沿用[日坂局部投影](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/src/geo.js)与[建筑底面处理](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/src/houses.js)作为对照。经纬度道路、分米格网、局部米制建筑分别读入，按地物标识关联。
+- 每栋只保留一套主体。核对缺失底高和相交但分层的道路，不能套用按地图编号预写的全街摆位。
+
 ## Acceptance criteria
 
 - [ ] 对照三份快照导入 71 栋既有建筑，保留唯一源标识、轮廓、底高和高度。地形格网按 2 米间距和分米数值读取，缺值保留位置与处理记录。

@@ -15,7 +15,7 @@
 
 ## 从工单开始
 
-[31 张子任务](docs/tickets/README.md) · [15 张后续候选](docs/tickets/README.md#candidates) · [架构决策、用户故事与验收对照](docs/tickets/coverage.md)
+[31 张子任务](docs/tickets/README.md) · [18 张后续候选](docs/tickets/README.md#candidates) · [角色工具复用](docs/research/showcase-reuse.md) · [架构决策、用户故事与验收对照](docs/tickets/coverage.md)
 
 | 目标 | 从这里开始 |
 |---|---|

@@ -14,6 +14,11 @@ A2 · 交花读回信，同页重玩另一条路线 #15
 
 在同一页完成一轮，重开后把下一束花送给另一个人。键鼠按长椅再站台的顺序，触屏模拟按反序，不借助调试接口推进任务。
 
+## 可复用内容
+
+- 扩展[已有离线浏览器检查](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/sakura/tools/verify.mjs)，参考 [web-game-playtest](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/4a1a306d4edd3b7668012d3f5a2849246ed5be10/skills/web-engines/web-game-playtest/SKILL.md) 的输入与证据清单。沿用工程现有的 Playwright Core 和本机 Chrome。
+- 按相反顺序各玩两轮，记录实际按键、双指、页面错误和请求。刷新重置仍是本轮约定，长期存档另评。
+
 ## Acceptance criteria
 
 - [ ] 从回信与任务入口均可请求重玩。取消时原信和进度保持。确认后回街口，清空收花人、花束、提示与输入，保留画质和音量设置。

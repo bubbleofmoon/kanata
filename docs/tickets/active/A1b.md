@@ -14,6 +14,11 @@ A1 · 进原田花店取花，选定并找到收花人 #14
 
 玩家拿花后选择送给等妹妹放学的长椅乘客，或第一次去外地工作的站台旅人。前者可在 (−15.74, 17.55) 米附近接近，后者可在 (−11.36, 2.93) 米附近接近。
 
+## 可复用内容
+
+- 复用[现有两位乘客](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/sakura/src/neighbors.js#L139-L145)，用 [level-design](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/4a1a306d4edd3b7668012d3f5a2849246ed5be10/skills/disciplines/level-design/SKILL.md) 的路线检查法标出入口、障碍和可回头的位置。按 [dialogue-systems](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/4a1a306d4edd3b7668012d3f5a2849246ed5be10/skills/disciplines/dialogue-systems/SKILL.md) 把两个选项绑定到稳定收花人标识。
+- 以现有网页的碰撞与实际步行结果为准。面板和提示读取同一个选人结果，换外观或靠近另一人不改目标。
+
 ## Acceptance criteria
 
 - [ ] 玩家能从选项区分两人的处境、位置和选择后果。收起面板保留花束，能从任务入口再次选择。本轮确认后锁定唯一目标。任务栏能看清花束、收花人和下一步。

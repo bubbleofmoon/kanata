@@ -14,6 +14,11 @@ B3 · 在日坂按地物修改立面，重建后保留校正 #18
 
 从日坂原始轮廓选一栋带短边和凹角的建筑试现成立面，再把同一套规则用于全部 71 栋。着重验证构件增加之后建筑主体仍然可信。
 
+## 可复用内容
+
+- 先拆用 [CityBuilderToolkit 的临街构件](https://github.com/asadal12/CityBuilderToolkit/blob/8c685acb472fa3a149aad736f3e705d89b9829bb/Assets/CityBuilderToolkit/Runtime/Buildings/FacadeGenerator.cs#L71-L171)，沿用源轮廓和底高。复杂屋面可在独立工程评估 [Procedural Toolkit](https://github.com/Syomus/ProceduralToolkit/blob/7817fc51e43917c4a66ced39d7c6b0208e9924e2/Runtime/Buildings/ProceduralRoofs.cs#L131-L192)，也可对照 [OSM Building Grammar](https://github.com/p-schulz/osm_building_grammar/blob/81f1b50eae048645b2e620056a7cb2c84709bcfa/README.md) 的构件输出。
+- 短边保留素墙，凹角不留缺面，放不下开口时回退。PLATEAU Sandbox 与上游同名程序集不要混装。先验证一栋，再按原单检查 71 栋。
+
 ## Acceptance criteria
 
 - [ ] 先核对构件源码和素材许可，试接一面足够宽的临街墙。比较复用、适配或回退的结果，记录版本与改造原因。

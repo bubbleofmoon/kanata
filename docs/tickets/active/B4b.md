@@ -14,6 +14,11 @@ B4 · 两张地图套用同一画风，独立切换布景与季节 #19
 
 同一模板分别读取海边日坂和内陆弯路的地物信息。让制作者选还原模式或自由演绎模式及季节，程序按场地条件自动匹配布景。保持画风不变，每次只切一项。
 
+## 可复用内容
+
+- 优先复用[现有枝叶构造方法](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/src/leaves.js)，需要树形变化时可选 [MTree 的独立烘焙网格](https://github.com/Warwlock/MTree/blob/625bdc413eb13fb576ed25783bbcc8852f2eb36a/Runtime/MtreeComponent.cs#L375-L436)或 [EZ-Tree](https://github.com/dgreenheck/ez-tree/blob/dcf309bd86bd521083d9c70f01f2de45fdc7c457/README.md)。只共享单株构件和表现规则，按当地证据或作者指定决定树种与落点。
+- 用内陆图检查未知树种不默认开花。用明确指定的花木验证花期、落瓣与投影同步退出。种植决定不放进画风开关。
+
 ## Acceptance criteria
 
 - [ ] 按地物、用途、地区依据和季节选择适用规则。逐项说明为什么出现或留空、来自哪条证据或设计指定。未知用途的楼不会因占地面积被判为学校，未知树种不会在春季自动开樱花。

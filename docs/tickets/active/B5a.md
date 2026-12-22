@@ -14,6 +14,11 @@ B5 · 盲评自动初稿与 Astra 手调版，量出差距和修正成本 #20
 
 在相同设备、浏览器和画质上，将新版镰仓手调参照与封存的日坂自动初稿配对。先复核机位与时间，再交给不知道版本身份的评审者。自绘图仅用于复用验证。
 
+## 可复用内容
+
+- 从[新版样片机位](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/tools/stills.mjs)取参数，结合[相机接口](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/src/app.js)记录实际位置、朝向、视场和模拟时刻。另存本轮匿名画面与配对键。
+- 旧截图脚本还依赖早期原型，不能直接覆盖原有证据。先核相机和时钟再打乱左右次序，独立评审不足时只交自检。
+
 ## Acceptance criteria
 
 - [ ] 核对参照与初稿标识。使用相同夏日演绎题材作主评，春景、白模和还原模式另列。镜头隐藏界面，1440×900、DPR 1、眼高 1.64 米、垂直视场角 56°、俯仰 −0.09 弧度、缩放 1。

@@ -14,6 +14,11 @@ B1 · 从镰仓地图生成可重开的白模，在网页走到道口 #16
 
 在同一输入和环境中从空输出重建两次。读回最终网页使用的模型和路径，分别核对输入到输出的一致性与两次输出之间的差异。
 
+## 可复用内容
+
+- 复用[日坂路线检查的采样约定](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/tools/audit.mjs)和[输入摘要清单](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/tools/build.mjs)。让独立读取端从导出的模型、路线与图层说明重新取数。
+- 原脚本的样片结果只作参照。分别列原快照、第一次和第二次输出的水平与垂直差值，保留最差里程及对应地物。
+
 ## Acceptance criteria
 
 - [ ] 按源 ID 对照两次生成的图层、对象、几何、属性和材料类别，记录数量、缺值和差异。重排输入顺序不得错绑地物或改变道路顺序。

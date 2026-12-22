@@ -14,6 +14,11 @@ B3 · 在日坂按地物修改立面，重建后保留校正 #18
 
 在独立副本中只改一个临街窗或入口。把人工校正独立保存，验证重建、改变通用规则、撤销和删除目标四种情况。
 
+## 可复用内容
+
+- 复用 [CityBuilderToolkit 的非零种子](https://github.com/asadal12/CityBuilderToolkit/blob/8c685acb472fa3a149aad736f3e705d89b9829bb/Assets/CityBuilderToolkit/Runtime/Buildings/BuildingGenerator.cs#L55-L69)，按楼栋与墙段派生。[生成器会清空挂载节点](https://github.com/asadal12/CityBuilderToolkit/blob/8c685acb472fa3a149aad736f3e705d89b9829bb/Assets/CityBuilderToolkit/Runtime/OSM/RealTownGenerator.cs#L93-L110)，把窗位校正保存在生成输出之外。
+- 以稳定标识和部位重放修改，删除目标时只报失效。重开与撤销证据应区分生成产物和人工校正记录。
+
 ## Acceptance criteria
 
 - [ ] 记录源对象、稳定部位、原值、新值和理由。只调整选中部位，网页回读取到同一对象，基础轮廓、底高、通行范围和无关地物不变。

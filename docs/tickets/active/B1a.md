@@ -14,6 +14,11 @@ B1 · 从镰仓地图生成可重开的白模，在网页走到道口 #16
 
 开始前封存新版镰仓手调参照、四机位参数和空评审表，记录浏览器与设备。用日坂三份精简快照，先取一栋有短边与凹角的楼及带非零标高的方向标记走通最短链路。
 
+## 可复用内容
+
+- 优先在隔离工程试 [UnityGLTF 2.25.1 的标准材质出口](https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/Runtime/Scripts/GLTFSceneExporter.cs#L819-L890)，由 [Three.js r180 的 GLTFLoader](https://github.com/mrdoob/three.js/blob/r180/examples/jsm/loaders/GLTFLoader.js) 断网回读。样楼先取 `bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8`，沿用[样片的轮廓剖分方法](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/kamakura/src/houses.js#L114-L159)。
+- 记录 Unity、管线与导出器实装版本。不把已投影楼体再投影一次，不对已变换轴重复翻转。三份精简 JSON 可直接读取，无需安装整套 CityGML 工具。
+
 ## Acceptance criteria
 
 - [ ] 清点道路、地形、建筑三份输入及地球参考件的版本、摘要、来源、单位、坐标基准和许可。区分地理经纬度、局部米坐标与分米高程，未知信息不得编成实测值。

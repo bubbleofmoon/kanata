@@ -14,6 +14,11 @@ A1 · 进原田花店取花，选定并找到收花人 #14
 
 从桜沢駅默认街口到原田花店。沿用第一人称、自动门和现有碰撞。原田柜台附近可先试 X/Z 为 (6.68, 25.80) 米的可站立位置，半径 0.65 米仅作调试起点。
 
+## 可复用内容
+
+- 沿用[樱花车站的碰撞与移动](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/sakura/src/world.js#L20-L69)和[原田花店的柜台与自动门](https://github.com/bubbleofmoon/kanata/blob/0f2f66dd37e16652d63b1492263b23c3806c720c/examples/sakura/src/shops.js#L393-L419)。可取 [threejs-gameplay-systems](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-gameplay-systems/SKILL.md) 的拾取判定思路，保留现有 JS、esbuild 和单页交付。
+- 以碰撞后的站位和一次主动输入为准。保留隔窗对照，不为取花引入新角色、外部场景或整套示例工程。
+
 ## Acceptance criteria
 
 - [ ] 街口给一条可忽略的去花店指引。进店到柜台前才出现取花操作。隔窗、路过花架、从店外伸向柜台和直接到站都不能取花。

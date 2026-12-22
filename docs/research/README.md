@@ -2,7 +2,7 @@
 
 2026-12-20 核对。按眼下要解决的问题选一行，再进相应笔记查版本、来源、授权与验证范围。这里只收录候选，未安装第三方技能、导入 Unity 包或购买资产。
 
-2026-12-22 已将后续方向单列为 [15 张待评估工单](../tickets/README.md#candidates)。优先看[已有授权角色的动作](../tickets/candidates/C02.md)、[原创角色建模](../tickets/candidates/C01.md)、[正射影像与高程](../tickets/candidates/C09.md)、[街景覆盖](../tickets/candidates/C11.md)。这些试验均未启动。首轮双地图转换与套用风格已列在[执行工单](../tickets/README.md#maps)。
+2026-12-22 已将后续方向单列为 [18 张待评估工单](../tickets/README.md#candidates)。优先看[已有授权角色的动作](../tickets/candidates/C02.md)、[原创角色建模](../tickets/candidates/C01.md)、[正射影像与高程](../tickets/candidates/C09.md)、[街景覆盖](../tickets/candidates/C11.md)。这些试验均未启动。首轮双地图转换与套用风格已列在[执行工单](../tickets/README.md#maps)。
 
 **当前分工**　[桜沢駅](../../examples/sakura/README.md)承载首次取物、选择和交付试验。[日坂](../../examples/kamakura/README.md)用来检查换地图后能否保留地形和街道。两者共用美术方法，地点、人物和任务各自指定。[决策记录](../adr/0004-map-and-style.md)解释为什么把地图转换和风格化分开。
 

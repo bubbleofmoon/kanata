@@ -1,6 +1,6 @@
 # 彼方 · 工单索引
 
-保留原有的两份规格和 13 张工单，细分为 **31 张可单独验收的子任务**。另有 **15 张后续候选**。此处保存 2026-12-22 发布时的正文、直接前置和标签。进度以 [GitHub Issues](https://github.com/bubbleofmoon/kanata/issues) 为准。尚未启动开发。
+保留原有的两份规格和 13 张工单，细分为 **31 张可单独验收的子任务**。另有 **18 张后续候选**。此处同步截至 2026-12-22 的工单正文、直接前置和标签。进度以 [GitHub Issues](https://github.com/bubbleofmoon/kanata/issues) 为准。尚未启动开发。
 
 [地图转换与自动套用风格](#maps) · [送花委托](#flowers) · [日坂正式版](#production) · [后续候选](#candidates) · [ADR、用户故事与验收对照](coverage.md)
 
@@ -15,6 +15,8 @@
 三条线可各自开始。字母编号打开仓库中的工单副本，数字编号打开 GitHub。前置写父工单时，要看该父工单的整体结果。仅完成其中一张子任务不能解除其他任务的依赖。
 
 执行时核对当前单、父工单、评论和原生依赖。交付时按验收项附版本、复现步骤、实际结果和证据，失败或缺测要写明原因。父工单另按原范围验收。`ready-for-agent` 表示范围已明确，实际启动时间由负责人决定。
+
+**怎么用复用建议**　送花、双地图和后续候选的正文均列出可复用的工具、素材或方法。按当前输入只试需要的部分，记录来源、实际版本、授权、适配和回退。参考实现不增加前置，验收仍看工单原有的可见结果。
 
 <a id="maps"></a>
 
@@ -86,7 +88,7 @@
 
 <a id="candidates"></a>
 
-## 后续候选（15 张）
+## 后续候选（18 张）
 
 全部使用 `needs-triage`，不挂父工单，不阻塞现有路线。每张写明启动条件、最小试验、验收证据和停止条件。优先顺序表示先评估哪些问题，不构成依赖。
 
@@ -109,5 +111,8 @@
 | 规模与地域 | [C13 在第二个真实地区复测转换和当地布景](candidates/C13.md) | [#64](https://github.com/bubbleofmoon/kanata/issues/64) | 共用生成器验证另一真实街区，记录缺资料和地域误配。 |
 | 规模与地域 | [C14 按需加载并卸载多块场景，核对远近切换](candidates/C14.md) | [#65](https://github.com/bubbleofmoon/kanata/issues/65) | 比较整包、预载与按需加载，测往返、失败、内存及帧间隔。 |
 | 规模与地域 | [C15 制作有树种与树龄差异的可复用植被库](candidates/C15.md) | [#66](https://github.com/bubbleofmoon/kanata/issues/66) | 两类树形配合树龄、近远切换和花期，核对位置和绘制代价。 |
+| 展示与回读 | [C16 用 Orbit 在离线展示台回读带动作的 GLB 并复拍同一时刻](candidates/C16.md) | [#67](https://github.com/bubbleofmoon/kanata/issues/67) | 离线展示台回读带动画的 GLB，复拍同一时刻。 |
+| 素材与动作 | [C17 从 DeepFish 混合素材中单独导出获准的角色和基础动作](candidates/C17.md) | [#68](https://github.com/bubbleofmoon/kanata/issues/68) | 按动作名筛选后重导，核对实际文件中没有借用舞蹈或音频。 |
+| 镜头预演 | [C18 用自有 MMD 角色在 GLB 舞台预演镜头并复核尺度](candidates/C18.md) | [#69](https://github.com/bubbleofmoon/kanata/issues/69) | 有合适的 MMD 素材时，以 GLB 作舞台预演，检查机位和尺度。 |
 
 [调研资料与上游候选](../research/README.md) · [GitHub 待评估列表](https://github.com/bubbleofmoon/kanata/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-triage)
