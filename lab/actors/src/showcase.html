@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANATA · 离线 GLB 展示台 #67</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; height: 100%; background: #1b1f26; color: #e9edf3; overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; }
+  #ui { position: fixed; left: 12px; top: 12px; width: 310px; max-height: calc(100vh - 24px); overflow: auto;
+        background: rgba(18,22,29,.88); border: 1px solid #3b4656; border-radius: 10px; padding: 12px; box-sizing: border-box; }
+  body.clean #ui { display: none; }
+  h1 { font-size: 15px; margin: 0 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+  button { background: #2a3545; color: #e9edf3; border: 1px solid #4a5a70; border-radius: 6px; padding: 5px 9px; cursor: pointer; font-size: 12px; }
+  button:hover { background: #35445a; }
+  button.active { background: #4d7fb5; border-color: #8fbae6; }
+  input[type=range] { width: 100%; }
+  input[type=file] { width: 100%; font-size: 12px; }
+  #status { font-size: 12px; line-height: 1.5; margin-top: 6px; color: #b9c7d9; }
+  #error { font-size: 12px; line-height: 1.5; color: #ffb3b3; background: rgba(90,20,20,.35); border-radius: 6px; padding: 6px; margin-top: 6px; display: none; }
+  #error.show { display: block; }
+  textarea { width: 100%; height: 74px; box-sizing: border-box; background: #10151d; color: #c8d6e8; border: 1px solid #3b4656; border-radius: 6px; font-size: 11px; }
+  label { font-size: 12px; color: #c7d3e2; }
+  .tiny { font-size: 11px; color: #92a2b8; line-height: 1.45; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="ui">
+  <h1>离线 GLB 展示台 · #67</h1>
+  <div class="tiny">内置样件由 KANATA 自制程序几何生成（9 关节、Idle/Wave），不是 Orbit 上游文件。可导入本地带蒙皮 GLB 离线回读。</div>
+  <div class="row">
+    <button id="clip-idle">Idle 待机</button>
+    <button id="clip-wave">Wave 挥手</button>
+    <button id="play">播放</button>
+    <button id="pause">暂停</button>
+  </div>
+  <label>时间 <span id="time-label">0.000</span> s</label>
+  <input id="time-range" type="range" min="0" max="2" step="0.0166667" value="0">
+  <div class="row">
+    <button id="cam-full">全身机位</button>
+    <button id="cam-close">特写机位</button>
+    <button id="save-state">保存机位</button>
+    <button id="restore-state">恢复机位</button>
+    <button id="hide-ui">隐藏界面 (H)</button>
+  </div>
+  <textarea id="state-json" aria-label="机位与时间状态 JSON"></textarea>
+  <div class="row">
+    <label for="file-input">导入本地 GLB：</label>
+  </div>
+  <input id="file-input" type="file" accept=".glb,model/gltf-binary">
+  <div id="status">正在加载内置样件…</div>
+  <div id="error" role="alert"></div>
+  <div class="tiny" id="meta"></div>
+</div>
+<script>
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'h' || e.key === 'H') document.body.classList.toggle('clean');
+  });
+</script>
+<!--app-->
+</body>
+</html>

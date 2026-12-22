@@ -1,0 +1,561 @@
+{
+  "versions": {
+    "contentVersion": "1.0.0",
+    "saveSchemaVersion": 2,
+    "saveKey": "kanata.flower.save",
+    "diagnosticKey": "kanata.flower.save.diagnostic",
+    "backupKey": "kanata.flower.save.backup"
+  },
+  "states": {
+    "notAccepted": {
+      "actions": [],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 219
+    },
+    "holdingNoRecipient": {
+      "actions": [
+        [
+          "pickup",
+          true
+        ]
+      ],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 213
+    },
+    "holdingBench": {
+      "actions": [
+        [
+          "pickup",
+          true
+        ],
+        [
+          "select-bench",
+          true
+        ]
+      ],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 216
+    },
+    "holdingPlatform": {
+      "actions": [
+        [
+          "pickup",
+          true
+        ],
+        [
+          "select-platform",
+          true
+        ]
+      ],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 219
+    },
+    "deliveredBench": {
+      "actions": [
+        [
+          "pickup",
+          true
+        ],
+        [
+          "select-bench",
+          true
+        ],
+        [
+          "deliver",
+          true
+        ]
+      ],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 224
+    },
+    "deliveredBenchRead": {
+      "actions": [
+        [
+          "pickup",
+          true
+        ],
+        [
+          "select-bench",
+          true
+        ],
+        [
+          "deliver",
+          true
+        ],
+        [
+          "read",
+          true
+        ]
+      ],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": [
+          "bench"
+        ]
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": [
+          "bench"
+        ]
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 231
+    },
+    "deliveredPlatform": {
+      "actions": [
+        [
+          "pickup",
+          true
+        ],
+        [
+          "select-platform",
+          true
+        ],
+        [
+          "deliver",
+          true
+        ]
+      ],
+      "savedTask": {
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": true,
+        "letters": [
+          "platform"
+        ],
+        "seenLetters": []
+      },
+      "loadedState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": true,
+        "letters": [
+          "platform"
+        ],
+        "seenLetters": []
+      },
+      "source": "v2",
+      "warnings": [],
+      "saveBytes": 230
+    }
+  },
+  "repeatLoadAndCallbacks": {
+    "loads": 3,
+    "state": {
+      "schemaVersion": 1,
+      "taskId": "flower-order-1",
+      "phase": "delivered",
+      "accepted": true,
+      "recipient": "bench",
+      "delivered": true,
+      "letters": [
+        "bench"
+      ],
+      "seenLetters": [
+        "bench"
+      ]
+    },
+    "stats": {
+      "pickupCount": 0,
+      "deliveryCount": 0,
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": [
+          "bench"
+        ]
+      }
+    },
+    "deliveryCallbacksOnLoad": 0,
+    "pickupCallbacksOnLoad": 0,
+    "seenLetterLoads": 3,
+    "oldLetterRepeatMarkFalse": true
+  },
+  "transientExclusion": {
+    "recordKeys": [
+      "saveVersion",
+      "contentVersion",
+      "savedAt",
+      "task"
+    ],
+    "taskKeys": [
+      "accepted",
+      "delivered",
+      "letters",
+      "phase",
+      "recipient",
+      "seenLetters",
+      "taskId"
+    ],
+    "storageUnchangedAfterTransient": true,
+    "savedRawContainsTransient": false
+  },
+  "migration": {
+    "v1Holding": {
+      "source": "migrated-v1",
+      "migratedFrom": 1,
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "warnings": [],
+      "rawPreservedBeforeExplicitSave": true,
+      "explicitSaveVersion": 2
+    },
+    "v1Delivered": {
+      "source": "migrated-v1",
+      "migratedFrom": 1,
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": true,
+        "letters": [
+          "platform"
+        ],
+        "seenLetters": [
+          "platform"
+        ]
+      },
+      "warnings": [],
+      "rawPreservedBeforeExplicitSave": true,
+      "explicitSaveVersion": 2
+    }
+  },
+  "corruptAndMissing": {
+    "corrupt": {
+      "ok": false,
+      "error": "corrupt-json",
+      "warning": "存档格式损坏（JSON 无法解析），已安全回退到新任务起点；原记录保留供诊断",
+      "stateAfterFallback": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "rawPreserved": true,
+      "diagnosticWritten": true,
+      "diagnosticRawMatches": true
+    },
+    "missingHolding": {
+      "ok": true,
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "warnings": [
+        {
+          "code": "missing-character",
+          "message": "存档中的收花人（removed-passenger）已不存在，已回到持花未选状态；原记录保留供诊断"
+        }
+      ],
+      "rawPreserved": true,
+      "diagnosticWritten": true
+    },
+    "missingDelivered": {
+      "ok": true,
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": null,
+        "delivered": true,
+        "letters": [],
+        "seenLetters": []
+      },
+      "warnings": [
+        {
+          "code": "missing-character",
+          "message": "存档中的收花人（removed-passenger）已不存在，已保留完成标记，无法显示回信；原记录保留供诊断"
+        }
+      ],
+      "repeatDeliverFalse": true,
+      "rawPreserved": true,
+      "diagnosticWritten": true
+    },
+    "contentVersionMismatch": {
+      "warnings": [
+        {
+          "code": "content-version-mismatch",
+          "message": "内容版本不同（存档 0.9.0，当前 1.0.0），已按兼容字段读取，原记录保留"
+        }
+      ],
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "rawPreserved": true
+    },
+    "otherInvalid": {
+      "unknownTask": {
+        "error": "unknown-task",
+        "warning": "存档中的任务标识无法识别，已安全回退；原记录保留供诊断"
+      },
+      "newerVersion": {
+        "error": "unsupported-newer",
+        "warning": "存档版本 99 高于当前程序支持的版本 2，已保留原记录并安全回退"
+      },
+      "badShape": {
+        "error": "invalid-save",
+        "warning": "存档缺少任务字段，已安全回退到新任务起点；原记录保留供诊断"
+      }
+    }
+  },
+  "storageUnavailable": {
+    "storageAvailable": false,
+    "loadSource": "memory-fallback",
+    "warning": [
+      {
+        "code": "storage-unavailable",
+        "message": "本地存储不可用，本次会话仍可单次完成；进度不会跨会话保存"
+      }
+    ],
+    "saveResult": {
+      "ok": false,
+      "error": "storage-unavailable",
+      "persisted": false
+    },
+    "singleSessionState": {
+      "schemaVersion": 1,
+      "taskId": "flower-order-1",
+      "phase": "delivered",
+      "accepted": true,
+      "recipient": "platform",
+      "delivered": true,
+      "letters": [
+        "platform"
+      ],
+      "seenLetters": [
+        "platform"
+      ]
+    },
+    "singleSessionCompleted": true
+  },
+  "restart": {
+    "canceledRestarted": false,
+    "canceledStateUnchanged": true,
+    "storageUnchangedOnCancel": true,
+    "confirmedRestarted": true,
+    "backupPreserved": true,
+    "backupReason": "explicit-restart",
+    "stateAfterConfirm": {
+      "schemaVersion": 1,
+      "taskId": "flower-order-1",
+      "phase": "not-accepted",
+      "accepted": false,
+      "recipient": null,
+      "delivered": false,
+      "letters": [],
+      "seenLetters": []
+    },
+    "reloadAfterConfirm": {
+      "schemaVersion": 1,
+      "taskId": "flower-order-1",
+      "phase": "not-accepted",
+      "accepted": false,
+      "recipient": null,
+      "delivered": false,
+      "letters": [],
+      "seenLetters": []
+    }
+  },
+  "crossProcess": {
+    "storeFile": ".scratch/save-session/browser-store.json",
+    "childLoadedSource": "v2",
+    "childState": {
+      "schemaVersion": 1,
+      "taskId": "flower-order-1",
+      "phase": "delivered",
+      "accepted": true,
+      "recipient": "platform",
+      "delivered": true,
+      "letters": [
+        "platform"
+      ],
+      "seenLetters": []
+    },
+    "repeatDeliverAfterRestore": false,
+    "repeatPickupAfterRestore": false,
+    "statsAfterRestore": {
+      "pickupCount": 0,
+      "deliveryCount": 0,
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": true,
+        "letters": [
+          "platform"
+        ],
+        "seenLetters": []
+      }
+    },
+    "secondLoadRecipient": "platform"
+  },
+  "browserArtifacts": {
+    "saveHtmlBytes": 40416,
+    "hasPickupButton": true,
+    "hasReloadButton": true,
+    "scriptBundleEmbedded": true
+  }
+}

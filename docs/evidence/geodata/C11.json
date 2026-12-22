@@ -1,0 +1,135 @@
+{
+  "ticket": "C11",
+  "generatedAt": "2026-12-22T12:49:05.929Z",
+  "factClass": "public-audit-summary + synthetic-geometry-selfcheck",
+  "checks": {
+    "noReconstructionClaimed": true,
+    "northSlopeQualifyingClustersZero": true,
+    "coastalHeldNoLocalRaw": true,
+    "samePointBaselineZero": true,
+    "multiViewDepthWithinTolerance": true,
+    "googleExcluded": true,
+    "mapillaryNotCounted": true
+  },
+  "staticCheck": {
+    "file": "lab/geodata/dist/c11/C11-coverage.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": false,
+      "noExternalResources": true,
+      "hasThreeLicense": false,
+      "hasProjectLicense": false,
+      "expectedStrings": true,
+      "bytes": 8741
+    }
+  },
+  "stopDecision": {
+    "triggered": true,
+    "reason": "北侧日坂无连续多机位且无法留出独立核验视角；南侧沿海仅覆盖沿海国道且本地无许可原图/逐帧坐标；同点全景切片不增加视差；Google 街景按条款排除。",
+    "reconstructionRun": false,
+    "nextMinimum": [
+      "北坡补拍 3–5 个间隔约 5–10 米、重叠 >60% 的机位（正对墙面），另留 1–2 张未参与重建的核验图；记录 <1 米定位和相机方向；许可允许离线建模及衍生分发。",
+      "若只需国道 134 号沿海立面：在 CC BY-SA 4.0 条件下取得 374/375/376 等原图并记录逐帧坐标，另选一张独立视角，先试一面已知尺度墙；无法留出则继续停止。",
+      "补齐 Wikimedia Commons 逐图坐标/许可导出；开放条件可核对后再入候选；排除 Google 街景建模输入。"
+    ],
+    "patchList": [
+      {
+        "location": "坡脚岔道北侧墙面（全景 375 视线）",
+        "missing": "不同位置且朝北坡的 3 张以上重叠照片 + 留出图",
+        "priority": "高"
+      },
+      {
+        "location": "日坂坡中/坡顶临街立面",
+        "missing": "连续多机位序列；现有记录分散或无坐标",
+        "priority": "高"
+      },
+      {
+        "location": "东侧住宅支路共同立面",
+        "missing": "部分共同立面但间距 17–20 米、视角少，需要补拍与遮挡清理",
+        "priority": "中"
+      },
+      {
+        "location": "国道 134 号临海立面",
+        "missing": "许可原图本地副本、逐帧坐标、独立留出视角；水平精度约 4 米需控制点",
+        "priority": "低（仅沿海需要时）"
+      }
+    ]
+  },
+  "numbers": {
+    "sequences": 6,
+    "detailedFrames": 3,
+    "northSlopeQualifyingClusters": 0,
+    "samePointBaselineM": 0,
+    "multiViewBaselineM": 10,
+    "multiViewDepthErrorM": 0
+  },
+  "artifacts": {
+    "coverageHtml": "lab/geodata/dist/c11/C11-coverage.html",
+    "auditJson": "lab/geodata/dist/c11/coverage-audit.json",
+    "htmlSha256": "61e4f29ad1eff179adbabfeccb7810c2c275e0118af5ead618b31eb6ed77aa50"
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:05.930Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "auditSource": {
+      "path": "docs/research/imagery-audit.md",
+      "checkedDate": "2026-12-14",
+      "origin": {
+        "lat": 35.3066013,
+        "lon": 139.5020923,
+        "label": "镰仓高校前 1 号道口",
+        "radiusM": 120
+      },
+      "axisNote": "偏移量按（东、北）米；方位角从正北顺时针；此处只做覆盖判定，不运行三维匹配或重投影误差。"
+    },
+    "syntheticRecord": {
+      "id": "c11-parallax-geometry",
+      "kind": "synthetic-self-made",
+      "label": "自制样例（非实测，不可冒充实测）",
+      "what": "针孔墙点与相机位置",
+      "units": "米/像素",
+      "origin": "本次由 lab/geodata 脚本按固定种子生成",
+      "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+      "usage": "仅用于验证算法、报错路径与离线页面可检查性"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    },
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    }
+  }
+}

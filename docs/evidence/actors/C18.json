@@ -1,0 +1,478 @@
+{
+  "status": "partial-stop-condition",
+  "reason": "无授权 PMX/PMD 角色与 VMD 动作输入，且禁止/无法访问 B 站；按停止条件仅做本地标尺测试与操作核对，不接入首版",
+  "inputs": {
+    "pmx": null,
+    "pmd": null,
+    "vmd": null,
+    "stage": {
+      "file": "lab/actors/dist/stages/ruler-stage.glb",
+      "provenance": "self-made procedural",
+      "bytes": 42880,
+      "sha256": "2c0a0c4912cf0e5cf7db497773c3154f95312b755fe25a9aba5d7289cc9d6f9e"
+    },
+    "reference": {
+      "file": "lab/actors/dist/avatars/kanata-passenger.glb",
+      "provenance": "self-made procedural",
+      "bytes": 238704,
+      "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119"
+    },
+    "onlineToolVisited": false,
+    "networkAccessed": false
+  },
+  "assumptions": {
+    "onlineInitialScale": 10,
+    "mmdUnitMeters": 0.08,
+    "unitNote": "常见 MMD 尺度约定为 1 单位≈0.08m；在线工具内部显示单位未实测，需在获得授权 PMX/VMD 后复核",
+    "onlineToonNote": "在线页面的三渲二具体参数（轮廓深浅、阴影阈值等）未取得，本页仅使用本地 Three.js 近似"
+  },
+  "rulerGeometry": {
+    "bounds": {
+      "minX": -2,
+      "maxX": 2,
+      "minY": -0.05000000074505806,
+      "maxY": 1.600000023841858,
+      "minZ": -2,
+      "maxZ": 2
+    },
+    "ruler": {
+      "minX": 0,
+      "maxX": 1,
+      "length": 1,
+      "vertexCount": 240
+    },
+    "post": {
+      "minY": 0,
+      "maxY": 1.600000023841858,
+      "height": 1.600000023841858,
+      "vertexCount": 96
+    },
+    "step": {
+      "minY": 0,
+      "maxY": 0.1599999964237213,
+      "height": 0.1599999964237213
+    },
+    "cube": {
+      "minY": 0,
+      "maxY": 0.5,
+      "height": 0.5
+    },
+    "groundTopVertexCount": 336,
+    "arrow": {
+      "minZ": 0.20000000298023224,
+      "maxZ": 1.2799999713897705,
+      "pointsToward": "GLB +Z"
+    }
+  },
+  "scaleConversion": {
+    "assumptions": {
+      "onlineInitialScale": 10,
+      "mmdUnitMeters": 0.08,
+      "unitNote": "常见 MMD 尺度约定为 1 单位≈0.08m；在线工具内部显示单位未实测，需在获得授权 PMX/VMD 后复核",
+      "onlineToonNote": "在线页面的三渲二具体参数（轮廓深浅、阴影阈值等）未取得，本页仅使用本地 Three.js 近似",
+      "unitMeters": 0.08,
+      "initialScale": 10
+    },
+    "formula": "onlineAssumedMeters = glbMeters * initialScale * unitMeters; correctedImportScale = 1 / unitMeters",
+    "rows": [
+      {
+        "name": "ruler",
+        "glbMeters": 1,
+        "onlineUnits": 10,
+        "onlineAssumedMeters": 0.8,
+        "onlineErrorPercent": -20,
+        "correctionFactorToGlbScale": 1.25,
+        "correctedImportScale": 12.5,
+        "correctedMeters": 1
+      },
+      {
+        "name": "referencePost",
+        "glbMeters": 1.6,
+        "onlineUnits": 16,
+        "onlineAssumedMeters": 1.28,
+        "onlineErrorPercent": -20,
+        "correctionFactorToGlbScale": 1.25,
+        "correctedImportScale": 12.5,
+        "correctedMeters": 1.6
+      },
+      {
+        "name": "step",
+        "glbMeters": 0.16,
+        "onlineUnits": 1.6,
+        "onlineAssumedMeters": 0.128,
+        "onlineErrorPercent": -20,
+        "correctionFactorToGlbScale": 1.25,
+        "correctedImportScale": 12.5,
+        "correctedMeters": 0.16
+      },
+      {
+        "name": "cube",
+        "glbMeters": 0.5,
+        "onlineUnits": 5,
+        "onlineAssumedMeters": 0.4,
+        "onlineErrorPercent": -20,
+        "correctionFactorToGlbScale": 1.25,
+        "correctedImportScale": 12.5,
+        "correctedMeters": 0.5
+      },
+      {
+        "name": "avatarHeight",
+        "glbMeters": 1.702,
+        "onlineUnits": 17.02,
+        "onlineAssumedMeters": 1.3616,
+        "onlineErrorPercent": -20,
+        "correctionFactorToGlbScale": 1.25,
+        "correctedImportScale": 12.5,
+        "correctedMeters": 1.702
+      }
+    ]
+  },
+  "groundAndOrientation": {
+    "rulerGroundY": 0,
+    "postMinY": 0,
+    "stepMinY": 0,
+    "cubeMinY": 0,
+    "groundTopY": 0,
+    "avatarMinY": 0,
+    "avatarHeightMeters": 1.702,
+    "heightRatioAvatarToPost": 1.06375,
+    "glbForward": "+Z",
+    "onlineOrientation": "unknown_not_measured",
+    "note": "本地 GLB 以米为单位且脚底/道具接地点 y=0；在线工具朝向与单位未实测"
+  },
+  "cameraRecords": {
+    "full": {
+      "schema": "kanata.mmd-local-shot/1",
+      "name": "full",
+      "clip": "Idle",
+      "time": 0.5,
+      "camera": {
+        "position": [
+          2.1,
+          1.35,
+          3
+        ],
+        "target": [
+          0,
+          0.86,
+          0
+        ],
+        "fov": 32,
+        "aspect": 1.5
+      },
+      "toon": {
+        "mode": "local-three-toon-approx",
+        "steps": 3,
+        "outline": false,
+        "note": "近似三渲二阶梯明暗；不是 MMD 在线工具或 MMD 着色器参数"
+      },
+      "onlineUnknown": [
+        "onlineInitialScaleRealUnit",
+        "onlineCameraUi",
+        "onlineToonParameters",
+        "onlinePhysics"
+      ]
+    },
+    "close": {
+      "schema": "kanata.mmd-local-shot/1",
+      "name": "close",
+      "clip": "Idle",
+      "time": 0.5,
+      "camera": {
+        "position": [
+          1.05,
+          1.32,
+          1.25
+        ],
+        "target": [
+          0,
+          1.2,
+          0
+        ],
+        "fov": 30,
+        "aspect": 1.5
+      },
+      "toon": {
+        "mode": "local-three-toon-approx",
+        "steps": 3,
+        "outline": false,
+        "note": "近似三渲二阶梯明暗；不是 MMD 在线工具或 MMD 着色器参数"
+      },
+      "onlineUnknown": [
+        "onlineInitialScaleRealUnit",
+        "onlineCameraUi",
+        "onlineToonParameters",
+        "onlinePhysics"
+      ]
+    },
+    "idleTime": 0.5,
+    "projection": {
+      "full": {
+        "corners": [
+          {
+            "ndc": [
+              -0.2584700020959113,
+              -0.6176301340199508
+            ],
+            "pixel": [
+              333.68849905683993,
+              485.28904020598526
+            ],
+            "depth": 4.380785075062743
+          },
+          {
+            "ndc": [
+              -0.385725259041317,
+              -0.6902343172830175
+            ],
+            "pixel": [
+              276.4236334314074,
+              507.0702951849052
+            ],
+            "depth": 4.105852572985718
+          },
+          {
+            "ndc": [
+              -0.2725117445096409,
+              0.7647167214268172
+            ],
+            "pixel": [
+              327.3697149706616,
+              70.58498357195482
+            ],
+            "depth": 4.155055884180968
+          },
+          {
+            "ndc": [
+              -0.4081651255227914,
+              0.7858371856429993
+            ],
+            "pixel": [
+              266.3256935147439,
+              64.2488443071002
+            ],
+            "depth": 3.8801233821039434
+          },
+          {
+            "ndc": [
+              0.46424875858320486,
+              -0.8710271584353773
+            ],
+            "pixel": [
+              658.9119413624422,
+              561.3081475306132
+            ],
+            "depth": 3.5509261954647515
+          },
+          {
+            "ndc": [
+              0.3654108250312325,
+              -0.983289020032944
+            ],
+            "pixel": [
+              614.4348712640546,
+              594.9867060098832
+            ],
+            "depth": 3.2759936933877274
+          },
+          {
+            "ndc": [
+              0.4957640331664616,
+              0.8391059021238942
+            ],
+            "pixel": [
+              673.0938149249077,
+              48.268229362831725
+            ],
+            "depth": 3.325197004582977
+          },
+          {
+            "ndc": [
+              0.3924523782493148,
+              0.8726774204425438
+            ],
+            "pixel": [
+              626.6035702121917,
+              38.19677386723686
+            ],
+            "depth": 3.0502645025059523
+          }
+        ],
+        "box": {
+          "minX": 266.3256935147439,
+          "maxX": 673.0938149249077,
+          "minY": 38.19677386723686,
+          "maxY": 594.9867060098832
+        },
+        "widthPx": 406.7681214101639,
+        "heightPx": 556.7899321426463,
+        "coverageWidth": 0.4519645793446265,
+        "coverageHeight": 0.9279832202377438,
+        "fullyInside": true
+      },
+      "close": {
+        "corners": [
+          {
+            "ndc": [
+              -0.46174474968376117,
+              -1.835740324294796
+            ],
+            "pixel": [
+              242.21486264230745,
+              850.7220972884387
+            ],
+            "depth": 2.3409590891131815
+          },
+          {
+            "ndc": [
+              -0.7792767185915931,
+              -2.0977384415582843
+            ],
+            "pixel": [
+              99.32547663378311,
+              929.3215324674853
+            ],
+            "depth": 2.0823975151927505
+          },
+          {
+            "ndc": [
+              -0.4877414275015496,
+              0.9193569908292241
+            ],
+            "pixel": [
+              230.51635762430269,
+              24.19290275123278
+            ],
+            "depth": 2.2161856829745252
+          },
+          {
+            "ndc": [
+              -0.8289456055109569,
+              1.0045511141322623
+            ],
+            "pixel": [
+              76.97447752006941,
+              -1.3653342396786838
+            ],
+            "depth": 1.9576241090540942
+          },
+          {
+            "ndc": [
+              1.2108296665769982,
+              -3.242832438198959
+            ],
+            "pixel": [
+              994.8733499596493,
+              1272.8497314596877
+            ],
+            "depth": 1.4044254319295482
+          },
+          {
+            "ndc": [
+              1.0111861331139833,
+              -4.036473125650955
+            ],
+            "pixel": [
+              905.0337599012925,
+              1510.9419376952867
+            ],
+            "depth": 1.1458638580091172
+          },
+          {
+            "ndc": [
+              1.3288924982746784,
+              1.3914270555189097
+            ],
+            "pixel": [
+              1048.0016242236052,
+              -117.4281166556729
+            ],
+            "depth": 1.2796520257908919
+          },
+          {
+            "ndc": [
+              1.1347492688162988,
+              1.674298419290395
+            ],
+            "pixel": [
+              960.6371709673344,
+              -202.28952578711846
+            ],
+            "depth": 1.0210904518704609
+          }
+        ],
+        "box": {
+          "minX": 76.97447752006941,
+          "maxX": 1048.0016242236052,
+          "minY": -202.28952578711846,
+          "maxY": 1510.9419376952867
+        },
+        "widthPx": 971.0271467035358,
+        "heightPx": 1713.2314634824052,
+        "coverageWidth": 1.0789190518928176,
+        "coverageHeight": 2.8553857724706755,
+        "fullyInside": false
+      }
+    }
+  },
+  "reShoot": {
+    "mode": "node-software-render (non-WebGL)",
+    "sameStateReproducible": true,
+    "sameStatePixelDiffPixels": 0,
+    "roundedCameraDiffPixels": 0,
+    "roundedCameraDiffRatio": 0,
+    "roundedCameraNote": "把机位坐标四舍五入到 0.01m 后本地重拍偏差；在线工具实际重拍偏差未测",
+    "preparationTimeNote": "本地脚本构建+投影渲染约 1–2 秒量级；在线预演工时未测"
+  },
+  "checklist": [
+    {
+      "step": 1,
+      "action": "确认本地 PMX/PMD 角色、VMD 动作与舞台 GLB 的许可允许在该在线工具及本项目中使用，未获准素材不上传",
+      "status": "blocked-no-authorized-input"
+    },
+    {
+      "step": 2,
+      "action": "打开 MMD 在线动画工作室 V4.1（不下载或分发其页面资源），选择本地角色 PMX/PMD 与 VMD 动作",
+      "status": "not-run-no-network"
+    },
+    {
+      "step": 3,
+      "action": "导入自制或获准的 GLB 舞台，记录界面初始 10 倍缩放与最终显示比例；注意灯光、动画、物理不随舞台导入",
+      "status": "local-simulation-only"
+    },
+    {
+      "step": 4,
+      "action": "用已知 1.000m 刻度尺、1.600m 参考柱、0.160m 台阶和接地点核对舞台缩放与朝向；不用在线舞台判断真实地图尺度或碰撞",
+      "status": "local-ruler-verified-online-untested"
+    },
+    {
+      "step": 5,
+      "action": "设置同一动作时刻的全身与近景机位，记录可见的相机、时间、三渲二参数；工具不显示的参数记作估计或未知",
+      "status": "local-camera-recorded-online-unknown"
+    },
+    {
+      "step": 6,
+      "action": "用同一机位参数在离线 Three.js 复拍并比较构图、遮挡、准备时间；只复用分镜信息，不把录制视频当游戏实时画面",
+      "status": "local-reshoot-verified"
+    }
+  ],
+  "visual": [
+    {
+      "file": "test-results\\actors\\C18\\local-full-A.png",
+      "sha256": "70eeab78af21f39a1468fc81bb107716ba5f3eb83b5da433acdd0e6cad33a8af"
+    },
+    {
+      "file": "test-results\\actors\\C18\\local-full-B.png",
+      "sha256": "70eeab78af21f39a1468fc81bb107716ba5f3eb83b5da433acdd0e6cad33a8af"
+    },
+    {
+      "file": "test-results\\actors\\C18\\local-close-A.png",
+      "sha256": "7d8db7e4c27877a64dc2766032ca26b4a023db85aed57e6497801f6bc4195c4f"
+    }
+  ],
+  "limits": [
+    "未访问 MMD 在线动画工作室，未导入任何 PMX/PMD/VMD/GLB 到在线页面；在线 10x 缩放、单位实现与三渲二参数均未实测",
+    "1 单位≈0.08m 为常见 MMD 尺度假设，在线工具内部显示单位可能不同；不能据此判断在线工具真实米制比例",
+    "离线 Three.js 复拍为本地程序几何，仅验证可复现机位与构图；不把本地画面当作在线工具或游戏实时画面"
+  ]
+}

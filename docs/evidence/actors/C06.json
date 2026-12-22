@@ -1,0 +1,603 @@
+{
+  "content": {
+    "file": "lab/story/content/flowers.story",
+    "bytes": 5170,
+    "lines": 140,
+    "nodes": 21,
+    "stableNodeIds": [
+      "start",
+      "hub",
+      "shop",
+      "shop-holding",
+      "delivered-shop",
+      "bench",
+      "bench-again",
+      "bench-talk",
+      "platform",
+      "platform-again",
+      "platform-talk",
+      "deliver-bench",
+      "deliver-platform",
+      "bench-letter",
+      "platform-letter",
+      "bench-after-delivery",
+      "bench-letter-seen",
+      "platform-after-delivery",
+      "platform-letter-seen",
+      "ending",
+      "ending-delivered"
+    ],
+    "knowledgeVariables": [
+      "knows_bench",
+      "knows_platform",
+      "talked_bench",
+      "talked_platform"
+    ],
+    "preflight": {
+      "ok": true,
+      "errors": [],
+      "nodes": 21,
+      "reachableNodes": 21,
+      "unreachableNodes": []
+    },
+    "contentVersion": "1.0.0",
+    "inkUsed": false,
+    "inkNote": "离线环境未安装 ink/inklecate/inkjs，且不允许下载软件；使用自制同类分支工具"
+  },
+  "branches": {
+    "bench": {
+      "recipient": "bench",
+      "letters": [
+        "bench"
+      ],
+      "pickupCount": 1,
+      "deliveryCount": 1,
+      "choices": [
+        {
+          "node": "hub",
+          "available": [
+            "去站前长椅",
+            "去站台候车人",
+            "回花店柜台"
+          ],
+          "picked": "去站前长椅",
+          "line": 16
+        },
+        {
+          "node": "bench",
+          "available": [
+            "把花束交给长椅乘客",
+            "先聊聊",
+            "回到街口"
+          ],
+          "picked": "把花束交给长椅乘客",
+          "line": 46
+        }
+      ],
+      "endingNode": "ending-delivered",
+      "transcript": [
+        "花店店员：早上好，今天的送花委托花束已经包好了。",
+        "花店店员：请从站前长椅乘客和站台候车人中自选一位收花人，把花交到对方手里。",
+        "花店店员：花束交给你了。两位乘客各有一封不同的回信，交付后不能改选。",
+        "花店店员：你想先去见谁？长椅乘客在站前广场，站台候车人在闸口内候车。",
+        "长椅乘客：今天风很舒服，我在等一班去海边的车。",
+        "长椅乘客：这棵樱花树开得正好。你手里的花，是要送给谁的呢？",
+        "长椅乘客：谢谢你，这束花让我想起很久以前收到的信。",
+        "长椅乘客：请带这封回信给花店——愿你等的那班车，带着樱花准时到站。",
+        "委托完成：花束已经交到选定的收花人手中，回信也已送达花店。"
+      ]
+    },
+    "platform": {
+      "recipient": "platform",
+      "letters": [
+        "platform"
+      ],
+      "pickupCount": 1,
+      "deliveryCount": 1,
+      "choices": [
+        {
+          "node": "hub",
+          "available": [
+            "去站前长椅",
+            "去站台候车人",
+            "回花店柜台"
+          ],
+          "picked": "去站台候车人",
+          "line": 17
+        },
+        {
+          "node": "platform",
+          "available": [
+            "把花束交给站台候车人",
+            "先聊聊",
+            "回到街口"
+          ],
+          "picked": "把花束交给站台候车人",
+          "line": 72
+        }
+      ],
+      "endingNode": "ending-delivered",
+      "transcript": [
+        "花店店员：早上好，今天的送花委托花束已经包好了。",
+        "花店店员：请从站前长椅乘客和站台候车人中自选一位收花人，把花交到对方手里。",
+        "花店店员：花束交给你了。两位乘客各有一封不同的回信，交付后不能改选。",
+        "花店店员：你想先去见谁？长椅乘客在站前广场，站台候车人在闸口内候车。",
+        "站台候车人：列车还有一会儿才进站，你也在等车吗？",
+        "站台候车人：站台风有点大，不过能看到远处的海。",
+        "站台候车人：谢谢你，花束让等车的时光变得很温柔。",
+        "站台候车人：请带这封回信给花店——愿你在下一班车进站前，刚好赶上想见的人。",
+        "委托完成：花束已经交到选定的收花人手中，回信也已送达花店。"
+      ]
+    },
+    "lettersDiffer": true,
+    "preKnownInfo": {
+      "lineBeforeFirstChoice": "花店店员：花束交给你了。两位乘客各有一封不同的回信，交付后不能改选。",
+      "firstChoiceLine": 16,
+      "firstAvailableChoices": [
+        "去站前长椅",
+        "去站台候车人",
+        "回花店柜台"
+      ]
+    }
+  },
+  "orders": {
+    "benchFirst": {
+      "script": "order-bench-first",
+      "choices": [
+        {
+          "node": "hub",
+          "picked": "去站前长椅"
+        },
+        {
+          "node": "bench",
+          "picked": "先聊聊"
+        },
+        {
+          "node": "bench-talk",
+          "picked": "回到街口"
+        },
+        {
+          "node": "hub",
+          "picked": "去站台候车人"
+        },
+        {
+          "node": "platform",
+          "picked": "先聊聊"
+        },
+        {
+          "node": "platform-talk",
+          "picked": "回到街口"
+        },
+        {
+          "node": "hub",
+          "picked": "去站前长椅"
+        },
+        {
+          "node": "bench-again",
+          "picked": "把花束交给长椅乘客"
+        }
+      ],
+      "transcriptLines": 18,
+      "recipient": "bench",
+      "endingNode": "ending-delivered",
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": []
+        }
+      },
+      "visitedBothTalk": true
+    },
+    "platformFirst": {
+      "script": "order-platform-first",
+      "choices": [
+        {
+          "node": "hub",
+          "picked": "去站台候车人"
+        },
+        {
+          "node": "platform",
+          "picked": "先聊聊"
+        },
+        {
+          "node": "platform-talk",
+          "picked": "回到街口"
+        },
+        {
+          "node": "hub",
+          "picked": "去站前长椅"
+        },
+        {
+          "node": "bench",
+          "picked": "先聊聊"
+        },
+        {
+          "node": "bench-talk",
+          "picked": "回到街口"
+        },
+        {
+          "node": "hub",
+          "picked": "去站台候车人"
+        },
+        {
+          "node": "platform-again",
+          "picked": "把花束交给站台候车人"
+        }
+      ],
+      "transcriptLines": 18,
+      "recipient": "platform",
+      "endingNode": "ending-delivered",
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "platform",
+          "delivered": true,
+          "letters": [
+            "platform"
+          ],
+          "seenLetters": []
+        }
+      },
+      "visitedBothTalk": true
+    }
+  },
+  "returnHideRepeat": {
+    "afterDeliver": {
+      "node": "ending-delivered",
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": []
+        }
+      },
+      "intents": 2
+    },
+    "afterBack": {
+      "node": "ending-delivered",
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": [
+            "bench"
+          ]
+        }
+      }
+    },
+    "afterHideShow": {
+      "hidden": false,
+      "transcriptLength": 11,
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": [
+            "bench"
+          ]
+        }
+      }
+    },
+    "afterRestartConversation": {
+      "node": "ending-delivered",
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": [
+            "bench"
+          ]
+        }
+      }
+    },
+    "afterBenchAgain": {
+      "node": "ending-delivered",
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": [
+            "bench"
+          ]
+        }
+      }
+    },
+    "afterDirectDeliverEffect": {
+      "node": "ending-delivered",
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": [
+            "bench"
+          ]
+        }
+      }
+    },
+    "intentResults": [
+      {
+        "type": "pickup",
+        "recipient": null,
+        "changed": true,
+        "node": "start",
+        "line": 10
+      },
+      {
+        "type": "deliver",
+        "recipient": "bench",
+        "changed": true,
+        "node": "deliver-bench",
+        "line": 93
+      },
+      {
+        "type": "deliver",
+        "recipient": "bench",
+        "changed": false,
+        "node": "deliver-bench",
+        "line": 93
+      }
+    ],
+    "readLetterIdempotent": true,
+    "singleAuthority": {
+      "compiledTaskVars": [],
+      "storeState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": [
+          "bench"
+        ]
+      }
+    }
+  },
+  "mutations": [
+    {
+      "name": "missing-jump",
+      "code": "MISSING_JUMP",
+      "line": 47,
+      "lineText": "* [先聊聊] -> bench-talk-missing",
+      "message": "跳转目标不存在: bench-talk-missing",
+      "node": "bench",
+      "allCodes": [
+        "MISSING_JUMP"
+      ]
+    },
+    {
+      "name": "dead-end",
+      "code": "DEAD_END",
+      "line": 138,
+      "lineText": "委托完成：花束已经交到选定的收花人手中，回信也已送达花店。",
+      "message": "节点末尾没有跳转、选择或 END，流程会中断",
+      "node": "ending-delivered",
+      "allCodes": [
+        "DEAD_END"
+      ]
+    },
+    {
+      "name": "unreachable",
+      "code": "UNREACHABLE_NODE",
+      "line": 141,
+      "lineText": "=== orphan ===",
+      "message": "节点不可达: orphan",
+      "node": "orphan",
+      "allCodes": [
+        "UNREACHABLE_NODE"
+      ]
+    },
+    {
+      "name": "unknown-condition-variable",
+      "code": "INVALID_CONDITION",
+      "line": 19,
+      "lineText": "* [查看结局] -> ending if state.phase == \"delivered\" && unknown_flag",
+      "message": "未定义的剧情变量: unknown_flag",
+      "node": "hub",
+      "allCodes": [
+        "INVALID_CONDITION"
+      ]
+    },
+    {
+      "name": "duplicate-choice",
+      "code": "DUPLICATE_CHOICE",
+      "line": 17,
+      "lineText": "* [去站前长椅] -> bench if state.phase != \"delivered\"",
+      "message": "重复的选择条件与目标: state.phase != \"delivered\"->bench",
+      "node": "hub",
+      "allCodes": [
+        "DUPLICATE_CHOICE"
+      ]
+    }
+  ],
+  "editTest": {
+    "editSteps": [
+      "编辑 lab/story/content/flowers.story（此处为副本 .scratch/story-edit/flowers.story）",
+      "运行 node lab/story/tools/preflight.mjs [file] 检查",
+      "运行 node lab/story/tools/build.mjs --source <file> --out-dir <dir> 重新生成离线网页与 story.json"
+    ],
+    "editMs": 1.24,
+    "buildMs": 86.3,
+    "newLine": "长椅乘客：谢谢你，这束花让我想起旧信件里的春天。",
+    "newCondition": "state.phase == \"delivered\" && knows_bench",
+    "editedPreflightOk": true,
+    "defaultHtmlBytes": 33343,
+    "editedHtmlBytes": 33368,
+    "extraBundleBytes": 25,
+    "defaultJsonBytes": 26759,
+    "editedJsonBytes": 26784,
+    "htmlContainsEditedLine": true,
+    "htmlContainsConditionIdentifier": true,
+    "editedStoryJsonHasNewCondition": true,
+    "previewVsWeb": {
+      "defaultBenchLetterHasOldLine": true,
+      "editedBenchLetterHasNewLine": true,
+      "editedBenchState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "editedBenchEnding": "ending-delivered",
+      "hubChoicesAfterDeliverDefault": [
+        "回花店柜台",
+        "查看结局"
+      ],
+      "hubChoicesAfterDeliverEdited": [
+        "回花店柜台"
+      ],
+      "hubChoicesAfterTalkAndDeliverEdited": [
+        "回花店柜台",
+        "查看结局"
+      ],
+      "deliverChoiceLineDefault": 46,
+      "deliverChoiceLineEdited": 46,
+      "sameRuntimeAsWebBundle": true,
+      "browserDomExecuted": false
+    }
+  },
+  "buildArtifacts": {
+    "branchesHtmlBytes": 33343,
+    "saveHtmlBytes": 40416,
+    "storyJsonBytes": 26759,
+    "branchesHasEditedContent": true
+  }
+}

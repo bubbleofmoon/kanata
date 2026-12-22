@@ -1,0 +1,927 @@
+{
+  "ticket": "C14",
+  "generatedAt": "2026-12-22T12:49:21.903Z",
+  "factClass": "synthetic-self-made",
+  "disclaimer": "自制 5 块连续路线（240 米）与模拟延迟/失败；真实目标数据、设备预算和浏览器帧间隔/GPU 内存未测。",
+  "startup": {
+    "realTargetDataPresent": false,
+    "targetDeviceBudgetKnown": false,
+    "missing": [
+      "真实大地图整包/分块 GLB 对照",
+      "目标设备与内存/网络预算",
+      "真实跨块人工校正与地物归属清单"
+    ],
+    "syntheticFallback": "固定种子生成 5 块、240 米路线、跨边界建筑与共享道路边界；Node 驱动共用流送控制器"
+  },
+  "data": {
+    "id": "c14-chunks",
+    "kind": "synthetic-self-made",
+    "label": "自制样例（非实测，不可冒充实测）",
+    "what": "自制连续多块路线与近/远 GLB",
+    "units": "米/字节/三角面",
+    "origin": "本次由 lab/geodata 脚本按固定种子生成",
+    "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+    "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+    "chunkLengthM": 48,
+    "chunkCount": 5,
+    "routeLengthM": 240,
+    "objects": 30,
+    "straddlingBuilding": "bldg-c2-straddle",
+    "seamDefects": [],
+    "glbSizes": {
+      "c0": {
+        "far": 11908,
+        "near": 35464
+      },
+      "c1": {
+        "far": 11916,
+        "near": 35468
+      },
+      "c2": {
+        "far": 11928,
+        "near": 35488
+      },
+      "c3": {
+        "far": 11924,
+        "near": 35484
+      },
+      "c4": {
+        "far": 11928,
+        "near": 35492
+      }
+    },
+    "fullGlbBytes": 176772
+  },
+  "modes": {
+    "full": {
+      "firstWalkableMs": 8.81,
+      "bytesTransferred": 176772,
+      "peakResidentBytes": 176772,
+      "idleResidentBytes": 176772,
+      "displayedTriangles": 3260,
+      "activeChunks": 5,
+      "unloadCount": 0,
+      "duplicateObjectIds": 0,
+      "continuity": {
+        "maxStepM": 1.5,
+        "maxGroundJumpM": 0.142,
+        "maxSlope": 0.0947
+      },
+      "steps": 152,
+      "reachedEnd": true
+    },
+    "preloadAll": {
+      "firstWalkableMs": 14.58,
+      "bytesTransferred": 237000,
+      "peakResidentBytes": 237000,
+      "idleResidentBytes": 237000,
+      "displayedTriangles": 908,
+      "activeChunks": 5,
+      "unloadCount": 0,
+      "reloadCount": 0,
+      "duplicateObjectIds": 0,
+      "continuity": {
+        "maxStepM": 1.5,
+        "maxGroundJumpM": 0.142,
+        "maxSlope": 0.0947
+      },
+      "steps": 152,
+      "nearReplaceEvents": 1,
+      "reachedEnd": true
+    },
+    "onDemand": {
+      "firstWalkableMs": 10.87,
+      "bytesTransferredForward": 201508,
+      "peakResidentBytes": 82904,
+      "peakDisplayedBytes": 70976,
+      "idleResidentBytesAtEnd": 11928,
+      "idleDisplayedBytesAtEnd": 11928,
+      "activeAtEnd": [
+        "c4"
+      ],
+      "afterReverse": {
+        "position": 6,
+        "active": [
+          "c0"
+        ],
+        "bytesTransferred": 391116,
+        "residentBytes": 11908,
+        "unloadCount": 8,
+        "reloadCount": 4,
+        "duplicateObjectIds": 0
+      },
+      "totalUnloadCount": 9,
+      "totalReloadCount": 6,
+      "lodSwitchEvents": 22,
+      "nearReplaceEvents": 11,
+      "duplicateObjectIdsMax": 0,
+      "forwardContinuity": {
+        "maxStepM": 1.5,
+        "maxGroundJumpM": 0.142,
+        "maxSlope": 0.0947
+      },
+      "reverseContinuity": {
+        "maxStepM": 1.5,
+        "maxGroundJumpM": 0.142,
+        "maxSlope": 0.0947
+      },
+      "reachedEnd": true,
+      "returnedStart": true,
+      "resourceCurve": [
+        {
+          "x": 30,
+          "activeChunkIds": [
+            "c0",
+            "c1"
+          ],
+          "displayedLodByChunk": {
+            "c0": "far"
+          },
+          "residentBytes": 11908,
+          "displayedBytes": 11908,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 47,
+          "activeChunkIds": [
+            "c0",
+            "c1"
+          ],
+          "displayedLodByChunk": {
+            "c0": "far"
+          },
+          "residentBytes": 11908,
+          "displayedBytes": 11908,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 48,
+          "activeChunkIds": [
+            "c0",
+            "c1"
+          ],
+          "displayedLodByChunk": {
+            "c0": "far"
+          },
+          "residentBytes": 11908,
+          "displayedBytes": 11908,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 90,
+          "activeChunkIds": [
+            "c1",
+            "c2"
+          ],
+          "displayedLodByChunk": {
+            "c1": "far"
+          },
+          "residentBytes": 11916,
+          "displayedBytes": 11916,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 96,
+          "activeChunkIds": [
+            "c1",
+            "c2"
+          ],
+          "displayedLodByChunk": {
+            "c1": "far"
+          },
+          "residentBytes": 11916,
+          "displayedBytes": 11916,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 98,
+          "activeChunkIds": [
+            "c1",
+            "c2"
+          ],
+          "displayedLodByChunk": {
+            "c1": "near",
+            "c2": "far"
+          },
+          "residentBytes": 59312,
+          "displayedBytes": 47396,
+          "residentTriangles": 780,
+          "displayedTriangles": 716,
+          "residentVertices": 870,
+          "objectCount": 12,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 144,
+          "activeChunkIds": [
+            "c2",
+            "c3"
+          ],
+          "displayedLodByChunk": {
+            "c2": "far"
+          },
+          "residentBytes": 11928,
+          "displayedBytes": 11928,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 192,
+          "activeChunkIds": [
+            "c3",
+            "c4"
+          ],
+          "displayedLodByChunk": {
+            "c3": "far"
+          },
+          "residentBytes": 11924,
+          "displayedBytes": 11924,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        },
+        {
+          "x": 234,
+          "activeChunkIds": [
+            "c4"
+          ],
+          "displayedLodByChunk": {
+            "c4": "far"
+          },
+          "residentBytes": 11928,
+          "displayedBytes": 11928,
+          "residentTriangles": 64,
+          "displayedTriangles": 64,
+          "residentVertices": 130,
+          "objectCount": 6,
+          "duplicateObjectIds": 0
+        }
+      ],
+      "turnaround": {
+        "crossings": 12,
+        "maxDuplicateObjectIds": 0,
+        "maxActiveChunks": 2,
+        "unloadCount": 9,
+        "reloadCount": 6,
+        "sample": [
+          {
+            "x": 94.5,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 96,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 96,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 94.5,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 94.5,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 96,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 96,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 94.5,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 94.5,
+            "visible": 12,
+            "dup": 0
+          },
+          {
+            "x": 96,
+            "visible": 12,
+            "dup": 0
+          }
+        ]
+      },
+      "failureRecovery": {
+        "beforeBlock": {
+          "x": 95,
+          "y": 14.074,
+          "active": [
+            "c1",
+            "c2"
+          ]
+        },
+        "blocked": {
+          "moved": false,
+          "reason": "waiting",
+          "waitingFor": "c2",
+          "hint": "等待分块 c2 就绪（边界提示）",
+          "positionUnchanged": true,
+          "y": 14.074
+        },
+        "failed": {
+          "failedChunks": [
+            "c2"
+          ],
+          "moved": false,
+          "reason": "failed",
+          "hint": "分块 c2 加载失败，可重试",
+          "position": 95
+        },
+        "retried": {
+          "failedChunks": [],
+          "moved": true,
+          "position": 96.5
+        },
+        "continued": {
+          "reached110": true,
+          "finalX": 110,
+          "finalY": 15.363,
+          "log": 9
+        },
+        "maxStepDuringRecovery": 1.5,
+        "hintUnderstandable": true
+      },
+      "jumpTest": {
+        "forward": {
+          "requested": 220,
+          "immediatelyJumped": false,
+          "positionDuringLoad": 6,
+          "finalPosition": 220,
+          "active": [
+            "c4"
+          ],
+          "y": 20.73,
+          "groundExpected": 20.73,
+          "unloadedOld": true
+        },
+        "back": {
+          "requested": 12,
+          "immediatelyJumped": false,
+          "positionDuringLoad": 220,
+          "finalPosition": 12,
+          "active": [
+            "c0"
+          ],
+          "y": 11.095,
+          "groundExpected": 11.095
+        },
+        "noFallOrTeleportBeforeReady": true
+      },
+      "events": [
+        {
+          "type": "activate-chunk",
+          "t": 487.613,
+          "position": 6,
+          "chunkId": "c0",
+          "reload": false
+        },
+        {
+          "type": "activate-chunk",
+          "t": 498.879,
+          "position": 30,
+          "chunkId": "c1",
+          "reload": false
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 499.305,
+          "position": 48,
+          "chunkId": "c0"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 514.23,
+          "position": 67.5,
+          "chunkId": "c0",
+          "remainingResidentBytes": 59288
+        },
+        {
+          "type": "activate-chunk",
+          "t": 514.361,
+          "position": 78,
+          "chunkId": "c2",
+          "reload": false
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 514.673,
+          "position": 96,
+          "chunkId": "c1"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 528.915,
+          "position": 115.5,
+          "chunkId": "c1",
+          "remainingResidentBytes": 59312
+        },
+        {
+          "type": "activate-chunk",
+          "t": 528.982,
+          "position": 126,
+          "chunkId": "c3",
+          "reload": false
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 529.186,
+          "position": 144,
+          "chunkId": "c2"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 545.521,
+          "position": 163.5,
+          "chunkId": "c2",
+          "remainingResidentBytes": 59340
+        },
+        {
+          "type": "activate-chunk",
+          "t": 545.627,
+          "position": 174,
+          "chunkId": "c4",
+          "reload": false
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 545.874,
+          "position": 192,
+          "chunkId": "c3"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 546.09,
+          "position": 211.5,
+          "chunkId": "c3",
+          "remainingResidentBytes": 59340
+        },
+        {
+          "type": "activate-chunk",
+          "t": 546.613,
+          "position": 210,
+          "chunkId": "c3",
+          "reload": true
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 560.177,
+          "position": 193.5,
+          "chunkId": "c4"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 560.512,
+          "position": 172.5,
+          "chunkId": "c4",
+          "remainingResidentBytes": 82904
+        },
+        {
+          "type": "activate-chunk",
+          "t": 560.577,
+          "position": 162,
+          "chunkId": "c2",
+          "reload": true
+        },
+        {
+          "type": "unload-chunk",
+          "t": 575.986,
+          "position": 124.5,
+          "chunkId": "c3",
+          "remainingResidentBytes": 82904
+        },
+        {
+          "type": "activate-chunk",
+          "t": 576.051,
+          "position": 114,
+          "chunkId": "c1",
+          "reload": true
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 576.246,
+          "position": 97.5,
+          "chunkId": "c2"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 591.582,
+          "position": 76.5,
+          "chunkId": "c2",
+          "remainingResidentBytes": 82904
+        },
+        {
+          "type": "activate-chunk",
+          "t": 591.67,
+          "position": 66,
+          "chunkId": "c0",
+          "reload": true
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 591.893,
+          "position": 49.5,
+          "chunkId": "c1"
+        },
+        {
+          "type": "unload-chunk",
+          "t": 608.202,
+          "position": 28.5,
+          "chunkId": "c1",
+          "remainingResidentBytes": 82904
+        },
+        {
+          "type": "unload-chunk",
+          "t": 608.546,
+          "position": 90,
+          "chunkId": "c0",
+          "remainingResidentBytes": 82904
+        },
+        {
+          "type": "activate-chunk",
+          "t": 608.549,
+          "position": 90,
+          "chunkId": "c1",
+          "reload": true
+        },
+        {
+          "type": "activate-chunk",
+          "t": 608.558,
+          "position": 90,
+          "chunkId": "c2",
+          "reload": true
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 623.245,
+          "position": 90,
+          "chunkId": "c1"
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 623.662,
+          "position": 99,
+          "chunkId": "c1"
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 623.889,
+          "position": 99,
+          "chunkId": "c1"
+        },
+        {
+          "type": "near-replaces-far-after-ready",
+          "t": 624.089,
+          "position": 99,
+          "chunkId": "c1"
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "firstWalkableMs": {
+      "full": 8.81,
+      "preloadAll": 14.58,
+      "onDemand": 10.87
+    },
+    "bytesTransferred": {
+      "full": 176772,
+      "preloadAll": 237000,
+      "onDemand": 391116
+    },
+    "peakResidentBytes": {
+      "full": 176772,
+      "preloadAll": 237000,
+      "onDemand": 82904
+    },
+    "idleResidentBytesAfterUnload": {
+      "full": 176772,
+      "preloadAll": 237000,
+      "onDemand": 11928
+    },
+    "displayedTriangles": {
+      "full": 3260,
+      "preloadAll": 908,
+      "onDemand": 64
+    },
+    "frameIntervalMs": null,
+    "frameIntervalNote": "浏览器/WebGL 帧间隔未测：浏览器检查交互，Node 测逻辑与数据量。",
+    "recommendation": "按需加载在峰值常驻字节与卸载后占用上优于同时预载；若真实目标数据包不大且首屏预算允许，简单分块即可，引入 3D Tiles 前先测真实数据首屏/内存收益。"
+  },
+  "checks": {
+    "fullPackageReachedEnd": true,
+    "preloadReachedEnd": true,
+    "onDemandReachedEndAndReturned": true,
+    "bidirectionalUnloadReloadObserved": true,
+    "maxActiveChunksBelowFull": true,
+    "lodSwitchObserved": true,
+    "noDuplicateObjects": true,
+    "seamlessBoundaries": true,
+    "noTeleportWhileWalking": true,
+    "failureWaitHintAndStablePosition": true,
+    "failureThenRetryRecovers": true,
+    "jumpWaitsForChunkThenMoves": true,
+    "onDemandSavingsVsPreload": true,
+    "selfMadeNotReal": true,
+    "offlineHtmlStaticPass": true,
+    "browserChecksPass": true
+  },
+  "stopDecision": {
+    "triggeredPartially": true,
+    "reason": "缺少真实大地图整包/分块对照与目标设备预算，且浏览器帧间隔/显存未在本会话实测；按需流送仅以自制数据验证机制与失败恢复，不宣称真机性能达标。",
+    "nextMinimum": [
+      "取得相同内容的真实整包与相邻分块 GLB",
+      "记录目标设备、网络/离线缓存和可接受首帧/内存预算",
+      "在浏览器或真机复测往返、失败恢复、帧间隔、GPU 内存与接缝"
+    ]
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c14/C14-streaming.html",
+    "htmlBytes": 1465814,
+    "chunksJson": "lab/geodata/dist/c14/chunks.json",
+    "chunksDir": "lab/geodata/dist/c14/chunks",
+    "viewerData": "lab/geodata/dist/c14/viewer-data.js"
+  },
+  "browserReport": {
+    "label": "C14 离线流送页面往返与失败恢复",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "initial": {
+        "mode": "on-demand",
+        "position": 6,
+        "y": 10.562,
+        "chunkId": "c0",
+        "activeChunkIds": [
+          "c0"
+        ],
+        "displayedLodByChunk": {
+          "c0": "near"
+        },
+        "loadedNearIds": [
+          "c0"
+        ],
+        "loadedFarIds": [
+          "c0"
+        ],
+        "failedChunks": [],
+        "waitingFor": null,
+        "hint": null,
+        "pendingJump": null,
+        "bytesTransferred": 47372,
+        "residentBytes": 47372,
+        "displayedBytes": 35464,
+        "peakResidentBytes": 47372,
+        "peakDisplayedBytes": 35464,
+        "residentTriangles": 716,
+        "displayedTriangles": 652,
+        "residentVertices": 740,
+        "displayedVertices": 610,
+        "visibleObjectCount": 6,
+        "duplicateObjectIds": 0,
+        "unloadCount": 0,
+        "reloadCount": 0,
+        "nearReplaceEvents": 1,
+        "lodSwitchEvents": 1,
+        "eventsCount": 7,
+        "pendingLoads": 0,
+        "renderedKeys": [
+          "c0:near"
+        ],
+        "disposed": 0
+      },
+      "fwd": {
+        "mode": "on-demand",
+        "position": 234,
+        "y": 22.036,
+        "chunkId": "c4",
+        "activeChunkIds": [
+          "c4"
+        ],
+        "displayedLodByChunk": {
+          "c4": "far"
+        },
+        "loadedNearIds": [],
+        "loadedFarIds": [
+          "c4"
+        ],
+        "failedChunks": [],
+        "waitingFor": null,
+        "hint": null,
+        "pendingJump": null,
+        "bytesTransferred": 201508,
+        "residentBytes": 11928,
+        "displayedBytes": 11928,
+        "peakResidentBytes": 59340,
+        "peakDisplayedBytes": 47412,
+        "residentTriangles": 64,
+        "displayedTriangles": 64,
+        "residentVertices": 130,
+        "displayedVertices": 130,
+        "visibleObjectCount": 6,
+        "duplicateObjectIds": 0,
+        "unloadCount": 4,
+        "reloadCount": 0,
+        "nearReplaceEvents": 4,
+        "lodSwitchEvents": 8,
+        "eventsCount": 192,
+        "pendingLoads": 1
+      },
+      "rev": {
+        "mode": "on-demand",
+        "position": 6,
+        "y": 10.562,
+        "chunkId": "c0",
+        "activeChunkIds": [
+          "c0"
+        ],
+        "displayedLodByChunk": {
+          "c0": "far"
+        },
+        "loadedNearIds": [],
+        "loadedFarIds": [
+          "c0"
+        ],
+        "failedChunks": [],
+        "waitingFor": null,
+        "hint": null,
+        "pendingJump": null,
+        "bytesTransferred": 391116,
+        "residentBytes": 11908,
+        "displayedBytes": 11908,
+        "peakResidentBytes": 59344,
+        "peakDisplayedBytes": 47416,
+        "residentTriangles": 64,
+        "displayedTriangles": 64,
+        "residentVertices": 130,
+        "displayedVertices": 130,
+        "visibleObjectCount": 6,
+        "duplicateObjectIds": 0,
+        "unloadCount": 8,
+        "reloadCount": 4,
+        "nearReplaceEvents": 8,
+        "lodSwitchEvents": 16,
+        "eventsCount": 380,
+        "pendingLoads": 1
+      },
+      "jump": {
+        "mode": "on-demand",
+        "position": 220,
+        "y": 20.73,
+        "chunkId": "c4",
+        "activeChunkIds": [
+          "c4"
+        ],
+        "displayedLodByChunk": {
+          "c4": "near"
+        },
+        "loadedNearIds": [
+          "c4"
+        ],
+        "loadedFarIds": [
+          "c4"
+        ],
+        "failedChunks": [],
+        "waitingFor": null,
+        "hint": null,
+        "pendingJump": null,
+        "bytesTransferred": 474000,
+        "residentBytes": 47420,
+        "displayedBytes": 35492,
+        "peakResidentBytes": 59344,
+        "peakDisplayedBytes": 47416,
+        "residentTriangles": 716,
+        "displayedTriangles": 652,
+        "residentVertices": 740,
+        "displayedVertices": 610,
+        "visibleObjectCount": 6,
+        "duplicateObjectIds": 0,
+        "unloadCount": 9,
+        "reloadCount": 5,
+        "nearReplaceEvents": 10,
+        "lodSwitchEvents": 18,
+        "eventsCount": 392,
+        "pendingLoads": 0
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "reachedEnd": true,
+        "returned": true,
+        "jumpReached": true,
+        "unloadObserved": true,
+        "reloadObserved": true,
+        "noDuplicates": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c14/C14-streaming.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 1465814
+    }
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:21.904Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": [
+      {
+        "id": "c14-chunks",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "自制裁样连续多块路线",
+        "units": "局部米制/GLB",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性"
+      }
+    ],
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    }
+  }
+}

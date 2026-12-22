@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANATA · 自制角色 VRM/GLB 回读 #52</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; height: 100%; background: #1d222a; color: #edf1f6; overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; }
+  #ui { position: fixed; left: 12px; top: 12px; width: 310px; max-height: calc(100vh - 24px); overflow: auto;
+        background: rgba(17,21,28,.9); border: 1px solid #3d4858; border-radius: 10px; padding: 12px; box-sizing: border-box; font-size: 12px; }
+  h1 { font-size: 15px; margin: 0 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+  button { background: #2a3545; color: #edf1f6; border: 1px solid #4b5c72; border-radius: 6px; padding: 5px 8px; cursor: pointer; font-size: 12px; }
+  button:hover { background: #35455b; }
+  button.active { background: #4d7fb5; border-color: #96bfeb; }
+  #status, #meta { color: #b6c5d8; line-height: 1.5; margin-top: 6px; }
+  .hint { color: #91a2b8; line-height: 1.45; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="ui">
+  <h1>自制角色 VRM / GLB 回读 · #52</h1>
+  <div class="hint">程序几何样件，无第三方角色/贴图/动作。可切换 VRM 1.0 与标准 GLB，保持同机位同姿势对照。</div>
+  <div class="row">
+    <button id="fmt-vrm" class="active">VRM 1.0</button>
+    <button id="fmt-glb">标准 GLB</button>
+  </div>
+  <div class="row">
+    <button id="mtoon">MToon 开关</button>
+    <button id="spring">弹簧骨近似</button>
+  </div>
+  <div class="row">
+    <button data-cam="front">正面</button>
+    <button data-cam="side">侧面</button>
+    <button data-cam="back">背面</button>
+    <button data-cam="threeQuarter">斜侧</button>
+    <button data-cam="face">脸部特写</button>
+  </div>
+  <div class="row">
+    <button data-pose="relaxed" class="active">待机姿势</button>
+    <button data-pose="raiseArm">抬左臂</button>
+    <button data-pose="bendElbow">屈左肘</button>
+    <button data-pose="bendKnee">屈右膝</button>
+    <button data-pose="smile">微笑</button>
+    <button data-pose="blink">眨眼</button>
+    <button data-pose="tpose">T 姿势</button>
+  </div>
+  <div class="row">
+    <label>转身（度）</label>
+    <input id="yaw" type="range" min="-180" max="180" value="0" step="15">
+    <span id="yaw-label">0°</span>
+  </div>
+  <div id="status">加载中…</div>
+  <div id="meta"></div>
+</div>
+<script>
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'h' || e.key === 'H') document.getElementById('ui').style.display = document.getElementById('ui').style.display === 'none' ? '' : 'none';
+  });
+</script>
+<!--app-->
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "browser": "159.0.8154.110",
+  "pages": {
+    "branches": {
+      "state": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": []
+      },
+      "stats": {
+        "pickupCount": 1,
+        "deliveryCount": 1,
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": []
+        }
+      },
+      "nodes": 21
+    },
+    "save": {
+      "persistedAcrossPages": true,
+      "reopenedInfo": {
+        "state": {
+          "schemaVersion": 1,
+          "taskId": "flower-order-1",
+          "phase": "delivered",
+          "accepted": true,
+          "recipient": "bench",
+          "delivered": true,
+          "letters": [
+            "bench"
+          ],
+          "seenLetters": [
+            "bench"
+          ]
+        },
+        "letterVisible": false,
+        "taskStats": {
+          "pickupCount": 0,
+          "deliveryCount": 0,
+          "state": {
+            "schemaVersion": 1,
+            "taskId": "flower-order-1",
+            "phase": "delivered",
+            "accepted": true,
+            "recipient": "bench",
+            "delivered": true,
+            "letters": [
+              "bench"
+            ],
+            "seenLetters": [
+              "bench"
+            ]
+          }
+        },
+        "storageAvailable": true
+      },
+      "corruptWarning": "[corrupt-json] 存档损坏，无法读取 JSON。已回到新任务起点，原记录保留。",
+      "missingState": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restartCancelPreserved": true,
+      "restartConfirmReset": true,
+      "storageUnavailableSingleSession": true
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "screenshots": [
+    "test-results/actors/story-browser/branches-delivered.png",
+    "test-results/actors/story-browser/save-delivered.png",
+    "test-results/actors/story-browser/save-corrupt-warning.png"
+  ],
+  "pass": true
+}

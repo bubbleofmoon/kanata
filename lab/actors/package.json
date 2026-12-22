@@ -1,0 +1,12 @@
+{
+  "name": "kanata-actors-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/build.mjs && node tools/verify-avatar.mjs && node tools/verify-locomotion.mjs && node tools/verify-flower.mjs && node tools/verify-thirdperson.mjs && node tools/verify-crowd.mjs && node tools/verify-showcase-core.mjs && node tools/verify-filter.mjs && node tools/verify-mmd.mjs",
+    "test:browser": "node tools/verify-browser.mjs",
+    "showcase:browser": "node tools/verify-showcase.mjs",
+    "verify:orbit": "node tools/verify-orbit.mjs"
+  }
+}

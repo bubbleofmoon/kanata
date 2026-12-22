@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANATA · 送花委托存档与迁移 #58</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; min-height: 100%; background: #1a1f27; color: #edf1f6; }
+  body { display: flex; justify-content: center; padding: 24px 12px; box-sizing: border-box; }
+  #app { width: min(860px, 100%); }
+  h1 { font-size: 18px; margin: 0 0 8px; }
+  .hint { font-size: 12px; color: #93a4ba; line-height: 1.5; margin-bottom: 12px; }
+  #panel { background: #202733; border: 1px solid #3b485a; border-radius: 12px; padding: 16px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; align-items: center; }
+  button { background: #2a3545; color: #edf1f6; border: 1px solid #4b5c72; border-radius: 7px; padding: 7px 10px; cursor: pointer; font-size: 13px; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  #letter { background: #2b2530; border: 1px solid #5b4a63; border-radius: 8px; padding: 12px; margin: 10px 0; font-size: 14px; line-height: 1.7; display: none; }
+  #letter.show { display: block; }
+  #warning { background: #3a2a20; border: 1px solid #7d5a3e; color: #ffd9b8; border-radius: 8px; padding: 10px; margin: 10px 0; font-size: 12px; line-height: 1.6; display: none; }
+  #warning.show { display: block; }
+  #state { white-space: pre-wrap; font-family: Consolas, monospace; font-size: 11px; color: #bfd0e4; background: #121821; border-radius: 8px; padding: 9px; margin-top: 12px; }
+  #confirm-row { display: none; }
+  #confirm-row.show { display: flex; }
+  textarea { width: 100%; height: 64px; box-sizing: border-box; background: #121821; color: #c8d6e8; border: 1px solid #3b4656; border-radius: 6px; font-size: 11px; margin-top: 8px; }
+  .transient { outline: 1px dashed #3b485a; padding: 6px; border-radius: 6px; font-size: 12px; color: #9fb2c8; }
+</style>
+</head>
+<body>
+<div id="app">
+  <h1>送花委托 · 跨会话存档与迁移（#58）</h1>
+  <div class="hint">独立样例：保存未接取、持花未选、已选长椅/站台、已交付进度；检查旧档迁移、丢失人物、损坏记录与存储不可用的安全回退。焦点/按键/临时收起不写入进度。</div>
+  <div id="panel">
+    <div id="warning"></div>
+    <div id="letter"></div>
+    <div class="row">
+      <button id="pickup">领取花束</button>
+      <button id="choose-bench">选长椅乘客</button>
+      <button id="choose-platform">选站台候车人</button>
+      <button id="deliver">交付花束</button>
+      <button id="read-letter">阅读回信</button>
+    </div>
+    <div class="row">
+      <button id="save">手动保存</button>
+      <button id="reload">模拟关闭并重开</button>
+      <button id="restart">重新开始任务</button>
+    </div>
+    <div class="row" id="confirm-row">
+      <span>重开会清除当前进度，确认吗？</span>
+      <button id="confirm-yes">确认重开</button>
+      <button id="confirm-no">取消重开</button>
+    </div>
+    <div class="row">
+      <button id="import-corrupt">载入损坏样本</button>
+      <button id="import-v1">载入旧版 v1 样本</button>
+      <button id="import-missing">载入丢失人物样本</button>
+    </div>
+    <textarea id="raw-save" aria-label="原始存档记录" placeholder="原始存档 JSON（可编辑后点击“导入原始记录”）"></textarea>
+    <div class="row">
+      <button id="import-raw">导入原始记录</button>
+      <span class="transient" id="transient" tabindex="0">临时界面状态：焦点/按键/收起仅存内存 <button id="toggle-hide" style="padding:2px 6px;font-size:11px">切换临时提示</button></span>
+    </div>
+    <div id="state">加载中…</div>
+  </div>
+</div>
+<!--app-->
+</body>
+</html>

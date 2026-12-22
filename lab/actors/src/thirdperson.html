@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>KANATA · 坡地第三人称 #55</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; height: 100%; background: #1c2129; color: #edf1f6; overflow: hidden; touch-action: none; }
+  #view { display: block; width: 100vw; height: 100vh; }
+  #ui { position: fixed; left: 12px; top: 12px; width: 320px; max-height: calc(100vh - 24px); overflow: auto;
+        background: rgba(17,21,28,.9); border: 1px solid #3d4858; border-radius: 10px; padding: 12px; box-sizing: border-box; font-size: 12px; }
+  h1 { font-size: 15px; margin: 0 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; align-items: center; }
+  button { background: #2a3545; color: #edf1f6; border: 1px solid #4b5c72; border-radius: 6px; padding: 5px 8px; cursor: pointer; font-size: 12px; }
+  button.active { background: #4d7fb5; border-color: #96bfeb; }
+  #character-preset, .load-style { font:inherit; color:inherit; border:1px solid #4b5c72; background:#2a3545; border-radius:6px; padding:5px 7px; cursor:pointer }
+  #style-message{color:#9fdfd7}
+  @media(max-width:680px) { #ui { width:calc(100vw - 24px);max-height:40vh; } #metrics { display:none } #prompt{width:max-content;max-width:85vw;} }
+  #metrics { white-space: pre-wrap; font-family: Consolas, monospace; font-size: 11px; color: #c2d3e6; background: #10151d; border-radius: 6px; padding: 7px; margin-top: 6px; }
+  .hint { color: #92a3b8; line-height: 1.45; }
+  #prompt { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: rgba(17,21,28,.88); border: 1px solid #4b5c72; border-radius: 8px; padding: 8px 14px; font-size: 13px; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="ui">
+  <h1>坡地第三人称与跟随镜头 · #55</h1>
+  <div class="hint">WASD / 方向键移动，鼠标拖动旋转镜头，R 回正；触摸：左侧摇杆移动，右侧拖动镜头。角色 1.70m，胶囊半径 0.24m；8° 坡道、4 级 0.16m 台阶、0.90m 门框、0.40m 窄门、栏杆与轨道边界。</div>
+  <div class="row">
+    <button id="mode-third" class="active">第三人称</button>
+    <button id="mode-first">第一人称（原控制）</button>
+    <button id="recenter">镜头回正 (R)</button>
+    <button id="reset">回到起点</button>
+  </div>
+  <div class="row"><label>人物风格 <select id="character-preset"></select></label>
+    <label class="load-style">导入 JSON<input id="character-json" type="file" accept=".json" hidden></label>
+    <output id="style-message"></output>
+  </div>
+  <div id="metrics">加载中…</div>
+</div>
+<div id="prompt">正在加载路线…</div>
+<!--app-->
+</body>
+</html>

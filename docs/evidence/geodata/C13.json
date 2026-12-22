@@ -1,0 +1,633 @@
+{
+  "ticket": "C13",
+  "generatedAt": "2026-12-22T12:49:12.548Z",
+  "factClass": "real-readonly-regression + synthetic-self-made-proxy",
+  "disclaimer": "未取得第二个真实地区的授权数据；自制第二地区仅验证共用转换器、模式隔离、地域误配与控制点，不构成 C13 真实复测通过。",
+  "startup": {
+    "secondRealRegionPresent": false,
+    "missing": [
+      "第二个真实地区的授权道路/地形/建筑数据",
+      "当地景观与植被依据",
+      "独立核验控制点",
+      "目标地区地图许可"
+    ],
+    "syntheticFallback": "固定种子生成内陆缓坡 T 岔口+环路自制第二地区；地图 1 用只读镰仓快照做回归"
+  },
+  "freeze": {
+    "converter": "lab/geodata/c13/converter.mjs",
+    "converterSha256": "1c7e975c68d41411978158cb2dfc989007ce2ab647d46d9b8bbed3a0b5fa9495",
+    "styleTemplate": {
+      "id": "kanata-lab-style",
+      "version": "1.0.0",
+      "sha256": "a67481e1737ba23d6392e5d7d0db0be65e8fd54ee2b528a78a66bcb2f26138e4",
+      "canonicalKeys": [
+        "description",
+        "id",
+        "modes",
+        "speciesForms",
+        "unknownSpeciesPolicy",
+        "version"
+      ]
+    },
+    "deterministicRerun": true,
+    "firstRunSnapshot": "lab/geodata/dist/c13/first-run-snapshot.json",
+    "automationMs": {
+      "kamakura": 9.09,
+      "second": 1.65
+    },
+    "humanAdaptationMinutes": null
+  },
+  "maps": {
+    "kamakura": {
+      "input": "examples/kamakura/data (read-only)",
+      "summary": {
+        "buildings": 71,
+        "roads": 51,
+        "routeLengthM": 92.545606,
+        "maxGrade": 0.1715,
+        "roadComponents": 1,
+        "buildingGroundingRangeM": [
+          -3.524,
+          1.445
+        ]
+      },
+      "controls": [
+        {
+          "id": "km-route-start",
+          "kind": "road",
+          "x": -6.03,
+          "z": -98.764,
+          "height": 20.1773,
+          "nearestRoadId": "way-165632713",
+          "nearestRoadDistanceM": 0,
+          "walkable": true,
+          "ok": true
+        },
+        {
+          "id": "km-route-end",
+          "kind": "road",
+          "x": 0.605,
+          "z": -6.666,
+          "height": 10.7333,
+          "nearestRoadId": "way-165632713",
+          "nearestRoadDistanceM": 0,
+          "walkable": true,
+          "ok": true
+        },
+        {
+          "id": "km-off-road",
+          "kind": "off-road",
+          "x": -20,
+          "z": 64,
+          "height": null,
+          "nearestRoadId": "way-390559760",
+          "nearestRoadDistanceM": 48.6977,
+          "walkable": false,
+          "ok": true
+        },
+        {
+          "id": "km-building-concave",
+          "kind": "building",
+          "x": 37.2,
+          "z": -54.2,
+          "height": 30.364,
+          "nearestRoadId": "way-714693026",
+          "nearestRoadDistanceM": 16.0246,
+          "walkable": false,
+          "buildingFound": true,
+          "footprintContainsPoint": true,
+          "ok": true
+        }
+      ],
+      "checks": {
+        "buildingCount71": true,
+        "routeLengthMatchesBaseline": true,
+        "controlsPass": true,
+        "routePointCountMatches": true
+      },
+      "factClass": "real-readonly"
+    },
+    "secondRegion": {
+      "factClass": "synthetic-self-made",
+      "label": "第二地区样例（自制虚构，非真实地区）",
+      "summary": {
+        "buildings": 4,
+        "roads": 3,
+        "routeLengthM": 136.340011,
+        "maxGrade": 0.1085,
+        "roadComponents": 1,
+        "viewpoints": 5,
+        "buildingGrounding": [
+          {
+            "id": "region2-bldg-1",
+            "baseMinusGroundMean": -0.1215,
+            "vertexCount": 4
+          },
+          {
+            "id": "region2-bldg-2",
+            "baseMinusGroundMean": 0.0066,
+            "vertexCount": 4
+          },
+          {
+            "id": "region2-bldg-3",
+            "baseMinusGroundMean": 0.0443,
+            "vertexCount": 6
+          },
+          {
+            "id": "region2-bldg-4",
+            "baseMinusGroundMean": 0.0214,
+            "vertexCount": 4
+          }
+        ]
+      },
+      "controls": [
+        {
+          "id": "r2-junction",
+          "kind": "road",
+          "x": 45,
+          "z": 45,
+          "height": 24.9318,
+          "nearestRoadId": "r2-main",
+          "nearestRoadDistanceM": 0,
+          "walkable": true,
+          "ok": true
+        },
+        {
+          "id": "r2-branch-mid",
+          "kind": "road",
+          "x": 45,
+          "z": 62,
+          "height": 25.2545,
+          "nearestRoadId": "r2-branch",
+          "nearestRoadDistanceM": 0,
+          "walkable": true,
+          "ok": true
+        },
+        {
+          "id": "r2-loop",
+          "kind": "road",
+          "x": 28,
+          "z": 14,
+          "height": 26.459,
+          "nearestRoadId": "r2-loop",
+          "nearestRoadDistanceM": 0,
+          "walkable": true,
+          "ok": true
+        },
+        {
+          "id": "r2-off-road",
+          "kind": "off-road",
+          "x": 80,
+          "z": 20,
+          "height": 20.996,
+          "nearestRoadId": "r2-loop",
+          "nearestRoadDistanceM": 37.5467,
+          "walkable": false,
+          "ok": true
+        },
+        {
+          "id": "r2-span",
+          "kind": "span",
+          "x": 20,
+          "z": 26,
+          "height": 26.656,
+          "nearestRoadId": "r2-main",
+          "nearestRoadDistanceM": 0,
+          "walkable": true,
+          "measuredDistanceM": 20,
+          "measuredHeightDeltaM": -1.603,
+          "measuredSlope": -0.0801,
+          "ok": true
+        },
+        {
+          "id": "r2-building-ground",
+          "kind": "building",
+          "x": 29,
+          "z": 49,
+          "height": 25.3252,
+          "nearestRoadId": "r2-main",
+          "nearestRoadDistanceM": 12.9805,
+          "walkable": false,
+          "buildingFound": true,
+          "footprintContainsPoint": true,
+          "ok": true
+        }
+      ],
+      "modes": {
+        "white": {
+          "vegetation": [],
+          "omitted": [
+            {
+              "id": "r2-tree-1",
+              "reason": "not-in-mode"
+            },
+            {
+              "id": "r2-tree-2",
+              "reason": "species-unknown-leave-blank"
+            },
+            {
+              "id": "r2-tree-3",
+              "reason": "author-specified-only-in-free"
+            }
+          ],
+          "decorations": [],
+          "palette": {
+            "label": "白模",
+            "terrain": 15131352,
+            "road": 12170408,
+            "building": 15328991,
+            "water": 13161436
+          }
+        },
+        "restored": {
+          "vegetation": [
+            {
+              "id": "r2-tree-1",
+              "species": "keyaki",
+              "form": "broadleaf",
+              "x": 38,
+              "z": 47
+            }
+          ],
+          "omitted": [
+            {
+              "id": "r2-tree-2",
+              "reason": "species-unknown-leave-blank"
+            },
+            {
+              "id": "r2-tree-3",
+              "reason": "author-specified-only-in-free"
+            }
+          ],
+          "decorations": [],
+          "palette": {
+            "label": "还原模式",
+            "terrain": 11057290,
+            "road": 6580848,
+            "building": 13352358,
+            "water": 8231856
+          }
+        },
+        "free": {
+          "vegetation": [
+            {
+              "id": "r2-tree-1",
+              "species": "keyaki",
+              "form": "broadleaf",
+              "x": 38,
+              "z": 47
+            },
+            {
+              "id": "r2-tree-3",
+              "species": "momiji",
+              "form": "small-maple",
+              "x": 64,
+              "z": 86
+            }
+          ],
+          "omitted": [
+            {
+              "id": "r2-tree-2",
+              "reason": "species-unknown-leave-blank"
+            }
+          ],
+          "decorations": [
+            {
+              "id": "r2-author-sign",
+              "mode": "free",
+              "kind": "sign",
+              "x": 68,
+              "z": 92,
+              "basis": "author-specified",
+              "note": "自由演绎补充标识物，非实测；不移动已有树位"
+            }
+          ],
+          "palette": {
+            "label": "自由演绎模式",
+            "terrain": 10729861,
+            "road": 6252141,
+            "building": 13812392,
+            "water": 7903922
+          }
+        }
+      },
+      "checks": {
+        "controlsPass": true,
+        "roadNetworkConnected": true,
+        "routeWalkable": true,
+        "buildingsGrounded": true,
+        "concaveBuildingKept": true,
+        "viewpointsWalkable": true,
+        "noPlaceNameBranches": true,
+        "restoredOnlyEvidenced": true,
+        "unknownLeftBlank": true,
+        "freeAddsAuthorSpecifiedOnly": true,
+        "whiteHasNoVegetation": true,
+        "treePositionsUnchangedAcrossModes": true,
+        "noSakuraOrImportedSetDressing": true,
+        "selfMadeNotReal": true
+      },
+      "placeDifferences": {
+        "inland": true,
+        "hasRail": false,
+        "hasCoast": false,
+        "seasonFixture": "no-flowering-assets",
+        "placeDifferences": "内陆缓坡、T 岔口与环路、无海岸/轨道/花木任务布景"
+      }
+    }
+  },
+  "checks": {
+    "buildingCount71": true,
+    "routeLengthMatchesBaseline": true,
+    "controlsPass": true,
+    "routePointCountMatches": true,
+    "roadNetworkConnected": true,
+    "routeWalkable": true,
+    "buildingsGrounded": true,
+    "concaveBuildingKept": true,
+    "viewpointsWalkable": true,
+    "noPlaceNameBranches": true,
+    "restoredOnlyEvidenced": true,
+    "unknownLeftBlank": true,
+    "freeAddsAuthorSpecifiedOnly": true,
+    "whiteHasNoVegetation": true,
+    "treePositionsUnchangedAcrossModes": true,
+    "noSakuraOrImportedSetDressing": true,
+    "selfMadeNotReal": true,
+    "generatorFrozen": true,
+    "deterministicRerun": true,
+    "offlineHtmlStaticPass": true,
+    "browserChecksPass": true,
+    "realSecondRegionTested": false,
+    "humanAdaptationMinutesMeasured": false
+  },
+  "stopDecision": {
+    "triggeredPartially": true,
+    "reason": "真实第二地区资料与许可缺失，按停止条件暂停真实跨城市推广；共用转换器、控制点核对、模式隔离与镰仓回归已用代理验证。",
+    "nextMinimum": [
+      "提供第二个真实地区获准输入与局部原点/椭圆参数",
+      "独立登记控制点、关键路口、建筑与当地植被依据",
+      "冻结模板后封存自动初稿并复测原两图，记录人工修正分钟数"
+    ]
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c13/C13-scenes.html",
+    "htmlBytes": 689480,
+    "kamakuraJson": "lab/geodata/dist/c13/kamakura-regression.json",
+    "secondRegionJson": "lab/geodata/dist/c13/second-region.json",
+    "secondRegionInput": "lab/geodata/dist/c13/second-region-input.json"
+  },
+  "browserReport": {
+    "label": "C13 双地图三模式同机位核对",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "initial": {
+        "mapId": "region2-self-made-proxy",
+        "mode": "restored",
+        "buildingCount": 4,
+        "treeIds": [
+          "r2-tree-1"
+        ],
+        "treePositions": [
+          {
+            "id": "r2-tree-1",
+            "x": 38,
+            "z": 47,
+            "y": 25.034
+          }
+        ],
+        "camera": [
+          0.794768,
+          0,
+          0.606914,
+          0,
+          0.376916,
+          0.783782,
+          -0.49358,
+          0,
+          -0.475688,
+          0.621037,
+          0.622924,
+          0,
+          -0.4,
+          83.8,
+          116,
+          1
+        ]
+      },
+      "restored": {
+        "mapId": "region2-self-made-proxy",
+        "mode": "restored",
+        "buildingCount": 4,
+        "treeIds": [
+          "r2-tree-1"
+        ],
+        "treePositions": [
+          {
+            "id": "r2-tree-1",
+            "x": 38,
+            "z": 47,
+            "y": 25.034
+          }
+        ],
+        "camera": [
+          0.794768,
+          0,
+          0.606914,
+          0,
+          0.376916,
+          0.783782,
+          -0.49358,
+          0,
+          -0.475688,
+          0.621037,
+          0.622924,
+          0,
+          -0.4,
+          83.8,
+          116,
+          1
+        ]
+      },
+      "free": {
+        "mapId": "region2-self-made-proxy",
+        "mode": "free",
+        "buildingCount": 4,
+        "treeIds": [
+          "r2-tree-1",
+          "r2-tree-3"
+        ],
+        "treePositions": [
+          {
+            "id": "r2-tree-1",
+            "x": 38,
+            "z": 47,
+            "y": 25.034
+          },
+          {
+            "id": "r2-tree-3",
+            "x": 64,
+            "z": 86,
+            "y": 23.229
+          }
+        ],
+        "camera": [
+          0.794768,
+          0,
+          0.606914,
+          0,
+          0.376916,
+          0.783782,
+          -0.49358,
+          0,
+          -0.475688,
+          0.621037,
+          0.622924,
+          0,
+          -0.4,
+          83.8,
+          116,
+          1
+        ]
+      },
+      "white": {
+        "mapId": "region2-self-made-proxy",
+        "mode": "white",
+        "buildingCount": 4,
+        "treeIds": [],
+        "treePositions": [],
+        "camera": [
+          0.794768,
+          0,
+          0.606914,
+          0,
+          0.376916,
+          0.783782,
+          -0.49358,
+          0,
+          -0.475688,
+          0.621037,
+          0.622924,
+          0,
+          -0.4,
+          83.8,
+          116,
+          1
+        ]
+      },
+      "km": {
+        "mapId": "kamakura-readonly-regression",
+        "mode": "white",
+        "buildingCount": 71,
+        "treeIds": [],
+        "treePositions": [],
+        "camera": [
+          0.794768,
+          0,
+          0.606914,
+          0,
+          0.294786,
+          0.874118,
+          -0.386029,
+          0,
+          -0.530514,
+          0.485713,
+          0.694721,
+          0,
+          -107.52,
+          116.44,
+          76.8,
+          1
+        ]
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "defaultSecondMap": true,
+        "modesKeepCamera": true,
+        "restoredTreeCount": true,
+        "freeTreeCount": true,
+        "whiteNoTrees": true,
+        "treePositionsStable": true,
+        "kamakuraRegressionRenders": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c13/C13-scenes.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 689480
+    }
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:12.549Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": [
+      {
+        "id": "kamakura-readonly",
+        "kind": "real-readonly",
+        "source": "examples/kamakura/data",
+        "license": "OSM ODbL 1.0 / PLATEAU PDL 1.0 / 神奈川 CC BY 4.0"
+      },
+      {
+        "id": "c13-second-region",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "自制裁样第二地区（内陆缓坡、T 岔口+环路、4 栋楼、植被依据样例）",
+        "units": "局部米制",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性"
+      }
+    ],
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    }
+  }
+}

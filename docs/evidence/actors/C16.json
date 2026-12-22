@@ -1,0 +1,200 @@
+{
+  "url": "lab/actors/dist/showcase.html",
+  "browser": "159.0.8154.110",
+  "gpu": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "webgl2": true
+  },
+  "samples": [
+    {
+      "clip": "Idle",
+      "samples": 60,
+      "dt": 0.016666666666666666,
+      "joints": 9,
+      "changedJoints": 6,
+      "changedJointIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "finite": true,
+      "nonFiniteAt": null,
+      "maxAbsDelta": 0.11971220999311155,
+      "duration": 2
+    },
+    {
+      "clip": "Wave",
+      "samples": 60,
+      "dt": 0.016666666666666666,
+      "joints": 9,
+      "changedJoints": 6,
+      "changedJointIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "finite": true,
+      "nonFiniteAt": null,
+      "maxAbsDelta": 1.7575207420759198,
+      "duration": 1.5
+    },
+    {
+      "clip": "Idle",
+      "samples": 60,
+      "dt": 0.016666666666666666,
+      "joints": 9,
+      "changedJoints": 6,
+      "changedJointIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "finite": true,
+      "nonFiniteAt": null,
+      "maxAbsDelta": 0.11971220999311155,
+      "duration": 2
+    }
+  ],
+  "state": {
+    "clip": "Wave",
+    "time": 0.55,
+    "paused": true,
+    "camera": {
+      "position": [
+        0,
+        1.28,
+        4.15
+      ],
+      "target": [
+        0,
+        0.64,
+        0
+      ],
+      "fov": 32,
+      "preset": "full"
+    },
+    "joints": 9,
+    "clips": [
+      "Idle",
+      "Wave"
+    ]
+  },
+  "screenshots": [
+    "test-results\\actors\\C16\\saved-full-A.png",
+    "test-results\\actors\\C16\\saved-close-A.png",
+    "test-results\\actors\\C16\\saved-full-B.png",
+    "test-results\\actors\\C16\\saved-close-B.png"
+  ],
+  "compare": {
+    "full": {
+      "diffPixels": 0,
+      "total": 829440,
+      "diffRatio": 0,
+      "maxDiff": 0
+    },
+    "close": {
+      "diffPixels": 0,
+      "total": 829440,
+      "diffRatio": 0,
+      "maxDiff": 0
+    },
+    "fullHashSame": true,
+    "closeHashSame": true
+  },
+  "errors": [],
+  "network": [],
+  "fixtures": [
+    {
+      "name": "corrupt.glb",
+      "error": "无法读取：文件过短或不是 GLB 二进制（需要 glTF 2.0 GLB）",
+      "source": "showcase-stage.glb（自制 9 关节样例）",
+      "joints": 9,
+      "matched": true
+    },
+    {
+      "name": "missing-resource.glb",
+      "error": "缺少外部资源：buffer[0]=buffers/missing-mesh.bin、image[0]=textures/missing-face.png。离线展示台只接受资源内嵌的 GLB，请先内嵌或补齐同目录文件。",
+      "source": "showcase-stage.glb（自制 9 关节样例）",
+      "joints": 9,
+      "matched": true
+    },
+    {
+      "name": "unsupported-draco.glb",
+      "error": "缺少解码器或扩展支持：KHR_draco_mesh_compression。离线展示台未配置该解码器，请改用未压缩内嵌 GLB。",
+      "source": "showcase-stage.glb（自制 9 关节样例）",
+      "joints": 9,
+      "matched": true
+    }
+  ],
+  "checks": {
+    "embeddedSampleLoaded": true,
+    "samplesFinite": true,
+    "sampleMotion": true,
+    "playAdvances": true,
+    "pauseHolds": true,
+    "stateRestored": true,
+    "resaveMatch": true,
+    "reimportNormalWorks": true,
+    "noNetwork": true,
+    "noConsoleErrors": true
+  },
+  "info": {
+    "gpu": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "webgl2": true
+    },
+    "source": "showcase-stage.glb（自制 9 关节样例）",
+    "bytes": 76760,
+    "joints": 9,
+    "clips": [
+      "Idle",
+      "Wave"
+    ],
+    "cameras": {
+      "full": {
+        "position": [
+          0,
+          1.28,
+          4.15
+        ],
+        "target": [
+          0,
+          0.64,
+          0
+        ],
+        "fov": 32
+      },
+      "close": {
+        "position": [
+          0.62,
+          1.2,
+          1.72
+        ],
+        "target": [
+          0,
+          1.02,
+          0
+        ],
+        "fov": 30
+      }
+    },
+    "renderCount": 8,
+    "frames": 7,
+    "startupMs": 128.90000000596046,
+    "offlineEmbedded": true
+  },
+  "restoredVia": "localStorage"
+}

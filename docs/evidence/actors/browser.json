@@ -1,0 +1,1702 @@
+{
+  "browser": "159.0.8154.110",
+  "pages": {
+    "showcase": {
+      "clips": [
+        {
+          "clip": "Idle",
+          "changedJoints": 6,
+          "finite": true
+        },
+        {
+          "clip": "Wave",
+          "changedJoints": 6,
+          "finite": true
+        },
+        {
+          "clip": "Idle",
+          "changedJoints": 6,
+          "finite": true
+        }
+      ],
+      "restoredSameFrameDiffRatio": 0
+    },
+    "avatar": {
+      "infoVrm": {
+        "ready": true,
+        "format": "vrm",
+        "pose": "relaxed",
+        "mtoon": false,
+        "spring": false,
+        "yaw": 0,
+        "camera": {
+          "position": [
+            0,
+            1,
+            3.15
+          ],
+          "fov": 30
+        },
+        "mtoonCount": 4,
+        "mtoonAvailable": true,
+        "springAvailable": true,
+        "springJoints": 3,
+        "joints": 24,
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "webgl2": true
+        },
+        "meta": {
+          "name": "KANATA 自制乘客（程序几何样件）",
+          "generator": "lab/actors/tools/make-avatar.mjs",
+          "author": "KANATA lab self-made procedural geometry",
+          "license": "PolyForm Noncommercial 1.0.0 (project) / self-made; no third-party character, texture or motion",
+          "heightMeters": 1.702,
+          "bones": [
+            {
+              "name": "hips",
+              "vrm": "hips",
+              "parent": null,
+              "restWorld": [
+                0,
+                0.92,
+                0
+              ]
+            },
+            {
+              "name": "spine",
+              "vrm": "spine",
+              "parent": "hips",
+              "restWorld": [
+                0,
+                1.06,
+                0
+              ]
+            },
+            {
+              "name": "chest",
+              "vrm": "chest",
+              "parent": "spine",
+              "restWorld": [
+                0,
+                1.22,
+                0
+              ]
+            },
+            {
+              "name": "neck",
+              "vrm": "neck",
+              "parent": "chest",
+              "restWorld": [
+                0,
+                1.4,
+                0
+              ]
+            },
+            {
+              "name": "head",
+              "vrm": "head",
+              "parent": "neck",
+              "restWorld": [
+                0,
+                1.47,
+                0
+              ]
+            },
+            {
+              "name": "leftShoulder",
+              "vrm": "leftShoulder",
+              "parent": "chest",
+              "restWorld": [
+                0.07,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftUpperArm",
+              "vrm": "leftUpperArm",
+              "parent": "leftShoulder",
+              "restWorld": [
+                0.16,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftLowerArm",
+              "vrm": "leftLowerArm",
+              "parent": "leftUpperArm",
+              "restWorld": [
+                0.41,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftHand",
+              "vrm": "leftHand",
+              "parent": "leftLowerArm",
+              "restWorld": [
+                0.65,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightShoulder",
+              "vrm": "rightShoulder",
+              "parent": "chest",
+              "restWorld": [
+                -0.07,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightUpperArm",
+              "vrm": "rightUpperArm",
+              "parent": "rightShoulder",
+              "restWorld": [
+                -0.16,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightLowerArm",
+              "vrm": "rightLowerArm",
+              "parent": "rightUpperArm",
+              "restWorld": [
+                -0.41,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightHand",
+              "vrm": "rightHand",
+              "parent": "rightLowerArm",
+              "restWorld": [
+                -0.65,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftUpperLeg",
+              "vrm": "leftUpperLeg",
+              "parent": "hips",
+              "restWorld": [
+                0.09,
+                0.9,
+                0
+              ]
+            },
+            {
+              "name": "leftLowerLeg",
+              "vrm": "leftLowerLeg",
+              "parent": "leftUpperLeg",
+              "restWorld": [
+                0.09,
+                0.5,
+                0
+              ]
+            },
+            {
+              "name": "leftFoot",
+              "vrm": "leftFoot",
+              "parent": "leftLowerLeg",
+              "restWorld": [
+                0.09,
+                0.09,
+                0
+              ]
+            },
+            {
+              "name": "leftToes",
+              "vrm": "leftToes",
+              "parent": "leftFoot",
+              "restWorld": [
+                0.09,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "name": "rightUpperLeg",
+              "vrm": "rightUpperLeg",
+              "parent": "hips",
+              "restWorld": [
+                -0.09,
+                0.9,
+                0
+              ]
+            },
+            {
+              "name": "rightLowerLeg",
+              "vrm": "rightLowerLeg",
+              "parent": "rightUpperLeg",
+              "restWorld": [
+                -0.09,
+                0.5,
+                0
+              ]
+            },
+            {
+              "name": "rightFoot",
+              "vrm": "rightFoot",
+              "parent": "rightLowerLeg",
+              "restWorld": [
+                -0.09,
+                0.09,
+                0
+              ]
+            },
+            {
+              "name": "rightToes",
+              "vrm": "rightToes",
+              "parent": "rightFoot",
+              "restWorld": [
+                -0.09,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "name": "hairTailA",
+              "vrm": null,
+              "parent": "head",
+              "restWorld": [
+                0,
+                1.51,
+                -0.09
+              ]
+            },
+            {
+              "name": "hairTailB",
+              "vrm": null,
+              "parent": "hairTailA",
+              "restWorld": [
+                0,
+                1.32,
+                -0.14
+              ]
+            },
+            {
+              "name": "hairTailC",
+              "vrm": null,
+              "parent": "hairTailB",
+              "restWorld": [
+                0,
+                1.16,
+                -0.17
+              ]
+            }
+          ],
+          "jointCount": 24,
+          "meshes": [
+            {
+              "name": "PassengerBody",
+              "primitives": [
+                "skin",
+                "cloth",
+                "hair"
+              ],
+              "vertexCount": 2120
+            },
+            {
+              "name": "PassengerFace",
+              "primitives": [
+                "face"
+              ],
+              "vertexCount": 92,
+              "morphTargets": [
+                "blink",
+                "happy"
+              ]
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "channels": 17,
+              "duration": 2
+            },
+            {
+              "name": "Walk",
+              "channels": 17,
+              "duration": 1.2
+            }
+          ],
+          "texture": {
+            "file": "textures/cloth.png",
+            "bytes": 243,
+            "embedded": true
+          },
+          "vrm": {
+            "file": "kanata-passenger.vrm",
+            "bytes": 241792,
+            "sha256": "f314c6cf5042adb669ef816454c1e1ef7ce4bdf7a68978cfcb81adbd1afda3e1",
+            "extensionsUsed": [
+              "VRMC_vrm",
+              "VRMC_materials_mtoon",
+              "VRMC_springBone"
+            ],
+            "humanBones": 21,
+            "expressions": [
+              "blink",
+              "happy"
+            ],
+            "springJoints": 3,
+            "mtoonMaterials": 4,
+            "structure": {
+              "ok": true,
+              "errors": []
+            },
+            "describe": {
+              "filename": "kanata-passenger.vrm",
+              "bytes": 241792,
+              "sha256": "f314c6cf5042adb669ef816454c1e1ef7ce4bdf7a68978cfcb81adbd1afda3e1",
+              "asset": {
+                "version": "2.0",
+                "generator": "KANATA lab self-made procedural VRM (VRM 1.0)"
+              },
+              "sceneCount": 1,
+              "nodeCount": 27,
+              "meshCount": 2,
+              "meshes": [
+                {
+                  "index": 0,
+                  "name": "PassengerBody",
+                  "primitives": 3,
+                  "morphTargets": 0,
+                  "morphTargetNames": [],
+                  "skinned": true
+                },
+                {
+                  "index": 1,
+                  "name": "PassengerFace",
+                  "primitives": 1,
+                  "morphTargets": 2,
+                  "morphTargetNames": [
+                    "blink",
+                    "happy"
+                  ],
+                  "skinned": true
+                }
+              ],
+              "skins": [
+                {
+                  "index": 0,
+                  "name": "PassengerRig",
+                  "joints": 24,
+                  "skeleton": 1,
+                  "inverseBindMatrices": 27
+                }
+              ],
+              "animations": [
+                {
+                  "name": "Idle",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 2
+                },
+                {
+                  "name": "Walk",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 1.2000000476837158
+                }
+              ],
+              "animationNames": [
+                "Idle",
+                "Walk"
+              ],
+              "materials": 4,
+              "materialNames": [
+                "Skin",
+                "Hair",
+                "Cloth",
+                "Face"
+              ],
+              "images": 1,
+              "textures": 1,
+              "externalUris": [],
+              "extensionsUsed": [
+                "VRMC_vrm",
+                "VRMC_materials_mtoon",
+                "VRMC_springBone"
+              ],
+              "extensionsRequired": [],
+              "rootExtensionKeys": [
+                "VRMC_vrm",
+                "VRMC_springBone"
+              ],
+              "animationNamesRaw": [
+                "Idle",
+                "Walk"
+              ],
+              "morphWeightChannels": 0,
+              "totalBinBytes": 222764
+            }
+          },
+          "glb": {
+            "file": "kanata-passenger.glb",
+            "bytes": 238704,
+            "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+            "extensionsUsed": [],
+            "structure": {
+              "ok": true,
+              "errors": []
+            },
+            "describe": {
+              "filename": "kanata-passenger.glb",
+              "bytes": 238704,
+              "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+              "asset": {
+                "version": "2.0",
+                "generator": "KANATA lab self-made procedural avatar (standard GLB)"
+              },
+              "sceneCount": 1,
+              "nodeCount": 27,
+              "meshCount": 2,
+              "meshes": [
+                {
+                  "index": 0,
+                  "name": "PassengerBody",
+                  "primitives": 3,
+                  "morphTargets": 0,
+                  "morphTargetNames": [],
+                  "skinned": true
+                },
+                {
+                  "index": 1,
+                  "name": "PassengerFace",
+                  "primitives": 1,
+                  "morphTargets": 2,
+                  "morphTargetNames": [
+                    "blink",
+                    "happy"
+                  ],
+                  "skinned": true
+                }
+              ],
+              "skins": [
+                {
+                  "index": 0,
+                  "name": "PassengerRig",
+                  "joints": 24,
+                  "skeleton": 1,
+                  "inverseBindMatrices": 27
+                }
+              ],
+              "animations": [
+                {
+                  "name": "Idle",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 2
+                },
+                {
+                  "name": "Walk",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 1.2000000476837158
+                }
+              ],
+              "animationNames": [
+                "Idle",
+                "Walk"
+              ],
+              "materials": 4,
+              "materialNames": [
+                "Skin",
+                "Hair",
+                "Cloth",
+                "Face"
+              ],
+              "images": 1,
+              "textures": 1,
+              "externalUris": [],
+              "extensionsUsed": [],
+              "extensionsRequired": [],
+              "rootExtensionKeys": [],
+              "animationNamesRaw": [
+                "Idle",
+                "Walk"
+              ],
+              "morphWeightChannels": 0,
+              "totalBinBytes": 222764
+            }
+          },
+          "measurements": {
+            "strideMeters": 0.6,
+            "walkCycleSeconds": 1.2,
+            "nominalWalkSpeed": 1,
+            "footRestY": 0.09,
+            "footSoleRestY": 0
+          }
+        }
+      },
+      "infoGlb": {
+        "ready": true,
+        "format": "glb",
+        "pose": "smile",
+        "mtoon": false,
+        "spring": false,
+        "yaw": 0,
+        "camera": {
+          "position": [
+            0,
+            1.55,
+            1.05
+          ],
+          "fov": 26
+        },
+        "mtoonCount": 0,
+        "mtoonAvailable": false,
+        "springAvailable": false,
+        "springJoints": 0,
+        "joints": 24,
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "webgl2": true
+        },
+        "meta": {
+          "name": "KANATA 自制乘客（程序几何样件）",
+          "generator": "lab/actors/tools/make-avatar.mjs",
+          "author": "KANATA lab self-made procedural geometry",
+          "license": "PolyForm Noncommercial 1.0.0 (project) / self-made; no third-party character, texture or motion",
+          "heightMeters": 1.702,
+          "bones": [
+            {
+              "name": "hips",
+              "vrm": "hips",
+              "parent": null,
+              "restWorld": [
+                0,
+                0.92,
+                0
+              ]
+            },
+            {
+              "name": "spine",
+              "vrm": "spine",
+              "parent": "hips",
+              "restWorld": [
+                0,
+                1.06,
+                0
+              ]
+            },
+            {
+              "name": "chest",
+              "vrm": "chest",
+              "parent": "spine",
+              "restWorld": [
+                0,
+                1.22,
+                0
+              ]
+            },
+            {
+              "name": "neck",
+              "vrm": "neck",
+              "parent": "chest",
+              "restWorld": [
+                0,
+                1.4,
+                0
+              ]
+            },
+            {
+              "name": "head",
+              "vrm": "head",
+              "parent": "neck",
+              "restWorld": [
+                0,
+                1.47,
+                0
+              ]
+            },
+            {
+              "name": "leftShoulder",
+              "vrm": "leftShoulder",
+              "parent": "chest",
+              "restWorld": [
+                0.07,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftUpperArm",
+              "vrm": "leftUpperArm",
+              "parent": "leftShoulder",
+              "restWorld": [
+                0.16,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftLowerArm",
+              "vrm": "leftLowerArm",
+              "parent": "leftUpperArm",
+              "restWorld": [
+                0.41,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftHand",
+              "vrm": "leftHand",
+              "parent": "leftLowerArm",
+              "restWorld": [
+                0.65,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightShoulder",
+              "vrm": "rightShoulder",
+              "parent": "chest",
+              "restWorld": [
+                -0.07,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightUpperArm",
+              "vrm": "rightUpperArm",
+              "parent": "rightShoulder",
+              "restWorld": [
+                -0.16,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightLowerArm",
+              "vrm": "rightLowerArm",
+              "parent": "rightUpperArm",
+              "restWorld": [
+                -0.41,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "rightHand",
+              "vrm": "rightHand",
+              "parent": "rightLowerArm",
+              "restWorld": [
+                -0.65,
+                1.36,
+                0
+              ]
+            },
+            {
+              "name": "leftUpperLeg",
+              "vrm": "leftUpperLeg",
+              "parent": "hips",
+              "restWorld": [
+                0.09,
+                0.9,
+                0
+              ]
+            },
+            {
+              "name": "leftLowerLeg",
+              "vrm": "leftLowerLeg",
+              "parent": "leftUpperLeg",
+              "restWorld": [
+                0.09,
+                0.5,
+                0
+              ]
+            },
+            {
+              "name": "leftFoot",
+              "vrm": "leftFoot",
+              "parent": "leftLowerLeg",
+              "restWorld": [
+                0.09,
+                0.09,
+                0
+              ]
+            },
+            {
+              "name": "leftToes",
+              "vrm": "leftToes",
+              "parent": "leftFoot",
+              "restWorld": [
+                0.09,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "name": "rightUpperLeg",
+              "vrm": "rightUpperLeg",
+              "parent": "hips",
+              "restWorld": [
+                -0.09,
+                0.9,
+                0
+              ]
+            },
+            {
+              "name": "rightLowerLeg",
+              "vrm": "rightLowerLeg",
+              "parent": "rightUpperLeg",
+              "restWorld": [
+                -0.09,
+                0.5,
+                0
+              ]
+            },
+            {
+              "name": "rightFoot",
+              "vrm": "rightFoot",
+              "parent": "rightLowerLeg",
+              "restWorld": [
+                -0.09,
+                0.09,
+                0
+              ]
+            },
+            {
+              "name": "rightToes",
+              "vrm": "rightToes",
+              "parent": "rightFoot",
+              "restWorld": [
+                -0.09,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "name": "hairTailA",
+              "vrm": null,
+              "parent": "head",
+              "restWorld": [
+                0,
+                1.51,
+                -0.09
+              ]
+            },
+            {
+              "name": "hairTailB",
+              "vrm": null,
+              "parent": "hairTailA",
+              "restWorld": [
+                0,
+                1.32,
+                -0.14
+              ]
+            },
+            {
+              "name": "hairTailC",
+              "vrm": null,
+              "parent": "hairTailB",
+              "restWorld": [
+                0,
+                1.16,
+                -0.17
+              ]
+            }
+          ],
+          "jointCount": 24,
+          "meshes": [
+            {
+              "name": "PassengerBody",
+              "primitives": [
+                "skin",
+                "cloth",
+                "hair"
+              ],
+              "vertexCount": 2120
+            },
+            {
+              "name": "PassengerFace",
+              "primitives": [
+                "face"
+              ],
+              "vertexCount": 92,
+              "morphTargets": [
+                "blink",
+                "happy"
+              ]
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "channels": 17,
+              "duration": 2
+            },
+            {
+              "name": "Walk",
+              "channels": 17,
+              "duration": 1.2
+            }
+          ],
+          "texture": {
+            "file": "textures/cloth.png",
+            "bytes": 243,
+            "embedded": true
+          },
+          "vrm": {
+            "file": "kanata-passenger.vrm",
+            "bytes": 241792,
+            "sha256": "f314c6cf5042adb669ef816454c1e1ef7ce4bdf7a68978cfcb81adbd1afda3e1",
+            "extensionsUsed": [
+              "VRMC_vrm",
+              "VRMC_materials_mtoon",
+              "VRMC_springBone"
+            ],
+            "humanBones": 21,
+            "expressions": [
+              "blink",
+              "happy"
+            ],
+            "springJoints": 3,
+            "mtoonMaterials": 4,
+            "structure": {
+              "ok": true,
+              "errors": []
+            },
+            "describe": {
+              "filename": "kanata-passenger.vrm",
+              "bytes": 241792,
+              "sha256": "f314c6cf5042adb669ef816454c1e1ef7ce4bdf7a68978cfcb81adbd1afda3e1",
+              "asset": {
+                "version": "2.0",
+                "generator": "KANATA lab self-made procedural VRM (VRM 1.0)"
+              },
+              "sceneCount": 1,
+              "nodeCount": 27,
+              "meshCount": 2,
+              "meshes": [
+                {
+                  "index": 0,
+                  "name": "PassengerBody",
+                  "primitives": 3,
+                  "morphTargets": 0,
+                  "morphTargetNames": [],
+                  "skinned": true
+                },
+                {
+                  "index": 1,
+                  "name": "PassengerFace",
+                  "primitives": 1,
+                  "morphTargets": 2,
+                  "morphTargetNames": [
+                    "blink",
+                    "happy"
+                  ],
+                  "skinned": true
+                }
+              ],
+              "skins": [
+                {
+                  "index": 0,
+                  "name": "PassengerRig",
+                  "joints": 24,
+                  "skeleton": 1,
+                  "inverseBindMatrices": 27
+                }
+              ],
+              "animations": [
+                {
+                  "name": "Idle",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 2
+                },
+                {
+                  "name": "Walk",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 1.2000000476837158
+                }
+              ],
+              "animationNames": [
+                "Idle",
+                "Walk"
+              ],
+              "materials": 4,
+              "materialNames": [
+                "Skin",
+                "Hair",
+                "Cloth",
+                "Face"
+              ],
+              "images": 1,
+              "textures": 1,
+              "externalUris": [],
+              "extensionsUsed": [
+                "VRMC_vrm",
+                "VRMC_materials_mtoon",
+                "VRMC_springBone"
+              ],
+              "extensionsRequired": [],
+              "rootExtensionKeys": [
+                "VRMC_vrm",
+                "VRMC_springBone"
+              ],
+              "animationNamesRaw": [
+                "Idle",
+                "Walk"
+              ],
+              "morphWeightChannels": 0,
+              "totalBinBytes": 222764
+            }
+          },
+          "glb": {
+            "file": "kanata-passenger.glb",
+            "bytes": 238704,
+            "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+            "extensionsUsed": [],
+            "structure": {
+              "ok": true,
+              "errors": []
+            },
+            "describe": {
+              "filename": "kanata-passenger.glb",
+              "bytes": 238704,
+              "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+              "asset": {
+                "version": "2.0",
+                "generator": "KANATA lab self-made procedural avatar (standard GLB)"
+              },
+              "sceneCount": 1,
+              "nodeCount": 27,
+              "meshCount": 2,
+              "meshes": [
+                {
+                  "index": 0,
+                  "name": "PassengerBody",
+                  "primitives": 3,
+                  "morphTargets": 0,
+                  "morphTargetNames": [],
+                  "skinned": true
+                },
+                {
+                  "index": 1,
+                  "name": "PassengerFace",
+                  "primitives": 1,
+                  "morphTargets": 2,
+                  "morphTargetNames": [
+                    "blink",
+                    "happy"
+                  ],
+                  "skinned": true
+                }
+              ],
+              "skins": [
+                {
+                  "index": 0,
+                  "name": "PassengerRig",
+                  "joints": 24,
+                  "skeleton": 1,
+                  "inverseBindMatrices": 27
+                }
+              ],
+              "animations": [
+                {
+                  "name": "Idle",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 2
+                },
+                {
+                  "name": "Walk",
+                  "channels": 17,
+                  "targets": [
+                    "rotation",
+                    "translation"
+                  ],
+                  "weightChannels": 0,
+                  "duration": 1.2000000476837158
+                }
+              ],
+              "animationNames": [
+                "Idle",
+                "Walk"
+              ],
+              "materials": 4,
+              "materialNames": [
+                "Skin",
+                "Hair",
+                "Cloth",
+                "Face"
+              ],
+              "images": 1,
+              "textures": 1,
+              "externalUris": [],
+              "extensionsUsed": [],
+              "extensionsRequired": [],
+              "rootExtensionKeys": [],
+              "animationNamesRaw": [
+                "Idle",
+                "Walk"
+              ],
+              "morphWeightChannels": 0,
+              "totalBinBytes": 222764
+            }
+          },
+          "measurements": {
+            "strideMeters": 0.6,
+            "walkCycleSeconds": 1.2,
+            "nominalWalkSpeed": 1,
+            "footRestY": 0.09,
+            "footSoleRestY": 0
+          }
+        }
+      }
+    },
+    "locomotion": {
+      "beforeDrift": 0.08768367612292488,
+      "afterDrift": 0.014345122049821413,
+      "slopeDrift": 0.01488266755850276
+    },
+    "flower": {
+      "time": 0.8,
+      "owner": "receiver",
+      "transferred": false,
+      "playing": false,
+      "canceled": true,
+      "confirmed": true,
+      "status": "delivered",
+      "recipient": "bench",
+      "events": [
+        {
+          "type": "deliver",
+          "source": "text-fallback",
+          "taskId": "flower-order-1",
+          "recipient": "bench",
+          "time": 0.8
+        }
+      ],
+      "bouquet": [
+        0.29448817333681865,
+        0.8447566031632192,
+        0.34961092823513407
+      ],
+      "giverHand": [
+        -0.26433446409887307,
+        0.9457589190627305,
+        -0.2928090113812706
+      ],
+      "receiverHand": [
+        0.29448817333681865,
+        0.8447566031632192,
+        0.34961092823513407
+      ],
+      "giverHandToBouquet": 0.8574308058055718,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0.8574308058055718,
+      "reachError": {
+        "giver": 0,
+        "receiver": 0,
+        "clamped": false
+      }
+    },
+    "thirdperson": {
+      "importedStyle": {
+        "version": 1,
+        "id": "sunset",
+        "name": "暮色",
+        "shadow": "#87719e",
+        "sun": "#ffd6ac",
+        "edge": "#ffac60",
+        "ink": "#382038",
+        "skinShade": "#d2787b",
+        "hairShine": "#ffb787",
+        "threshold": 0.33,
+        "softness": 0.095,
+        "depth": 0.83,
+        "saturation": 1.08,
+        "highlight": 0.76,
+        "outline": 1.02,
+        "rim": 0.82,
+        "exposure": 1.31
+      },
+      "initialPos": [
+        0,
+        0,
+        0
+      ],
+      "posAfterKey": [
+        0,
+        0,
+        0.5935999999999999
+      ],
+      "posAfterTouch": [
+        -0.2980380805251559,
+        0,
+        1.2478428550910885
+      ],
+      "route": {
+        "results": [
+          {
+            "wp": [
+              0,
+              2.6
+            ],
+            "reached": true,
+            "frames": 149
+          },
+          {
+            "wp": [
+              0,
+              4.2
+            ],
+            "reached": true,
+            "frames": 96
+          },
+          {
+            "wp": [
+              0,
+              6.1
+            ],
+            "reached": true,
+            "frames": 114
+          },
+          {
+            "wp": [
+              0,
+              7
+            ],
+            "reached": true,
+            "frames": 54
+          },
+          {
+            "wp": [
+              0,
+              9.6
+            ],
+            "reached": true,
+            "frames": 156
+          },
+          {
+            "wp": [
+              0,
+              0
+            ],
+            "reached": true,
+            "frames": 593
+          }
+        ],
+        "followStats": {
+          "occludedFrames": 0,
+          "occludedTime": 0,
+          "minDistance": 3.2,
+          "maxJump": 0.3015558080586436,
+          "groundClamps": 0,
+          "insideWallFrames": 0,
+          "targetVisibleFrames": 1316,
+          "totalFrames": 1316,
+          "recoveries": 0,
+          "snapInEvents": 0,
+          "maxSnapInJump": 0
+        }
+      }
+    },
+    "crowd": {
+      "measures": [
+        {
+          "count": 0,
+          "seconds": 0.4,
+          "frames": 14,
+          "avgMs": 30.0785714287843,
+          "p95Ms": 31.699999999999932,
+          "maxMs": 31.699999999999932,
+          "calls": 2,
+          "triangles": 2,
+          "memoryMB": 9.5367431640625
+        },
+        {
+          "count": 1,
+          "seconds": 0.4,
+          "frames": 13,
+          "avgMs": 30.800000000000008,
+          "p95Ms": 31.700000000000045,
+          "maxMs": 31.700000000000045,
+          "calls": 6,
+          "triangles": 3758,
+          "memoryMB": 9.5367431640625
+        },
+        {
+          "count": 4,
+          "seconds": 0.4,
+          "frames": 14,
+          "avgMs": 30.292857142857137,
+          "p95Ms": 31.600000000000136,
+          "maxMs": 31.600000000000136,
+          "calls": 18,
+          "triangles": 15026,
+          "memoryMB": 9.5367431640625
+        },
+        {
+          "count": 8,
+          "seconds": 0.4,
+          "frames": 13,
+          "avgMs": 30.876923077381573,
+          "p95Ms": 31.59999999999991,
+          "maxMs": 31.59999999999991,
+          "calls": 34,
+          "triangles": 30050,
+          "memoryMB": 9.5367431640625
+        },
+        {
+          "count": 16,
+          "seconds": 0.4,
+          "frames": 14,
+          "avgMs": 30.685714285927165,
+          "p95Ms": 32.09999999999991,
+          "maxMs": 32.09999999999991,
+          "calls": 66,
+          "triangles": 60098,
+          "memoryMB": 9.5367431640625
+        }
+      ],
+      "info16": {
+        "ready": true,
+        "count": 16,
+        "metrics": {
+          "count": 16,
+          "characters": 16,
+          "drawCallsPerCharacter": 4,
+          "trianglesPerCharacter": 3756,
+          "verticesPerCharacter": 2212,
+          "totalDrawCalls": 64,
+          "totalTriangles": 60096,
+          "totalVertices": 35392,
+          "geometryBytesShared": 192120,
+          "materialCountBase": 4,
+          "materialsPerCharacter": 4,
+          "bonesPerCharacter": 24,
+          "estimatedSkeletonBytes": 24576
+        },
+        "drawCalls": 66,
+        "triangles": 60098,
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "webgl2": true
+        },
+        "bundleBytes": 238704,
+        "loadMs": 12.799999997019768,
+        "identities": [
+          {
+            "characterId": "crowd-passenger-00",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-01",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-02",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-03",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-04",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-05",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-06",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-07",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-08",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-09",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-10",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-11",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-12",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-13",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          },
+          {
+            "characterId": "crowd-passenger-14",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "bench-passenger"
+          },
+          {
+            "characterId": "crowd-passenger-15",
+            "routeId": "sakura-route-main",
+            "taskId": "flower-order-1",
+            "recipientRole": "platform-waiter"
+          }
+        ],
+        "recipeIds": [
+          "commuter-outfit-navy-coat",
+          "student-outfit-sand-cardigan",
+          "gardener-outfit-green-jacket",
+          "elder-outfit-plum-shawl"
+        ],
+        "memoryMB": 9.5367431640625
+      },
+      "outfit": {
+        "recipeId": "student-outfit-sand-cardigan",
+        "identityPreserved": true
+      }
+    },
+    "filter": {
+      "inspection": {
+        "bytes": 14448,
+        "sha256": "95ca4a63a0acb02ebf1c547bd02c14262b58e74e8037032b34eec183feeab87d",
+        "animationNames": [
+          "idle",
+          "nod",
+          "wave"
+        ],
+        "weightChannels": 0,
+        "channelPaths": [
+          "rotation"
+        ],
+        "skinJoints": 4,
+        "meshMorphTargets": [
+          2
+        ],
+        "images": 1,
+        "externalUris": [],
+        "extensionsUsed": [],
+        "topExtras": {
+          "safeNote": "keep-me"
+        },
+        "manifestRemoved": {
+          "animations": [
+            "victory",
+            "newOutfit",
+            "summon",
+            "heroes"
+          ],
+          "weightChannels": 1,
+          "externalImages": 1,
+          "externalBuffers": 1,
+          "strippedExtras": [
+            "extras.audioTracks",
+            "extras.voiceClips",
+            "extras.borrowedVideos",
+            "extras.lipSync",
+            "asset.extras.lipRecording",
+            "scenes[0].extras.voiceClips",
+            "nodes[5].extras.audioClip"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "clip": "idle",
+          "steps": 30,
+          "joints": 4,
+          "changedJoints": 2,
+          "finite": true,
+          "maxDelta": 0.7173560637686514
+        },
+        {
+          "clip": "nod",
+          "steps": 30,
+          "joints": 4,
+          "changedJoints": 1,
+          "finite": true,
+          "maxDelta": 0.24740395881746924
+        },
+        {
+          "clip": "wave",
+          "steps": 30,
+          "joints": 4,
+          "changedJoints": 1,
+          "finite": true,
+          "maxDelta": 0.7173560637686514
+        },
+        {
+          "clip": "idle",
+          "steps": 30,
+          "joints": 4,
+          "changedJoints": 2,
+          "finite": true,
+          "maxDelta": 0.7173560637686514
+        }
+      ]
+    },
+    "mmd": {
+      "info": {
+        "ready": true,
+        "shotName": "full",
+        "time": 0.5,
+        "toon": false,
+        "camera": [
+          2.1,
+          1.35,
+          3
+        ],
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "webgl2": true
+        },
+        "rulerMeta": {
+          "name": "ruler-stage.glb",
+          "provenance": "KANATA lab self-made procedural geometry; units are meters; +Z is forward",
+          "license": "PolyForm Noncommercial 1.0.0 (project) / self-made",
+          "bytes": 42880,
+          "sha256": "2c0a0c4912cf0e5cf7db497773c3154f95312b755fe25a9aba5d7289cc9d6f9e",
+          "dimensionsMeters": {
+            "ground": [
+              4,
+              0,
+              4
+            ],
+            "ruler": 1,
+            "rulerSegments": 0.1,
+            "referencePost": 1.6,
+            "stepHeight": 0.16,
+            "cube": 0.5,
+            "forwardArrow": 1
+          },
+          "structure": {
+            "ok": true,
+            "errors": []
+          },
+          "describe": {
+            "filename": "ruler-stage.glb",
+            "bytes": 42880,
+            "sha256": "2c0a0c4912cf0e5cf7db497773c3154f95312b755fe25a9aba5d7289cc9d6f9e",
+            "asset": {
+              "version": "2.0",
+              "generator": "KANATA lab self-made ruler stage (meters)"
+            },
+            "sceneCount": 1,
+            "nodeCount": 1,
+            "meshCount": 1,
+            "meshes": [
+              {
+                "index": 0,
+                "name": "RulerStage",
+                "primitives": 1,
+                "morphTargets": 0,
+                "morphTargetNames": [],
+                "skinned": false
+              }
+            ],
+            "skins": [],
+            "animations": [],
+            "animationNames": [],
+            "materials": 1,
+            "materialNames": [
+              "StageVertexColor"
+            ],
+            "images": 0,
+            "textures": 0,
+            "externalUris": [],
+            "extensionsUsed": [],
+            "extensionsRequired": [],
+            "rootExtensionKeys": [],
+            "animationNamesRaw": [],
+            "morphWeightChannels": 0,
+            "totalBinBytes": 41616
+          }
+        },
+        "avatarMeta": {
+          "heightMeters": 1.702,
+          "bytes": 238704
+        },
+        "assumptions": {
+          "onlineInitialScale": 10,
+          "mmdUnitMeters": 0.08,
+          "unitNote": "常见 MMD 尺度约定为 1 单位≈0.08m；在线工具内部显示单位未实测，需在获得授权 PMX/VMD 后复核",
+          "onlineToonNote": "在线页面的三渲二具体参数（轮廓深浅、阴影阈值等）未取得，本页仅使用本地 Three.js 近似"
+        },
+        "checklist": [
+          {
+            "step": 1,
+            "action": "确认本地 PMX/PMD 角色、VMD 动作与舞台 GLB 的许可允许在该在线工具及本项目中使用，未获准素材不上传",
+            "status": "blocked-no-authorized-input"
+          },
+          {
+            "step": 2,
+            "action": "打开 MMD 在线动画工作室 V4.1（不下载或分发其页面资源），选择本地角色 PMX/PMD 与 VMD 动作",
+            "status": "not-run-no-network"
+          },
+          {
+            "step": 3,
+            "action": "导入自制或获准的 GLB 舞台，记录界面初始 10 倍缩放与最终显示比例；注意灯光、动画、物理不随舞台导入",
+            "status": "local-simulation-only"
+          },
+          {
+            "step": 4,
+            "action": "用已知 1.000m 刻度尺、1.600m 参考柱、0.160m 台阶和接地点核对舞台缩放与朝向；不用在线舞台判断真实地图尺度或碰撞",
+            "status": "local-ruler-verified-online-untested"
+          },
+          {
+            "step": 5,
+            "action": "设置同一动作时刻的全身与近景机位，记录可见的相机、时间、三渲二参数；工具不显示的参数记作估计或未知",
+            "status": "local-camera-recorded-online-unknown"
+          },
+          {
+            "step": 6,
+            "action": "用同一机位参数在离线 Three.js 复拍并比较构图、遮挡、准备时间；只复用分镜信息，不把录制视频当游戏实时画面",
+            "status": "local-reshoot-verified"
+          }
+        ],
+        "onlineToolVisited": false
+      },
+      "shotRecord": {
+        "schema": "kanata.mmd-local-shot/1",
+        "name": "full",
+        "clip": "Idle",
+        "time": 0.5,
+        "camera": {
+          "position": [
+            2.1,
+            1.35,
+            3
+          ],
+          "target": [
+            0,
+            0.86,
+            0
+          ],
+          "fov": 32,
+          "aspect": 1.5
+        },
+        "toon": {
+          "mode": "local-three-toon-approx",
+          "steps": 3,
+          "outline": false,
+          "note": "近似三渲二阶梯明暗；不是 MMD 在线工具或 MMD 着色器参数",
+          "enabled": false
+        },
+        "onlineUnknown": [
+          "onlineInitialScaleRealUnit",
+          "onlineCameraUi",
+          "onlineToonParameters",
+          "onlinePhysics"
+        ]
+      },
+      "restoredDiffRatio": 0
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "screenshots": [
+    "test-results\\actors\\browser\\showcase-wave-full.png",
+    "test-results\\actors\\browser\\showcase-wave-close.png",
+    "test-results\\actors\\browser\\showcase-wave-full-restored.png",
+    "test-results\\actors\\browser\\avatar-raiseArm-vrm-mtoon.png",
+    "test-results\\actors\\browser\\avatar-bendKnee-side.png",
+    "test-results\\actors\\browser\\avatar-blink-face.png",
+    "test-results\\actors\\browser\\avatar-smile-face.png",
+    "test-results\\actors\\browser\\avatar-relaxed-glb.png",
+    "test-results\\actors\\browser\\locomotion-slope.png",
+    "test-results\\actors\\browser\\flower-side-contact.png",
+    "test-results\\actors\\browser\\flower-front-contact.png",
+    "test-results\\actors\\browser\\thirdperson-slope.png",
+    "test-results\\actors\\browser\\thirdperson-first-person.png",
+    "test-results\\actors\\browser\\crowd-16.png",
+    "test-results\\actors\\browser\\filter-viewer-idle.png",
+    "test-results\\actors\\browser\\mmd-local-full.png",
+    "test-results\\actors\\browser\\mmd-local-close-toon.png",
+    "test-results\\actors\\browser\\mmd-local-full-restored.png"
+  ],
+  "pass": true
+}

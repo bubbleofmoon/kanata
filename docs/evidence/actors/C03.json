@@ -1,0 +1,603 @@
+{
+  "asset": {
+    "bytes": 238704,
+    "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+    "giverHeight": 1.702,
+    "receiverHeight": 1.59988,
+    "receiverScale": 0.94
+  },
+  "timeline": {
+    "duration": 4,
+    "giverReachStart": 0.6,
+    "receiverReachStart": 0.9,
+    "contactStart": 1.4,
+    "transferTime": 1.5,
+    "releaseTime": 1.6,
+    "receiverHoldTime": 2.2,
+    "giverRetractDone": 2.3,
+    "meetingPoint": [
+      0,
+      1.2,
+      0
+    ],
+    "giverRoot": [
+      0,
+      0,
+      -0.39
+    ],
+    "receiverRoot": [
+      0,
+      0,
+      0.39
+    ],
+    "receiverScale": 0.94,
+    "holdPoint": [
+      0,
+      1.12,
+      0.15
+    ]
+  },
+  "playback": {
+    "frames": 241,
+    "duration": 4,
+    "dt": 0.016666666666666666,
+    "bouquetInstances": 1,
+    "ownerBeforeTransfer": [
+      "giver"
+    ],
+    "ownerAfterTransfer": [
+      "receiver"
+    ],
+    "finalOwner": "receiver",
+    "confirmed": true,
+    "events": [
+      {
+        "type": "deliver",
+        "source": "performance",
+        "taskId": "flower-order-1",
+        "recipient": "bench",
+        "time": 1.5
+      }
+    ],
+    "eventCount": 1,
+    "contactWindow": {
+      "start": 1.4,
+      "end": 1.6
+    },
+    "maxContactGiverHandToBouquet": 1.9141791241147513e-16,
+    "maxContactReceiverHandToBouquet": 1.9141791241147513e-16,
+    "maxContactHandsDistance": 1.9141791241147513e-16,
+    "transferBouquetDelta": 0,
+    "maxBouquetFrameDelta": 0.017371653983127056,
+    "maxReachError": 0,
+    "anyReachClamped": false,
+    "endStableDelta": 0,
+    "finalStatus": "delivered",
+    "contactFrames": 13
+  },
+  "keyframes": [
+    {
+      "targetTime": 0,
+      "sampleTime": 0,
+      "owner": "giver",
+      "giverHand": [
+        -0.3133,
+        0.8987,
+        -0.347
+      ],
+      "receiverHand": [
+        0.2945,
+        0.8448,
+        0.3496
+      ],
+      "bouquet": [
+        -0.3133,
+        0.8987,
+        -0.347
+      ],
+      "giverHandToBouquet": 0,
+      "receiverHandToBouquet": 0.92607,
+      "handsDistance": 0.92607,
+      "confirmed": false,
+      "events": 0
+    },
+    {
+      "targetTime": 0.6,
+      "sampleTime": 0.6,
+      "owner": "giver",
+      "giverHand": [
+        -0.3133,
+        0.8987,
+        -0.347
+      ],
+      "receiverHand": [
+        0.2945,
+        0.8448,
+        0.3496
+      ],
+      "bouquet": [
+        -0.3133,
+        0.8987,
+        -0.347
+      ],
+      "giverHandToBouquet": 0,
+      "receiverHandToBouquet": 0.92607,
+      "handsDistance": 0.92607,
+      "confirmed": false,
+      "events": 0
+    },
+    {
+      "targetTime": 0.9,
+      "sampleTime": 0.9,
+      "owner": "giver",
+      "giverHand": [
+        -0.2142,
+        0.994,
+        -0.2372
+      ],
+      "receiverHand": [
+        0.2945,
+        0.8448,
+        0.3496
+      ],
+      "bouquet": [
+        -0.2142,
+        0.994,
+        -0.2372
+      ],
+      "giverHandToBouquet": 0,
+      "receiverHandToBouquet": 0.79081,
+      "handsDistance": 0.79081,
+      "confirmed": false,
+      "events": 0
+    },
+    {
+      "targetTime": 1.4,
+      "sampleTime": 1.4,
+      "owner": "giver",
+      "giverHand": [
+        0,
+        1.2,
+        0
+      ],
+      "receiverHand": [
+        0,
+        1.2,
+        0
+      ],
+      "bouquet": [
+        0,
+        1.2,
+        0
+      ],
+      "giverHandToBouquet": 0,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0,
+      "confirmed": false,
+      "events": 0
+    },
+    {
+      "targetTime": 1.5,
+      "sampleTime": 1.5,
+      "owner": "receiver",
+      "giverHand": [
+        0,
+        1.2,
+        0
+      ],
+      "receiverHand": [
+        0,
+        1.2,
+        0
+      ],
+      "bouquet": [
+        0,
+        1.2,
+        0
+      ],
+      "giverHandToBouquet": 0,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0,
+      "confirmed": true,
+      "events": 1
+    },
+    {
+      "targetTime": 1.6,
+      "sampleTime": 1.6,
+      "owner": "receiver",
+      "giverHand": [
+        0,
+        1.2,
+        0
+      ],
+      "receiverHand": [
+        0,
+        1.2,
+        0
+      ],
+      "bouquet": [
+        0,
+        1.2,
+        0
+      ],
+      "giverHandToBouquet": 0,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0,
+      "confirmed": true,
+      "events": 1
+    },
+    {
+      "targetTime": 2.2,
+      "sampleTime": 2.2,
+      "owner": "receiver",
+      "giverHand": [
+        -0.2959,
+        0.9154,
+        -0.3278
+      ],
+      "receiverHand": [
+        0,
+        1.12,
+        0.15
+      ],
+      "bouquet": [
+        0,
+        1.12,
+        0.15
+      ],
+      "giverHandToBouquet": 0.59812,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0.59812,
+      "confirmed": true,
+      "events": 1
+    },
+    {
+      "targetTime": 2.3,
+      "sampleTime": 2.3,
+      "owner": "receiver",
+      "giverHand": [
+        -0.3133,
+        0.8987,
+        -0.347
+      ],
+      "receiverHand": [
+        0,
+        1.12,
+        0.15
+      ],
+      "bouquet": [
+        0,
+        1.12,
+        0.15
+      ],
+      "giverHandToBouquet": 0.62783,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0.62783,
+      "confirmed": true,
+      "events": 1
+    },
+    {
+      "targetTime": 3.9,
+      "sampleTime": 3.9,
+      "owner": "receiver",
+      "giverHand": [
+        -0.3133,
+        0.8987,
+        -0.347
+      ],
+      "receiverHand": [
+        0,
+        1.12,
+        0.15
+      ],
+      "bouquet": [
+        0,
+        1.12,
+        0.15
+      ],
+      "giverHandToBouquet": 0.62783,
+      "receiverHandToBouquet": 0,
+      "handsDistance": 0.62783,
+      "confirmed": true,
+      "events": 1
+    }
+  ],
+  "cancelBefore": {
+    "timeAtCancel": 0.8000000000000008,
+    "beforeConfirmed": false,
+    "canceledState": {
+      "owner": "giver",
+      "confirmed": false,
+      "events": 0,
+      "status": "canceled-before-handoff"
+    },
+    "fallback": {
+      "owner": "receiver",
+      "confirmed": true,
+      "events": [
+        {
+          "type": "deliver",
+          "source": "text-fallback",
+          "taskId": "flower-order-1",
+          "recipient": "bench",
+          "time": 0.8000000000000008
+        }
+      ],
+      "fallbackConfirmedNow": true,
+      "status": "delivered"
+    },
+    "fallbackAgain": {
+      "confirmed": true,
+      "events": 1,
+      "fallbackConfirmedNow": false
+    }
+  },
+  "interruptAfter": {
+    "atInterrupt": {
+      "time": 1.9999999999999978,
+      "owner": "receiver",
+      "confirmed": true,
+      "events": [
+        {
+          "type": "deliver",
+          "source": "performance",
+          "taskId": "flower-order-1",
+          "recipient": "platform",
+          "time": 1.5
+        }
+      ]
+    },
+    "interrupted": {
+      "owner": "receiver",
+      "confirmed": true,
+      "events": 1,
+      "status": "delivered",
+      "playing": false
+    },
+    "replayStart": {
+      "owner": "giver",
+      "confirmed": true,
+      "eventsBefore": 1,
+      "confirmedBefore": true
+    },
+    "afterReplay": {
+      "time": 3.9999999999999907,
+      "owner": "receiver",
+      "confirmed": true,
+      "events": [
+        {
+          "type": "deliver",
+          "source": "performance",
+          "taskId": "flower-order-1",
+          "recipient": "platform",
+          "time": 1.5
+        }
+      ],
+      "status": "performing",
+      "bouquetInstances": 1
+    }
+  },
+  "replayFlow": {
+    "afterFirstRun": {
+      "confirmed": true,
+      "events": [
+        {
+          "type": "deliver",
+          "source": "performance",
+          "taskId": "flower-order-1",
+          "recipient": "bench",
+          "time": 1.5
+        }
+      ]
+    },
+    "afterSecondRun": {
+      "confirmed": true,
+      "events": [
+        {
+          "type": "deliver",
+          "source": "performance",
+          "taskId": "flower-order-1",
+          "recipient": "bench",
+          "time": 1.5
+        }
+      ]
+    }
+  },
+  "platformRecipient": null,
+  "visual": [
+    {
+      "file": "test-results\\actors\\C03\\flower-side-t0.0.png",
+      "camera": "side",
+      "time": 0,
+      "owner": "giver",
+      "state": {
+        "position": [
+          3.1,
+          1.22,
+          0
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-side-t0.9.png",
+      "camera": "side",
+      "time": 0.9,
+      "owner": "giver",
+      "state": {
+        "position": [
+          3.1,
+          1.22,
+          0
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-side-t1.5.png",
+      "camera": "side",
+      "time": 1.5,
+      "owner": "receiver",
+      "state": {
+        "position": [
+          3.1,
+          1.22,
+          0
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-side-t2.0.png",
+      "camera": "side",
+      "time": 2,
+      "owner": "receiver",
+      "state": {
+        "position": [
+          3.1,
+          1.22,
+          0
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-side-t3.9.png",
+      "camera": "side",
+      "time": 3.9,
+      "owner": "receiver",
+      "state": {
+        "position": [
+          3.1,
+          1.22,
+          0
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-front-t0.0.png",
+      "camera": "front",
+      "time": 0,
+      "owner": "giver",
+      "state": {
+        "position": [
+          2.2,
+          1.5,
+          2.4
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-front-t0.9.png",
+      "camera": "front",
+      "time": 0.9,
+      "owner": "giver",
+      "state": {
+        "position": [
+          2.2,
+          1.5,
+          2.4
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-front-t1.5.png",
+      "camera": "front",
+      "time": 1.5,
+      "owner": "receiver",
+      "state": {
+        "position": [
+          2.2,
+          1.5,
+          2.4
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-front-t2.0.png",
+      "camera": "front",
+      "time": 2,
+      "owner": "receiver",
+      "state": {
+        "position": [
+          2.2,
+          1.5,
+          2.4
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    },
+    {
+      "file": "test-results\\actors\\C03\\flower-front-t3.9.png",
+      "camera": "front",
+      "time": 3.9,
+      "owner": "receiver",
+      "state": {
+        "position": [
+          2.2,
+          1.5,
+          2.4
+        ],
+        "target": [
+          0,
+          1.05,
+          0
+        ],
+        "fov": 34
+      }
+    }
+  ],
+  "limits": [
+    "两名角色复用同一套 KANATA 自制骨架，接收方仅缩放 0.94；缺少第二套不同骨架/真实 VRM 与授权动作，跨骨架重定向未测",
+    "没有自录手部参考素材（未取得授权视频），握点与关键帧为程序定义"
+  ]
+}

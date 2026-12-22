@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANATA · 送花委托分支预演 #57</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; min-height: 100%; background: #1a1f27; color: #edf1f6; }
+  body { display: flex; justify-content: center; padding: 24px 12px; box-sizing: border-box; }
+  #app { width: min(860px, 100%); }
+  h1 { font-size: 18px; margin: 0 0 8px; }
+  .hint { font-size: 12px; color: #93a4ba; line-height: 1.5; margin-bottom: 12px; }
+  #panel { background: #202733; border: 1px solid #3b485a; border-radius: 12px; padding: 16px; }
+  #transcript { min-height: 180px; line-height: 1.8; font-size: 14px; white-space: pre-wrap; }
+  #transcript .line { padding: 4px 0; border-bottom: 1px dashed #2e3948; }
+  #choices { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+  button { background: #2a3545; color: #edf1f6; border: 1px solid #4b5c72; border-radius: 7px; padding: 7px 10px; cursor: pointer; font-size: 13px; text-align: left; }
+  button:hover { background: #34445a; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; align-items: center; }
+  #state { white-space: pre-wrap; font-family: Consolas, monospace; font-size: 11px; color: #bfd0e4; background: #121821; border-radius: 8px; padding: 9px; margin-top: 12px; }
+  #hidden-note { display: none; color: #9fb2c8; font-size: 13px; padding: 12px 0; }
+  body.collapsed #transcript, body.collapsed #choices { display: none; }
+  body.collapsed #hidden-note { display: block; }
+</style>
+</head>
+<body>
+<div id="app">
+  <h1>送花委托 · 分支预演（#57）</h1>
+  <div class="hint">编辑 <code>lab/story/content/flowers.story</code> 后运行 <code>node lab/story/tools/build.mjs</code> 重建；剧情只通过意图读写唯一任务状态。支持返回上一节点、暂时收起与重复对话，不会重复给花或交付。</div>
+  <div id="panel">
+    <div id="transcript"></div>
+    <div id="hidden-note">对话已暂时收起，任务进度保持不变。</div>
+    <div id="choices"></div>
+    <div class="row">
+      <button id="back">返回上一节点</button>
+      <button id="collapse">暂时收起</button>
+      <button id="expand">重新显示</button>
+      <button id="restart">重新开始对话（保留进度）</button>
+      <button id="new-session">新任务（重置演示状态）</button>
+    </div>
+    <div id="state"></div>
+  </div>
+</div>
+<!--app-->
+</body>
+</html>

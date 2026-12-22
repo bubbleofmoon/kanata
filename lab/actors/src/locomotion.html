@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANATA · 人形走停与足滑 #53</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; height: 100%; background: #1c2129; color: #edf1f6; overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; }
+  #ui { position: fixed; left: 12px; top: 12px; width: 320px; max-height: calc(100vh - 24px); overflow: auto;
+        background: rgba(17,21,28,.9); border: 1px solid #3d4858; border-radius: 10px; padding: 12px; box-sizing: border-box; font-size: 12px; }
+  h1 { font-size: 15px; margin: 0 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; align-items: center; }
+  button { background: #2a3545; color: #edf1f6; border: 1px solid #4b5c72; border-radius: 6px; padding: 5px 8px; cursor: pointer; font-size: 12px; }
+  button.active { background: #4d7fb5; border-color: #96bfeb; }
+  #metrics { white-space: pre-wrap; font-family: Consolas, monospace; font-size: 11px; color: #c2d3e6; background: #10151d; border-radius: 6px; padding: 7px; margin-top: 6px; }
+  .hint { color: #92a3b8; line-height: 1.45; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="ui">
+  <h1>人形走停与足滑 · #53</h1>
+  <div class="hint">自制蒙皮样件与自制 Idle/Walk 动作（真实 VRM/VRMA 未接入）。WASD 移动，松手停步；S 可倒退。</div>
+  <div class="row">
+    <button id="terrain-flat" class="active">平路</button>
+    <button id="terrain-slope">8° 坡</button>
+  </div>
+  <div class="row">
+    <button id="sync-on">步频随速度同步</button>
+    <button id="sync-off" class="active">固定步频（对照）</button>
+  </div>
+  <div class="row">
+    <label>速度 <input id="speed" type="range" min="0.4" max="1.2" step="0.05" value="1"></label>
+    <span id="speed-label">1.00 m/s</span>
+  </div>
+  <div class="row">
+    <button id="run-test">自动往返测量</button>
+    <button id="reset">复位</button>
+  </div>
+  <div id="metrics">加载中…</div>
+</div>
+<!--app-->
+</body>
+</html>

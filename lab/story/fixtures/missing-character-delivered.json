@@ -1,0 +1,14 @@
+{
+  "saveVersion": 2,
+  "contentVersion": "1.0.0",
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "task": {
+    "taskId": "flower-order-1",
+    "phase": "delivered",
+    "accepted": true,
+    "recipient": "removed-passenger",
+    "delivered": true,
+    "letters": ["removed-passenger"],
+    "seenLetters": ["removed-passenger"]
+  }
+}

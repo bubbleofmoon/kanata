@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C10 · 自制立体表面试验</title>
+<style>
+  html,body{margin:0;height:100%;background:#19212b;color:#eef2f7;font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+  #ui{position:fixed;left:12px;top:12px;z-index:2;background:#0f151ddd;padding:12px;border-radius:10px;max-width:340px}
+  h1{font-size:15px;margin:0 0 6px}.warn{color:#ffd17a;font-size:12px}
+  button{background:#2c6fb7;color:#fff;border:0;border-radius:6px;padding:7px 11px;cursor:pointer;margin:6px 0}
+  #stats{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#cfe0f5}
+</style>
+</head>
+<body>
+<!--notice-->
+<div id="ui">
+  <h1>C10 · 立体像对表面估计（自制样例）</h1>
+  <p class="warn">自制立体对/相机/检查点；非实测，非 ASP；结果不是裸地地形。</p>
+  <button id="toggle-stereo">启用/撤下立体地表层</button>
+  <p>对照既有粗裸地格网；保留低置信、空洞与左右不一致区域。</p>
+  <div id="stats"></div>
+</div>
+<!--app-->
+</body>
+</html>

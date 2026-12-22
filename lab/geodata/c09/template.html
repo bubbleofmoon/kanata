@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C09 · 正射与裸地格网试验（自制样例）</title>
+<style>
+  html,body{margin:0;height:100%;background:#1b2028;color:#eef2f7;font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+  #ui{position:fixed;left:12px;top:12px;z-index:2;background:#141920dd;padding:12px 14px;border-radius:10px;max-width:360px}
+  #ui h1{font-size:15px;margin:0 0 6px}
+  #ui p{margin:4px 0;color:#c7d1df;font-size:12px}
+  button{background:#2c6fb7;color:#fff;border:0;border-radius:6px;padding:7px 12px;cursor:pointer;margin:6px 0}
+  .warn{color:#ffd17a}
+  #stats{font-family:ui-monospace,Consolas,monospace;font-size:12px;margin-top:6px}
+  canvas{display:block}
+</style>
+</head>
+<body>
+<!--notice-->
+<div id="ui">
+  <h1>C09 · 正射影像 + 裸地格网（自制样例）</h1>
+  <p class="warn">自制像素/格网/检查点，仅验证算法与开关，不是实测，不可用于验收。</p>
+  <button id="toggle-layer">启用/撤销正射补件层</button>
+  <p>同机位比较启用前后：基础模型（2 栋 + 道路）与新增 1 栋（DSM-裸地高度候选）。</p>
+  <div id="stats"></div>
+</div>
+<!--app-->
+</body>
+</html>

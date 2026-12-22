@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "accepted": true,
+  "holding": false,
+  "delivered": true,
+  "target": "platform",
+  "readLetters": ["platform"]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C15 · 可复用植被库（自制模板）</title>
+<style>
+  html,body{margin:0;height:100%;background:#1a232c;color:#eef2f7;font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+  #ui{position:fixed;left:12px;top:12px;z-index:2;background:#0c131bdd;padding:12px;border-radius:10px;max-width:370px}
+  h1{font-size:15px;margin:0 0 6px}.warn{color:#ffd17a;font-size:12px}
+  button{background:#2c6fb7;color:#fff;border:0;border-radius:6px;padding:6px 10px;margin:3px 3px 3px 0;cursor:pointer}
+  button.on{background:#2f8f5b}
+  #stats{font-family:ui-monospace,Consolas,monospace;font-size:11px;color:#cfe0f5;white-space:pre-wrap;margin-top:6px}
+</style>
+</head>
+<body>
+<!--notice-->
+<div id="ui">
+  <h1>C15 · 可复用植被库（自制模板与种子）</h1>
+  <p class="warn">非真实树种认定；未知/无依据处留空；只有作者指定且当季开花的 1 株显示花/落瓣/投影。</p>
+  <div>
+    <button data-season="spring">春</button>
+    <button data-season="summer">夏</button>
+    <button data-style="white">白模</button>
+    <button data-style="restored">还原</button>
+    <button data-style="free">自由演绎</button>
+  </div>
+  <div>
+    <button data-view="0">近看</button>
+    <button data-view="1">沿街</button>
+    <button data-view="2">回望</button>
+    <button data-view="3">路口</button>
+  </div>
+  <div id="stats"></div>
+</div>
+<!--app-->
+</body>
+</html>

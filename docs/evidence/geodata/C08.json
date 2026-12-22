@@ -1,0 +1,370 @@
+{
+  "ticket": "C08",
+  "generatedAt": "2026-12-22T12:49:07.311Z",
+  "factClass": "synthetic-self-made",
+  "disclaimer": "输入为自制手绘风格栅格，非授权截图或实地地图；高度为未知/估算；无人工校对，人工耗时未测。",
+  "startup": {
+    "realInputPresent": false,
+    "humanProofreaderAvailable": false,
+    "missing": [
+      "授权离线截图或手绘栅格",
+      "可校对路口/建筑/比例的人员",
+      "真实直接描图与修线耗时记录"
+    ],
+    "syntheticFallback": "固定种子生成含弯道、T 岔口、院落空洞、文字遮挡与模糊平面交叉的自制栅格"
+  },
+  "source": {
+    "id": "c08-self-raster",
+    "kind": "synthetic-self-made",
+    "label": "自制样例（非实测，不可冒充实测）",
+    "what": "512x512 自制手绘风格路口图（0.2 米/像素，局部原点 256,256）",
+    "units": "像素/局部米制",
+    "origin": "本次由 lab/geodata 脚本按固定种子生成",
+    "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+    "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+    "sha256": "43a0b33bfe7e78789735f1524b33133d0d8ce180b13ac94356270e51c32d0b02",
+    "size": [
+      512,
+      512
+    ],
+    "scaleMPerPx": 0.2,
+    "originPx": [
+      256,
+      256
+    ],
+    "features": [
+      "弯道主路",
+      "T 岔口",
+      "院落空洞",
+      "文字遮挡",
+      "疑似平面交叉（真值不连通）",
+      "树冠"
+    ]
+  },
+  "extraction": {
+    "algorithm": "颜色分类→形态学清理→Zhang-Suen 细化→骨架图追踪→RDP 简化；建筑用像素边链边界追踪",
+    "milliseconds": 181.3,
+    "roadMaskPixels": 22311,
+    "skeletonPixels": 924,
+    "edgeCount": 7,
+    "junctionCount": 2,
+    "buildingObjectCount": 4
+  },
+  "metrics": {
+    "roadDistance": {
+      "gtToExtracted": {
+        "meanM": 0.384,
+        "p95M": 2.23,
+        "maxM": 6.389
+      },
+      "extractedToGt": {
+        "meanM": 0.103,
+        "p95M": 0.691,
+        "maxM": 1.204
+      },
+      "toleranceM": 0.45
+    },
+    "buildings": [
+      {
+        "gtId": "b1-courtyard",
+        "matchedId": "building-self-2",
+        "detectedHole": true,
+        "expectedHole": true,
+        "centroidErrorM": 0,
+        "vertexCount": 4,
+        "holeVertexCount": 5,
+        "iou": 0.997
+      },
+      {
+        "gtId": "b2-solid",
+        "matchedId": "building-self-3",
+        "detectedHole": false,
+        "expectedHole": false,
+        "centroidErrorM": 0,
+        "vertexCount": 4,
+        "holeVertexCount": 0,
+        "iou": 1
+      },
+      {
+        "gtId": "b3-solid",
+        "matchedId": "building-self-1",
+        "detectedHole": false,
+        "expectedHole": false,
+        "centroidErrorM": 0,
+        "vertexCount": 4,
+        "holeVertexCount": 0,
+        "iou": 1
+      }
+    ],
+    "topology": {
+      "expectedForkAtPx": [
+        270,
+        270
+      ],
+      "candidateFork": {
+        "id": "junction-fork-1",
+        "px": [
+          278.333,
+          262.333
+        ],
+        "world": [
+          4.467,
+          1.267
+        ],
+        "degree": 3,
+        "kind": "junction",
+        "autoConnected": true,
+        "needsReview": false,
+        "note": "T 形/岔口候选"
+      },
+      "forkErrorM": 2.265,
+      "ambiguousPlanarCrossings": [
+        {
+          "id": "junction-crossing-2",
+          "px": [
+            207.25,
+            315.5
+          ],
+          "world": [
+            -9.75,
+            11.9
+          ],
+          "autoConnected": false,
+          "expectedTruth": "平面交叉但真值为不连通（跨线/隧道）",
+          "falseConnection": false,
+          "note": "已标记 needsReview 且不自动连通；需人工确认或分层资料"
+        }
+      ],
+      "occlusionGaps": [
+        {
+          "id": "gap-text-occlusion-1",
+          "endpoints": [
+            2,
+            4
+          ],
+          "endpointPx": [
+            [
+              309,
+              142
+            ],
+            [
+              291,
+              203
+            ]
+          ],
+          "midpointPx": [
+            300,
+            172.5
+          ],
+          "midpointWorld": [
+            8.8,
+            -16.7
+          ],
+          "reason": "text-overlay-occlusion",
+          "action": "候选保留断口；不猜测被遮挡的边"
+        }
+      ],
+      "missedConnectionsCandidate": 1,
+      "falseConnectionsCandidate": 0,
+      "courtyardHolesExpected": 1,
+      "courtyardHolesDetected": 1,
+      "falseMerges": 0
+    },
+    "correctionChecks": {
+      "movedOneJunctionPoint": true,
+      "affectedEdgeIds": [
+        "edge-3",
+        "edge-4",
+        "edge-5"
+      ],
+      "unaffectedObjectsUnchanged": true,
+      "forkAfterWorld": [
+        2.8,
+        2.8
+      ],
+      "forkAfterErrorM": 0,
+      "endpointReachBefore": [
+        false,
+        true
+      ],
+      "endpointReachAfter": [
+        true,
+        true
+      ],
+      "gapConnectedBefore": false,
+      "gapConnectedAfter": true
+    },
+    "human": {
+      "correctionMinutes": null,
+      "directTraceMinutes": null,
+      "status": "未测：无人工校对与描图计时"
+    },
+    "costConclusion": "算法提取耗时已自动记录；修线 vs 直接描图的人工分钟数未测，不能判定是否低于直接描图。"
+  },
+  "checks": {
+    "roadMeanWithinTolerance": true,
+    "forkDetected": true,
+    "ambiguousCrossingFlaggedNotConnected": true,
+    "textGapDetectedNotBridgedInCandidate": true,
+    "correctionBridgesGap": true,
+    "movingOnePointOnlyAffectsIncidentEdges": true,
+    "courtyardHoleDetected": true,
+    "buildingsExtracted": true,
+    "editableLayersExported": true,
+    "humanCorrectionMinutesMeasured": false,
+    "humanDirectTraceMinutesMeasured": false,
+    "offlineHtmlStaticPass": true,
+    "browserChecksPass": true
+  },
+  "stopDecision": {
+    "triggeredPartially": true,
+    "reason": "启动条件中“有人能校对路口、建筑与比例”和真实授权栅格未满足；高度与人工耗时保持未知，只到可编辑候选/修正层，不宣称完整验收通过。",
+    "nextMinimum": [
+      "提供授权栅格与局部原点/比例",
+      "由人工校对岔口、遮挡边和院落，记录修线与直接描图分钟数",
+      "确认交叉处是否连通以及建筑高度依据"
+    ]
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c08/C08-junction.html",
+    "htmlBytes": 536730,
+    "sourcePng": "lab/geodata/dist/c08/source-self-made.png",
+    "candidateTiled": "lab/geodata/dist/c08/candidate.tiled.json",
+    "correctedTiled": "lab/geodata/dist/c08/corrected.tiled.json",
+    "correctedGeoJson": "lab/geodata/dist/c08/corrected.geojson",
+    "corrections": "lab/geodata/dist/c08/corrections.json"
+  },
+  "browserReport": {
+    "label": "C08 离线步行与对象图核对",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "selfTest": {
+        "passed": true,
+        "allWalkable": true,
+        "junctionVisited": true,
+        "reachedBranchEnd": true,
+        "steps": 609,
+        "end": [
+          20.66,
+          -38.03
+        ],
+        "objects": [
+          "edge-1",
+          "edge-2",
+          "edge-3",
+          "edge-4",
+          "edge-5",
+          "edge-7",
+          "edge-8",
+          "edge-bridge-corr-1",
+          "junction-fork-1",
+          "junction-crossing-2"
+        ],
+        "crossableByGraph": true
+      },
+      "walked": {
+        "a": {
+          "allWalkable": true,
+          "junctionVisited": true,
+          "reachedBranchEnd": true,
+          "steps": 609,
+          "end": [
+            20.66,
+            -38.03
+          ]
+        },
+        "beforeLook": {
+          "x": 20.660080447828662,
+          "z": -38.03228744028476,
+          "yaw": 0,
+          "walkable": true
+        },
+        "afterLook": {
+          "x": 20.660080447828662,
+          "z": -38.03228744028476,
+          "yaw": 3.141592653589793,
+          "walkable": true
+        }
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "selfTestPassed": true,
+        "walkedThroughJunction": true,
+        "lookedBackYawChanged": true,
+        "walkableChecked": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c08/C08-junction.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 536730
+    }
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:07.315Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": [
+      {
+        "id": "c08-self-raster",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "自绘栅格与真值",
+        "units": "像素/局部米制",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性"
+      }
+    ],
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    }
+  }
+}

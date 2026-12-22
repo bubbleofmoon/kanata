@@ -1,0 +1,1050 @@
+{
+  "ticket": "C12",
+  "generatedAt": "2026-12-22T12:49:11.105Z",
+  "factClass": "real-readonly-simple-snapshot + self-made-semantic-fixture",
+  "disclaimer": "真实部分是仓库只读 PLATEAU 2024 精简快照（71 栋 LOD1，无 LOD2/材质/表面语义）；完整 CityGML 包缺失，未下载；自制 CityGML 仅验证解析与报错路径。",
+  "startup": {
+    "realModelPresent": "精简快照存在；完整 CityGML/3D Tiles 不在工作树",
+    "selectedBuilding": {
+      "sourceId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+      "base": 19.2,
+      "height": 10.4,
+      "distanceToMainRoadM": 15.517
+    },
+    "cityGmlRealStatus": {
+      "localFullPackagePresent": false,
+      "documentedSource": "https://assets.cms.plateau.reearth.io/assets/24/fdd285-69b7-4ded-acab-5182de9a966a/14204_kamakura-shi_city_2024_citygml_1_op.zip",
+      "documentedSizeApproxMB": 469,
+      "documentedCrs": "EPSG:6697（纬度、经度、标高）",
+      "status": "STOP_无完整本地 CityGML；仅用精简快照 + 自制 CityGML 样验证结构/报错路径",
+      "reasons": [
+        "469 MB 原包不在本工作树，未下载",
+        "无法在此核验真实 LOD2 表面语义/材质是否保留",
+        "未安装 PLATEAU SDK/Unity"
+      ]
+    },
+    "missing": [
+      "完整本地 CityGML 包（约 469 MB）",
+      "真实 LOD2 表面语义与材质",
+      "PLATEAU SDK/Unity（未安装）"
+    ]
+  },
+  "realSnapshot": {
+    "source": "Kamakura City / MLIT PLATEAU 2024, 52397460 LOD1",
+    "crs": "EPSG:6677",
+    "origin": [
+      -30122.206285009186,
+      -76876.36540315981
+    ],
+    "buildingCount": 71,
+    "uniqueIds": 71,
+    "heightRange": [
+      3,
+      16.4
+    ],
+    "baseRange": [
+      9.48,
+      31.88
+    ],
+    "documentedSha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+    "actualSha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+    "hashMatchesDocumented": true,
+    "fieldsPresent": [
+      "id",
+      "footprint",
+      "height",
+      "base"
+    ],
+    "fieldsAbsentForSemantics": [
+      "roofSurface/wallSurface/gml:id 表面级语义",
+      "LOD2 几何",
+      "用途/名称/地址",
+      "材质与贴图",
+      "原始 CityGML 包内 attributes"
+    ]
+  },
+  "exported": {
+    "files": {
+      "base": {
+        "file": "lab/geodata/dist/c12/base.glb",
+        "bytes": 34288,
+        "exportMs": 8.7,
+        "reloadMs": 9.2
+      },
+      "edited": {
+        "file": "lab/geodata/dist/c12/edited.glb",
+        "bytes": 35616,
+        "exportMs": 3
+      },
+      "undone": {
+        "file": "lab/geodata/dist/c12/undone.glb",
+        "bytes": 35544,
+        "exportMs": 1.8,
+        "reloadMs": 2.6
+      }
+    },
+    "glbJsonSummary": {
+      "baseNodes": 22,
+      "baseMeshes": 15,
+      "baseMaterials": 15,
+      "editedNodes": 23,
+      "editedMaterials": 15
+    },
+    "sourceMapping": [
+      {
+        "nodeName": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "sourceId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "base": 19.2,
+        "height": 10.4,
+        "distanceToMainRoadM": 15.517,
+        "parts": [
+          "wall",
+          "roof"
+        ]
+      },
+      {
+        "nodeName": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "sourceId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "base": 14.23,
+        "height": 8.8,
+        "distanceToMainRoadM": 18.676,
+        "parts": [
+          "wall",
+          "roof"
+        ]
+      },
+      {
+        "nodeName": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "sourceId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "base": 20.41,
+        "height": 10.5,
+        "distanceToMainRoadM": 19.397,
+        "parts": [
+          "wall",
+          "roof"
+        ]
+      },
+      {
+        "nodeName": "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+        "sourceId": "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+        "base": 23.37,
+        "height": 9.4,
+        "distanceToMainRoadM": 20.307,
+        "parts": [
+          "wall",
+          "roof"
+        ]
+      },
+      {
+        "nodeName": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "sourceId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "base": 29.33,
+        "height": 7.4,
+        "distanceToMainRoadM": 38.941,
+        "parts": [
+          "wall",
+          "roof"
+        ]
+      }
+    ],
+    "reloadVerification": {
+      "buildingIds": [
+        "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+        "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499"
+      ],
+      "selectedSourceId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+      "selectedExtras": {
+        "name": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "sourceId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "sourceDataset": "Kamakura City / MLIT PLATEAU 2024, 52397460 LOD1",
+        "sourceCrs": "EPSG:6677",
+        "sourceSnapshot": "examples/kamakura/data/plateau.json",
+        "license": "PLATEAU / PDL 1.0；保留出处与加工声明",
+        "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成",
+        "lod": "LOD1",
+        "baseHeight": 19.2,
+        "measuredHeight": 10.4,
+        "footprintBounds": {
+          "minX": 5.69,
+          "maxX": 19.67,
+          "minZ": -65.98,
+          "maxZ": -57.1
+        },
+        "footprintVertexCount": 6,
+        "semanticParts": [
+          "wall",
+          "roof"
+        ],
+        "realSurfaceSemanticsAvailable": false,
+        "roofType": "flat-assumed-from-LOD1",
+        "missingAttributes": [
+          "usage",
+          "name",
+          "address",
+          "LOD2 roof/wall surfaces",
+          "textures"
+        ],
+        "selfMadeTestBuilding": false,
+        "distanceToMainRoadM": 15.517,
+        "centroid": [
+          12.697,
+          -60.32
+        ]
+      },
+      "selectedBox": {
+        "min": [
+          5.69,
+          19.2,
+          -65.98
+        ],
+        "max": [
+          19.67,
+          29.6,
+          -57.1
+        ]
+      },
+      "expectedSelBox": {
+        "min": [
+          5.69,
+          19.2,
+          -65.98
+        ],
+        "max": [
+          19.67,
+          29.6,
+          -57.1
+        ]
+      },
+      "wallColor": "#c9bea9",
+      "roofColor": "#9b6a4f",
+      "coordChecks": {
+        "ctrl-origin": {
+          "actual": [
+            0,
+            0,
+            0
+          ],
+          "expected": [
+            0,
+            0,
+            0
+          ],
+          "ok": true
+        },
+        "ctrl-east-1m": {
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "expected": [
+            1,
+            0,
+            0
+          ],
+          "ok": true
+        },
+        "ctrl-south-1m": {
+          "actual": [
+            0,
+            0,
+            1
+          ],
+          "expected": [
+            0,
+            0,
+            1
+          ],
+          "ok": true
+        },
+        "ctrl-roof-height": {
+          "actual": [
+            12.6967,
+            29.6,
+            -60.32
+          ],
+          "expected": [
+            12.696666666666665,
+            29.6,
+            -60.32
+          ],
+          "ok": true
+        }
+      },
+      "wallStats": {
+        "vertexCount": 36,
+        "indexCount": 0,
+        "triangleCount": 12
+      },
+      "roofStats": {
+        "vertexCount": 12,
+        "indexCount": 0,
+        "triangleCount": 4
+      }
+    },
+    "editUndo": {
+      "edit": {
+        "part": "roof",
+        "from": "#9b6a4f",
+        "to": "#3f9c6b"
+      },
+      "editedReopenColor": "#3f9c6b",
+      "editedExtrasPreserved": true,
+      "editGeometryUnchanged": true,
+      "editedBoxUnchanged": true,
+      "wallColorUnchanged": true,
+      "undo": {
+        "restoredColor": "#9b6a4f",
+        "baseRoofColor": "#9b6a4f",
+        "stableSourceId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "geometrySame": true,
+        "undoRecord": {
+          "part": "roof",
+          "revertedTo": "#9b6a4f",
+          "from": "#3f9c6b",
+          "actor": "self-made-test"
+        }
+      }
+    },
+    "dedup": {
+      "legacyShellId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+      "iouFootprintVsBox": 0.6261,
+      "sameSourceId": true,
+      "rule": "同 sourceId 或空间 IoU 高则只保留一份主几何",
+      "primaryGeometry": "imported-semantic-LOD1",
+      "duplicateShellsRemoved": 1,
+      "primariesAfterDedup": 5,
+      "duplicateSourceIdsInGlb": 0
+    },
+    "groundChecks": [
+      {
+        "sourceId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "base": 19.2,
+        "terrainAtCentroid": 23.271,
+        "baseMinusTerrain": -4.071,
+        "note": "base 为源 LOD1 底高，坡地/中位高程与 2 米地形采样可能不同"
+      },
+      {
+        "sourceId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "base": 14.23,
+        "terrainAtCentroid": 16.047,
+        "baseMinusTerrain": -1.817,
+        "note": "base 为源 LOD1 底高，坡地/中位高程与 2 米地形采样可能不同"
+      },
+      {
+        "sourceId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "base": 20.41,
+        "terrainAtCentroid": 22.4,
+        "baseMinusTerrain": -1.99,
+        "note": "base 为源 LOD1 底高，坡地/中位高程与 2 米地形采样可能不同"
+      },
+      {
+        "sourceId": "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+        "base": 23.37,
+        "terrainAtCentroid": 25.601,
+        "baseMinusTerrain": -2.231,
+        "note": "base 为源 LOD1 底高，坡地/中位高程与 2 米地形采样可能不同"
+      },
+      {
+        "sourceId": "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "base": 29.33,
+        "terrainAtCentroid": 30.365,
+        "baseMinusTerrain": -1.035,
+        "note": "base 为源 LOD1 底高，坡地/中位高程与 2 米地形采样可能不同"
+      }
+    ],
+    "roadChecks": {
+      "sourceWay": 165632713,
+      "points": 5,
+      "finite": true,
+      "yRange": [
+        10.763,
+        20.773
+      ],
+      "maxTerrainOffsetM": 0.06,
+      "result": "道路与楼体独立图层，源 ID/许可分开"
+    },
+    "lossTable": [
+      {
+        "item": "源对象 ID（bldg_...）",
+        "realSnapshot": "保留（GLB extras.sourceId + 节点名）",
+        "note": ""
+      },
+      {
+        "item": "底高 base / 总高 measuredHeight",
+        "realSnapshot": "保留（extras.baseHeight / measuredHeight）",
+        "note": "来自精简快照，未改写"
+      },
+      {
+        "item": "屋顶/墙面分组",
+        "realSnapshot": "规则分组保留（wall/roof 子网格）；源表面语义缺失",
+        "note": "LOD1 平屋顶为假设，不冒充实测语义"
+      },
+      {
+        "item": "LOD2 屋顶/墙面语义与 gml:id",
+        "realSnapshot": "丢失（快照无此字段）",
+        "note": "需完整 CityGML；自制样仅验证解析结构"
+      },
+      {
+        "item": "材质/贴图",
+        "realSnapshot": "丢失（快照无材质）",
+        "note": "仅标准 PBR 纯色"
+      },
+      {
+        "item": "用途/名称/地址等属性",
+        "realSnapshot": "丢失",
+        "note": "不在简化快照"
+      },
+      {
+        "item": "坐标系/轴序/单位",
+        "realSnapshot": "快照 CRS EPSG:6677、局部 X 东 Y 上 Z 南；米",
+        "note": "原始 EPSG:6697 轴序须待完整包核验"
+      },
+      {
+        "item": "修改后的自定义属性",
+        "realSnapshot": "保留 semanticEdits 与 semanticUndo extras",
+        "note": "回读可见"
+      }
+    ],
+    "cityGmlSelfMade": {
+      "fixture": "lab/geodata/dist/c12/self-made-sample.gml",
+      "sha256": "0e589878e4139a96dc8a4b169d04b8a3e12786cb79e800a391d01b4e3d47c9be",
+      "parsed": {
+        "status": "PARSED",
+        "reasons": [],
+        "buildingIds": [
+          "bldg_self_citygml_1"
+        ],
+        "measuredHeights": [
+          8.5
+        ],
+        "surfaces": [
+          {
+            "buildingId": "bldg_self_citygml_1",
+            "surfaceType": "RoofSurface",
+            "surfaceId": "roof_self_1",
+            "coordinateCount": 5,
+            "axisOrderAssumed": "EPSG:6697 纬度,经度,标高"
+          },
+          {
+            "buildingId": "bldg_self_citygml_1",
+            "surfaceType": "WallSurface",
+            "surfaceId": "wall_self_1",
+            "coordinateCount": 5,
+            "axisOrderAssumed": "EPSG:6697 纬度,经度,标高"
+          },
+          {
+            "buildingId": "bldg_self_citygml_1",
+            "surfaceType": "GroundSurface",
+            "surfaceId": "ground_self_1",
+            "coordinateCount": 5,
+            "axisOrderAssumed": "EPSG:6697 纬度,经度,标高"
+          }
+        ]
+      },
+      "mergedNoIds": {
+        "status": "STOP_只可预览或需源文件",
+        "reasons": [
+          "无带 gml:id 的建筑对象（可能为合并展示网格）"
+        ],
+        "buildingIds": [],
+        "measuredHeights": [
+          8.5
+        ],
+        "surfaces": []
+      },
+      "noCrsReasons": [
+        "无带 gml:id 的建筑对象（可能为合并展示网格）"
+      ],
+      "factClass": "synthetic-self-made",
+      "note": "仅验证 XML 结构与错误路径，不代表真实 CityGML 导入。"
+    }
+  },
+  "checks": {
+    "realSnapshotHashMatches": true,
+    "sourceIdsRetained": true,
+    "selectedSourceIdFound": true,
+    "semanticPartsRetained": true,
+    "standardMaterialsRetained": true,
+    "coordinateControlsVerified": true,
+    "heightControlVerified": true,
+    "selectedBoxMatchesSource": true,
+    "dedupSinglePrimary": true,
+    "editReopenLocatesSameIdAndColor": true,
+    "editExtrasPreserved": true,
+    "undoRestoresAndKeepsId": true,
+    "selfMadeCityGmlParsed": true,
+    "mergedMeshMissingIdsStops": true,
+    "realCityGmlMissingRecorded": true,
+    "noFakeRealSurfaceSemantics": true,
+    "offlineHtmlStaticPass": true,
+    "browserChecksPass": true
+  },
+  "stopDecision": {
+    "triggeredPartially": true,
+    "reason": "精简快照可保留源 ID/底高/总高并完成导出/回读/编辑/撤销；但快照缺少真实屋顶/墙面表面语义、LOD2 与材质，完整 CityGML 包不在本工作树；按停止条件不能把 LOD1 规则分组冒报为完整语义保留。",
+    "nextMinimum": [
+      "取得本地完整 CityGML 包并核对版本/CRS EPSG:6697 轴序/单位/许可",
+      "在目标网格检查 LOD2 表面 gml:id 与 measuredHeight 有效性",
+      "核验导出后源 ID、底高、表面语义、材质与缺失属性清单后再入库"
+    ]
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c12/C12-city-model.html",
+    "htmlBytes": 723256,
+    "baseGlb": "lab/geodata/dist/c12/base.glb",
+    "editedGlb": "lab/geodata/dist/c12/edited.glb",
+    "undoneGlb": "lab/geodata/dist/c12/undone.glb",
+    "selfGml": "lab/geodata/dist/c12/self-made-sample.gml"
+  },
+  "browserReport": {
+    "label": "C12 网页回读、按源 ID 定位与撤销",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "initial": {
+        "version": "base",
+        "selectedId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "buildingIds": [
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8"
+        ],
+        "roofColor": "#9b6a4f",
+        "camera": [
+          0.77193,
+          0,
+          -0.635707,
+          0,
+          -0.284062,
+          0.894612,
+          -0.344933,
+          0,
+          0.568711,
+          0.446844,
+          0.690578,
+          0,
+          40.68,
+          46.4,
+          -27.54,
+          1
+        ],
+        "coordChecks": {
+          "ctrl-origin": {
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-east-1m": {
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "expected": [
+              1,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-south-1m": {
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "expected": [
+              0,
+              0,
+              1
+            ],
+            "ok": true
+          },
+          "ctrl-roof-height": {
+            "actual": [
+              12.6967,
+              29.6,
+              -60.32
+            ],
+            "expected": [
+              12.696666666666665,
+              29.6,
+              -60.32
+            ],
+            "ok": true
+          }
+        },
+        "edits": []
+      },
+      "selected": {
+        "version": "base",
+        "selectedId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "buildingIds": [
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8"
+        ],
+        "roofColor": "#9b6a4f",
+        "camera": [
+          0.77193,
+          0,
+          -0.635707,
+          0,
+          -0.284062,
+          0.894612,
+          -0.344933,
+          0,
+          0.568711,
+          0.446844,
+          0.690578,
+          0,
+          40.68,
+          46.4,
+          -27.54,
+          1
+        ],
+        "coordChecks": {
+          "ctrl-origin": {
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-east-1m": {
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "expected": [
+              1,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-south-1m": {
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "expected": [
+              0,
+              0,
+              1
+            ],
+            "ok": true
+          },
+          "ctrl-roof-height": {
+            "actual": [
+              12.6967,
+              29.6,
+              -60.32
+            ],
+            "expected": [
+              12.696666666666665,
+              29.6,
+              -60.32
+            ],
+            "ok": true
+          }
+        },
+        "edits": []
+      },
+      "edited": {
+        "version": "edited-in-memory",
+        "selectedId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "buildingIds": [
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8"
+        ],
+        "roofColor": "#3f9c6b",
+        "camera": [
+          0.77193,
+          0,
+          -0.635707,
+          0,
+          -0.284062,
+          0.894612,
+          -0.344933,
+          0,
+          0.568711,
+          0.446844,
+          0.690578,
+          0,
+          40.68,
+          46.4,
+          -27.54,
+          1
+        ],
+        "coordChecks": {
+          "ctrl-origin": {
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-east-1m": {
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "expected": [
+              1,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-south-1m": {
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "expected": [
+              0,
+              0,
+              1
+            ],
+            "ok": true
+          },
+          "ctrl-roof-height": {
+            "actual": [
+              12.6967,
+              29.6,
+              -60.32
+            ],
+            "expected": [
+              12.696666666666665,
+              29.6,
+              -60.32
+            ],
+            "ok": true
+          }
+        },
+        "edits": [
+          {
+            "part": "roof",
+            "change": "material-color",
+            "to": "#3f9c6b",
+            "actor": "web-self-test"
+          }
+        ]
+      },
+      "reopened": {
+        "version": "edited-reopen",
+        "selectedId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "buildingIds": [
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8"
+        ],
+        "roofColor": "#3f9c6b",
+        "camera": [
+          0.77193,
+          0,
+          -0.635707,
+          0,
+          -0.284062,
+          0.894612,
+          -0.344933,
+          0,
+          0.568711,
+          0.446844,
+          0.690578,
+          0,
+          40.68,
+          46.4,
+          -27.54,
+          1
+        ],
+        "coordChecks": {
+          "ctrl-origin": {
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-east-1m": {
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "expected": [
+              1,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-south-1m": {
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "expected": [
+              0,
+              0,
+              1
+            ],
+            "ok": true
+          },
+          "ctrl-roof-height": {
+            "actual": [
+              12.6967,
+              29.6,
+              -60.32
+            ],
+            "expected": [
+              12.696666666666665,
+              29.6,
+              -60.32
+            ],
+            "ok": true
+          }
+        },
+        "edits": [
+          {
+            "part": "roof",
+            "change": "material-color",
+            "from": "#9b6a4f",
+            "to": "#3f9c6b",
+            "actor": "self-made-test",
+            "epoch": "synthetic-edit-1"
+          }
+        ]
+      },
+      "undone": {
+        "version": "undone",
+        "selectedId": "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "buildingIds": [
+          "bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+          "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+          "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8"
+        ],
+        "roofColor": "#9b6a4f",
+        "camera": [
+          0.77193,
+          0,
+          -0.635707,
+          0,
+          -0.284062,
+          0.894612,
+          -0.344933,
+          0,
+          0.568711,
+          0.446844,
+          0.690578,
+          0,
+          40.68,
+          46.4,
+          -27.54,
+          1
+        ],
+        "coordChecks": {
+          "ctrl-origin": {
+            "actual": [
+              0,
+              0,
+              0
+            ],
+            "expected": [
+              0,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-east-1m": {
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "expected": [
+              1,
+              0,
+              0
+            ],
+            "ok": true
+          },
+          "ctrl-south-1m": {
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "expected": [
+              0,
+              0,
+              1
+            ],
+            "ok": true
+          },
+          "ctrl-roof-height": {
+            "actual": [
+              12.6967,
+              29.6,
+              -60.32
+            ],
+            "expected": [
+              12.696666666666665,
+              29.6,
+              -60.32
+            ],
+            "ok": true
+          }
+        },
+        "edits": []
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "initialLocatesSourceId": true,
+        "selectBySourceId": true,
+        "editChangesRoof": true,
+        "reopenFindsSameSourceId": true,
+        "undoRestores": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c12/C12-city-model.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 723256
+    }
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:11.106Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": [
+      {
+        "id": "plateau-2024-kamakura-snapshot",
+        "kind": "real-readonly",
+        "source": "examples/kamakura/data/plateau.json",
+        "dataset": "Kamakura City / MLIT PLATEAU 2024, 52397460 LOD1",
+        "crs": "EPSG:6677",
+        "license": "PLATEAU / PDL 1.0（详见 NOTICE 与 docs/research/kamakura-geodata.md）",
+        "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0"
+      },
+      {
+        "id": "osm-main-road",
+        "kind": "real-readonly",
+        "source": "examples/kamakura/data/kamakura.json",
+        "license": "ODbL-1.0",
+        "attribution": "© OpenStreetMap contributors",
+        "snapshot": "2026-12-12T21:21:21Z"
+      },
+      {
+        "id": "kanagawa-terrain",
+        "kind": "real-readonly",
+        "source": "examples/kamakura/data/terrain.json",
+        "sourceLabel": "Kanagawa FY2021 09md5232 0.5g",
+        "license": "CC BY 4.0（神奈川县）"
+      },
+      {
+        "id": "c12-self-made-citygml",
+        "kind": "synthetic-self-made",
+        "sha256": "0e589878e4139a96dc8a4b169d04b8a3e12786cb79e800a391d01b4e3d47c9be",
+        "note": "自制 CityGML 2.0 结构样例"
+      }
+    ],
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    }
+  }
+}

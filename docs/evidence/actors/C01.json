@@ -1,0 +1,718 @@
+{
+  "files": {
+    "vrm": {
+      "bytes": 241792,
+      "sha256": "f314c6cf5042adb669ef816454c1e1ef7ce4bdf7a68978cfcb81adbd1afda3e1"
+    },
+    "glb": {
+      "bytes": 238704,
+      "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119"
+    },
+    "png": {
+      "bytes": 243
+    },
+    "metaBytes": 5617
+  },
+  "structure": {
+    "vrm": {
+      "filename": "kanata-passenger.vrm",
+      "bytes": 241792,
+      "sha256": "f314c6cf5042adb669ef816454c1e1ef7ce4bdf7a68978cfcb81adbd1afda3e1",
+      "asset": {
+        "version": "2.0",
+        "generator": "KANATA lab self-made procedural VRM (VRM 1.0)"
+      },
+      "sceneCount": 1,
+      "nodeCount": 27,
+      "meshCount": 2,
+      "meshes": [
+        {
+          "index": 0,
+          "name": "PassengerBody",
+          "primitives": 3,
+          "morphTargets": 0,
+          "morphTargetNames": [],
+          "skinned": true
+        },
+        {
+          "index": 1,
+          "name": "PassengerFace",
+          "primitives": 1,
+          "morphTargets": 2,
+          "morphTargetNames": [
+            "blink",
+            "happy"
+          ],
+          "skinned": true
+        }
+      ],
+      "skins": [
+        {
+          "index": 0,
+          "name": "PassengerRig",
+          "joints": 24,
+          "skeleton": 1,
+          "inverseBindMatrices": 27
+        }
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "channels": 17,
+          "targets": [
+            "rotation",
+            "translation"
+          ],
+          "weightChannels": 0,
+          "duration": 2
+        },
+        {
+          "name": "Walk",
+          "channels": 17,
+          "targets": [
+            "rotation",
+            "translation"
+          ],
+          "weightChannels": 0,
+          "duration": 1.2000000476837158
+        }
+      ],
+      "animationNames": [
+        "Idle",
+        "Walk"
+      ],
+      "materials": 4,
+      "materialNames": [
+        "Skin",
+        "Hair",
+        "Cloth",
+        "Face"
+      ],
+      "images": 1,
+      "textures": 1,
+      "externalUris": [],
+      "extensionsUsed": [
+        "VRMC_vrm",
+        "VRMC_materials_mtoon",
+        "VRMC_springBone"
+      ],
+      "extensionsRequired": [],
+      "rootExtensionKeys": [
+        "VRMC_vrm",
+        "VRMC_springBone"
+      ],
+      "animationNamesRaw": [
+        "Idle",
+        "Walk"
+      ],
+      "morphWeightChannels": 0,
+      "totalBinBytes": 222764
+    },
+    "glb": {
+      "filename": "kanata-passenger.glb",
+      "bytes": 238704,
+      "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+      "asset": {
+        "version": "2.0",
+        "generator": "KANATA lab self-made procedural avatar (standard GLB)"
+      },
+      "sceneCount": 1,
+      "nodeCount": 27,
+      "meshCount": 2,
+      "meshes": [
+        {
+          "index": 0,
+          "name": "PassengerBody",
+          "primitives": 3,
+          "morphTargets": 0,
+          "morphTargetNames": [],
+          "skinned": true
+        },
+        {
+          "index": 1,
+          "name": "PassengerFace",
+          "primitives": 1,
+          "morphTargets": 2,
+          "morphTargetNames": [
+            "blink",
+            "happy"
+          ],
+          "skinned": true
+        }
+      ],
+      "skins": [
+        {
+          "index": 0,
+          "name": "PassengerRig",
+          "joints": 24,
+          "skeleton": 1,
+          "inverseBindMatrices": 27
+        }
+      ],
+      "animations": [
+        {
+          "name": "Idle",
+          "channels": 17,
+          "targets": [
+            "rotation",
+            "translation"
+          ],
+          "weightChannels": 0,
+          "duration": 2
+        },
+        {
+          "name": "Walk",
+          "channels": 17,
+          "targets": [
+            "rotation",
+            "translation"
+          ],
+          "weightChannels": 0,
+          "duration": 1.2000000476837158
+        }
+      ],
+      "animationNames": [
+        "Idle",
+        "Walk"
+      ],
+      "materials": 4,
+      "materialNames": [
+        "Skin",
+        "Hair",
+        "Cloth",
+        "Face"
+      ],
+      "images": 1,
+      "textures": 1,
+      "externalUris": [],
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "rootExtensionKeys": [],
+      "animationNamesRaw": [
+        "Idle",
+        "Walk"
+      ],
+      "morphWeightChannels": 0,
+      "totalBinBytes": 222764
+    },
+    "vrmValid": {
+      "ok": true,
+      "errors": []
+    },
+    "glbValid": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "skinWeights": {
+    "vrm": {
+      "label": "vrm",
+      "jointCount": 24,
+      "totalVerts": 2212,
+      "badWeightRows": 0,
+      "badJointIndex": 0,
+      "maxWeightSumErr": 2.9802322387695312e-08,
+      "finite": true,
+      "bounds": {
+        "minX": -0.7300000190734863,
+        "maxX": 0.7300000190734863,
+        "minY": 0,
+        "maxY": 1.7020000219345093,
+        "minZ": -0.19358892738819122,
+        "maxZ": 0.14499999582767487,
+        "height": 1.7020000219345093
+      }
+    },
+    "glb": {
+      "label": "glb",
+      "jointCount": 24,
+      "totalVerts": 2212,
+      "badWeightRows": 0,
+      "badJointIndex": 0,
+      "maxWeightSumErr": 2.9802322387695312e-08,
+      "finite": true,
+      "bounds": {
+        "minX": -0.7300000190734863,
+        "maxX": 0.7300000190734863,
+        "minY": 0,
+        "maxY": 1.7020000219345093,
+        "minZ": -0.19358892738819122,
+        "maxZ": 0.14499999582767487,
+        "height": 1.7020000219345093
+      }
+    }
+  },
+  "vrm": {
+    "specVersion": "1.0",
+    "meta": {
+      "name": "KANATA 自制乘客（程序几何样件）",
+      "version": "0.1.0",
+      "authors": [
+        "KANATA lab（自制程序几何）"
+      ],
+      "copyrightInformation": "KANATA lab 自制，未使用第三方角色、贴图或动作",
+      "licenseUrl": "https://vrm.dev/licenses/1.0/",
+      "otherLicenseUrl": "https://github.com/bubbleofmoon/kanata/blob/main/LICENSE",
+      "avatarPermission": "everyone",
+      "allowExcessivelyViolentUsage": false,
+      "allowExcessivelySexualUsage": false,
+      "commercialUsage": "personalNonProfit",
+      "allowPoliticalOrReligiousUsage": false,
+      "allowAntisocialOrHateUsage": false,
+      "creditNotation": "unnecessary",
+      "allowRedistribution": false,
+      "modification": "allowModification"
+    },
+    "humanoidBones": {
+      "hips": "hips",
+      "spine": "spine",
+      "chest": "chest",
+      "neck": "neck",
+      "head": "head",
+      "leftShoulder": "leftShoulder",
+      "leftUpperArm": "leftUpperArm",
+      "leftLowerArm": "leftLowerArm",
+      "leftHand": "leftHand",
+      "rightShoulder": "rightShoulder",
+      "rightUpperArm": "rightUpperArm",
+      "rightLowerArm": "rightLowerArm",
+      "rightHand": "rightHand",
+      "leftUpperLeg": "leftUpperLeg",
+      "leftLowerLeg": "leftLowerLeg",
+      "leftFoot": "leftFoot",
+      "leftToes": "leftToes",
+      "rightUpperLeg": "rightUpperLeg",
+      "rightLowerLeg": "rightLowerLeg",
+      "rightFoot": "rightFoot",
+      "rightToes": "rightToes"
+    },
+    "expressions": {
+      "blink": {
+        "morphTargetBinds": [
+          {
+            "node": 26,
+            "index": 0,
+            "weight": 1
+          }
+        ],
+        "isBinary": false
+      },
+      "happy": {
+        "morphTargetBinds": [
+          {
+            "node": 26,
+            "index": 1,
+            "weight": 1
+          }
+        ],
+        "isBinary": false
+      }
+    },
+    "springJoints": 3,
+    "mtoonMaterials": [
+      "Skin",
+      "Hair",
+      "Cloth",
+      "Face"
+    ]
+  },
+  "glb": {
+    "extensionsUsed": [],
+    "joints": 24,
+    "morphTargets": [
+      "blink",
+      "happy"
+    ]
+  },
+  "sampling": {
+    "vrm": [
+      {
+        "clip": "Idle",
+        "steps": 60,
+        "dt": 0.016666666666666666,
+        "duration": 2,
+        "joints": 24,
+        "changedJoints": 15,
+        "finite": true,
+        "maxAbsDelta": 0.03998933514895925,
+        "loopMaxDelta": 0
+      },
+      {
+        "clip": "Walk",
+        "steps": 60,
+        "dt": 0.016666666666666666,
+        "duration": 1.2000000476837158,
+        "joints": 24,
+        "changedJoints": 24,
+        "finite": true,
+        "maxAbsDelta": 0.9228160881494156,
+        "loopMaxDelta": 0
+      },
+      {
+        "clip": "Idle",
+        "steps": 60,
+        "dt": 0.016666666666666666,
+        "duration": 2,
+        "joints": 24,
+        "changedJoints": 15,
+        "finite": true,
+        "maxAbsDelta": 0.03998933514895925,
+        "loopMaxDelta": 0
+      }
+    ],
+    "glb": [
+      {
+        "clip": "Idle",
+        "steps": 60,
+        "dt": 0.016666666666666666,
+        "duration": 2,
+        "joints": 24,
+        "changedJoints": 15,
+        "finite": true,
+        "maxAbsDelta": 0.03998933514895925,
+        "loopMaxDelta": 0
+      },
+      {
+        "clip": "Walk",
+        "steps": 60,
+        "dt": 0.016666666666666666,
+        "duration": 1.2000000476837158,
+        "joints": 24,
+        "changedJoints": 24,
+        "finite": true,
+        "maxAbsDelta": 0.9228160881494156,
+        "loopMaxDelta": 0
+      },
+      {
+        "clip": "Idle",
+        "steps": 60,
+        "dt": 0.016666666666666666,
+        "duration": 2,
+        "joints": 24,
+        "changedJoints": 15,
+        "finite": true,
+        "maxAbsDelta": 0.03998933514895925,
+        "loopMaxDelta": 0
+      }
+    ]
+  },
+  "poses": {
+    "relaxed": {
+      "pose": "relaxed",
+      "leftHand": [
+        0.3132852907838496,
+        0.8986772540969811,
+        0.0429670976221978
+      ],
+      "leftLowerArm": [
+        0.23883059059881712,
+        1.1227538618504043,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        0,
+        0
+      ],
+      "eyeSpreadY": 0.04400002956390381,
+      "mouthSpreadY": 0.006000041961669922,
+      "mouthCornerY": 1.5019999623298645
+    },
+    "raiseArm": {
+      "pose": "raiseArm",
+      "leftHand": [
+        0.6390688676819654,
+        1.3022342101456388,
+        0.059376950221085516
+      ],
+      "leftLowerArm": [
+        0.40820215896346657,
+        1.330071964867071,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        0,
+        0
+      ],
+      "eyeSpreadY": 0.04400002956390381,
+      "mouthSpreadY": 0.006000041961669922,
+      "mouthCornerY": 1.5019999623298645
+    },
+    "bendElbow": {
+      "pose": "bendElbow",
+      "leftHand": [
+        0.24418379576819887,
+        1.1066430179146671,
+        0.23939879678497308
+      ],
+      "leftLowerArm": [
+        0.23883059059881712,
+        1.1227538618504043,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        0,
+        0
+      ],
+      "eyeSpreadY": 0.04400002956390381,
+      "mouthSpreadY": 0.006000041961669922,
+      "mouthCornerY": 1.5019999623298645
+    },
+    "bendKnee": {
+      "pose": "bendKnee",
+      "leftHand": [
+        0.3132852907838496,
+        0.8986772540969811,
+        0.0429670976221978
+      ],
+      "leftLowerArm": [
+        0.23883059059881712,
+        1.1227538618504043,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.19918135749044547,
+        0.012510420744540396
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5589902078654982,
+        0.2090748915722637
+      ],
+      "morphs": [
+        0,
+        0
+      ],
+      "eyeSpreadY": 0.04400002956390381,
+      "mouthSpreadY": 0.006000041961669922,
+      "mouthCornerY": 1.5019999623298645
+    },
+    "smile": {
+      "pose": "smile",
+      "leftHand": [
+        0.3132852907838496,
+        0.8986772540969811,
+        0.0429670976221978
+      ],
+      "leftLowerArm": [
+        0.23883059059881712,
+        1.1227538618504043,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        0,
+        1
+      ],
+      "eyeSpreadY": 0.03300002962350845,
+      "mouthSpreadY": 0.017000041902065277,
+      "mouthCornerY": 1.51299996227026
+    },
+    "blink": {
+      "pose": "blink",
+      "leftHand": [
+        0.3132852907838496,
+        0.8986772540969811,
+        0.0429670976221978
+      ],
+      "leftLowerArm": [
+        0.23883059059881712,
+        1.1227538618504043,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        1,
+        0
+      ],
+      "eyeSpreadY": 0.002640029415488243,
+      "mouthSpreadY": 0.006000041961669922,
+      "mouthCornerY": 1.5019999623298645
+    },
+    "smileBlink": {
+      "pose": "smileBlink",
+      "leftHand": [
+        0.3132852907838496,
+        0.8986772540969811,
+        0.0429670976221978
+      ],
+      "leftLowerArm": [
+        0.23883059059881712,
+        1.1227538618504043,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        1,
+        1
+      ],
+      "eyeSpreadY": 0.008359970524907112,
+      "mouthSpreadY": 0.017000041902065277,
+      "mouthCornerY": 1.51299996227026
+    },
+    "tpose": {
+      "pose": "tpose",
+      "leftHand": [
+        0.65,
+        1.3600000166893007,
+        0
+      ],
+      "leftLowerArm": [
+        0.41,
+        1.3600000166893007,
+        0
+      ],
+      "rightFoot": [
+        -0.09,
+        0.09000001668930047,
+        0
+      ],
+      "rightKnee": [
+        -0.09,
+        0.5000000166893005,
+        0
+      ],
+      "morphs": [
+        0,
+        0
+      ],
+      "eyeSpreadY": 0.04400002956390381,
+      "mouthSpreadY": 0.006000041961669922,
+      "mouthCornerY": 1.5019999623298645
+    }
+  },
+  "visual": {
+    "kind": "node-software-render (non-WebGL)",
+    "files": [
+      "test-results\\actors\\C01\\relaxed-front.png",
+      "test-results\\actors\\C01\\relaxed-side.png",
+      "test-results\\actors\\C01\\relaxed-back.png",
+      "test-results\\actors\\C01\\raiseArm-front.png",
+      "test-results\\actors\\C01\\bendElbow-front.png",
+      "test-results\\actors\\C01\\bendKnee-side.png",
+      "test-results\\actors\\C01\\smile-face.png",
+      "test-results\\actors\\C01\\blink-face.png",
+      "test-results\\actors\\C01\\threeQuarter-yaw35.png"
+    ]
+  },
+  "limits": [
+    "未使用 VRoid AvatarSample A 或 pixiv three-vrm 运行时（当前离线，未下载库或样例）",
+    "未安装 Unity/Blender，未做外部编辑器重开验证",
+    "MToon 为本地简化两段着色预览，非官方 three-vrm 实现"
+  ],
+  "load": {
+    "vrmMs": 8.8823,
+    "glbMs": 4.2154000000000025,
+    "threeVersion": "180"
+  },
+  "mtoon": {
+    "vrmHasMToon": true,
+    "glbHasMToon": false,
+    "mtoonCount": 4,
+    "toonParams": [
+      {
+        "name": "Skin",
+        "shade": [
+          0.74,
+          0.58,
+          0.53,
+          1
+        ],
+        "outlineWidthFactor": 0.0025
+      },
+      {
+        "name": "Cloth",
+        "shade": [
+          0.52,
+          0.54,
+          0.62,
+          1
+        ],
+        "outlineWidthFactor": 0.0025
+      },
+      {
+        "name": "Hair",
+        "shade": [
+          0.12,
+          0.08,
+          0.08,
+          1
+        ],
+        "outlineWidthFactor": 0.0025
+      },
+      {
+        "name": "Face",
+        "shade": [
+          0.82,
+          0.72,
+          0.7,
+          1
+        ],
+        "outlineWidthFactor": 0
+      }
+    ]
+  },
+  "spring": {
+    "vrmHasSpring": true,
+    "glbHasSpring": false,
+    "joints": 3,
+    "swingDetected": true
+  }
+}

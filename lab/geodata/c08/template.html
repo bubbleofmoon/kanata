@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C08 · 自制栅格路口离线步行</title>
+<style>
+  html,body{margin:0;height:100%;background:#1b2430;color:#eef3f8;font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+  #ui{position:fixed;left:12px;top:12px;z-index:2;background:#10161fdd;padding:12px;border-radius:10px;max-width:330px}
+  h1{font-size:15px;margin:0 0 6px}.warn{color:#ffd17a;font-size:12px}
+  #stats{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#cfe0f5}
+  button{background:#2c6fb7;color:#fff;border:0;border-radius:6px;padding:6px 10px;margin:4px 4px 4px 0;cursor:pointer}
+</style>
+</head>
+<body>
+<!--notice-->
+<div id="ui">
+  <h1>C08 · 自制栅格提取路口（非实测）</h1>
+  <p class="warn">自绘图 + 自绘真值；高度未知/估算，人工校对与耗时未测。</p>
+  <p>WASD / 方向键走动；拖拽或 Q/E 转头；按钮可直接走一遍岔口并回望。</p>
+  <button id="walk">走到岔口再回望</button>
+  <button id="reset">回到起点</button>
+  <div id="stats"></div>
+</div>
+<!--app-->
+</body>
+</html>

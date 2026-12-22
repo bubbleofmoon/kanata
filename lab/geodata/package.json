@@ -1,0 +1,17 @@
+{
+  "name": "kanata-geodata-lab",
+  "private": true,
+  "type": "module",
+  "description": "KANATA 地图、影像、地物与规模试验工作区（仅写 lab/geodata 与 docs/evidence/geodata）",
+  "scripts": {
+    "test:c09": "node c09/run.mjs",
+    "test:c11": "node c11/run.mjs",
+    "test:c08": "node c08/run.mjs",
+    "test:c10": "node c10/run.mjs",
+    "test:c12": "node c12/run.mjs",
+    "test:c13": "node c13/run.mjs",
+    "test:c14": "node c14/run.mjs",
+    "test:c15": "node c15/run.mjs",
+    "test": "node c09/run.mjs && node c11/run.mjs && node c08/run.mjs && node c10/run.mjs && node c12/run.mjs && node c13/run.mjs && node c14/run.mjs && node c15/run.mjs"
+  }
+}

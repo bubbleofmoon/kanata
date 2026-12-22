@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C12 · 既有城市模型语义回读与撤销</title>
+<style>
+  html,body{margin:0;height:100%;background:#171e27;color:#eef2f7;font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+  #ui{position:fixed;left:12px;top:12px;z-index:2;background:#0d131bdd;padding:12px;border-radius:10px;max-width:360px}
+  h1{font-size:15px;margin:0 0 6px}.warn{color:#ffd17a;font-size:12px}
+  button{background:#2c6fb7;color:#fff;border:0;border-radius:6px;padding:6px 10px;margin:3px 3px 3px 0;cursor:pointer}
+  select{background:#1b2838;color:#fff;border:1px solid #40556e;border-radius:5px;padding:5px;max-width:100%}
+  #stats{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#cfe0f5;margin-top:6px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<!--notice-->
+<div id="ui">
+  <h1>C12 · 既有城市模型（PLATEAU 精简快照）</h1>
+  <p class="warn">楼体来自只读镰仓 PLATEAU 2024 LOD1 精简快照；无真实 LOD2/材质/表面语义。编辑与撤销为本次自动化测试。</p>
+  <select id="building-select"></select>
+  <div>
+    <button id="edit-roof">修改屋顶颜色</button>
+    <button id="reopen-edited">重开编辑版</button>
+    <button id="undo">撤销修改</button>
+    <button id="reopen-base">重开底版</button>
+  </div>
+  <div id="stats"></div>
+</div>
+<!--app-->
+</body>
+</html>

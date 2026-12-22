@@ -1,0 +1,343 @@
+{
+  "source": {
+    "file": "lab/actors/dist/avatars/kanata-passenger.glb",
+    "bytes": 238704,
+    "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+    "baseHeightMeters": 1.702,
+    "bones": 24,
+    "embeddedImages": 1,
+    "embeddedTextures": 1,
+    "clothHasTexture": true
+  },
+  "recipeDeterminism": {
+    "presets": [
+      {
+        "recipeId": "commuter-outfit-navy-coat",
+        "hash": "6b3d0585",
+        "heightMeters": 1.702,
+        "outfitId": "navy-coat",
+        "palette": [
+          0.78,
+          0.82,
+          0.94
+        ]
+      },
+      {
+        "recipeId": "student-outfit-sand-cardigan",
+        "hash": "2fad3985",
+        "heightMeters": 1.6339,
+        "outfitId": "sand-cardigan",
+        "palette": [
+          0.98,
+          0.89,
+          0.72
+        ]
+      },
+      {
+        "recipeId": "gardener-outfit-green-jacket",
+        "hash": "b47f6f46",
+        "heightMeters": 1.7531,
+        "outfitId": "green-jacket",
+        "palette": [
+          0.78,
+          0.92,
+          0.82
+        ]
+      },
+      {
+        "recipeId": "elder-outfit-plum-shawl",
+        "hash": "659045c0",
+        "heightMeters": 1.5999,
+        "outfitId": "plum-shawl",
+        "palette": [
+          0.92,
+          0.78,
+          0.9
+        ]
+      }
+    ],
+    "savedJsonBytes": 738,
+    "seeded": {
+      "a": {
+        "schema": "kanata.crowd-recipe/1",
+        "recipeId": "seed-4242-outfit-navy-coat",
+        "seed": 4242,
+        "styleId": "custom",
+        "outfitId": "navy-coat",
+        "outfitIndex": 0,
+        "heightScale": 1.02,
+        "hairStyle": "tail"
+      },
+      "bSame": true,
+      "cId": "seed-4243-outfit-navy-coat"
+    }
+  },
+  "outfitChange": {
+    "identityBefore": "{\"characterId\":\"crowd-passenger-00\",\"routeId\":\"sakura-route-main\",\"taskId\":\"flower-order-1\",\"recipientRole\":\"bench-passenger\"}",
+    "identityAfter": "{\"characterId\":\"crowd-passenger-00\",\"routeId\":\"sakura-route-main\",\"taskId\":\"flower-order-1\",\"recipientRole\":\"bench-passenger\"}",
+    "identityPreserved": true,
+    "boneCountBefore": 24,
+    "boneCountAfter": 24,
+    "skinnedMeshes": 4,
+    "hasMorph": true,
+    "recipeBefore": {
+      "recipeId": "commuter-outfit-navy-coat",
+      "hash": "6b3d0585",
+      "outfitId": "navy-coat"
+    },
+    "recipeAfter": {
+      "recipeId": "student-outfit-green-jacket",
+      "hash": "86263dbf",
+      "outfitId": "green-jacket"
+    },
+    "changed": true
+  },
+  "counts": [
+    {
+      "count": 0,
+      "buildMs": 0.09600000000000364,
+      "update": {
+        "frames": 120,
+        "avgMs": 0.00031916666666666297,
+        "p95Ms": 0.0006000000000057071,
+        "maxMs": 0.009000000000000341
+      },
+      "static": {
+        "count": 0,
+        "characters": 0,
+        "drawCallsPerCharacter": 4,
+        "trianglesPerCharacter": 3756,
+        "verticesPerCharacter": 2212,
+        "totalDrawCalls": 0,
+        "totalTriangles": 0,
+        "totalVertices": 0,
+        "geometryBytesShared": 192120,
+        "materialCountBase": 4,
+        "materialsPerCharacter": 4,
+        "bonesPerCharacter": 24,
+        "estimatedSkeletonBytes": 0
+      },
+      "heapDeltaBytes": 224672,
+      "allSkinnedValid": true,
+      "recipeIds": [
+        "commuter-outfit-navy-coat",
+        "student-outfit-sand-cardigan",
+        "gardener-outfit-green-jacket",
+        "elder-outfit-plum-shawl"
+      ]
+    },
+    {
+      "count": 1,
+      "buildMs": 0.3996000000000066,
+      "update": {
+        "frames": 120,
+        "avgMs": 0.014944999999999571,
+        "p95Ms": 0.03229999999999933,
+        "maxMs": 0.43430000000000035
+      },
+      "static": {
+        "count": 1,
+        "characters": 1,
+        "drawCallsPerCharacter": 4,
+        "trianglesPerCharacter": 3756,
+        "verticesPerCharacter": 2212,
+        "totalDrawCalls": 4,
+        "totalTriangles": 3756,
+        "totalVertices": 2212,
+        "geometryBytesShared": 192120,
+        "materialCountBase": 4,
+        "materialsPerCharacter": 4,
+        "bonesPerCharacter": 24,
+        "estimatedSkeletonBytes": 1536
+      },
+      "heapDeltaBytes": 2450728,
+      "allSkinnedValid": true,
+      "recipeIds": [
+        "commuter-outfit-navy-coat",
+        "student-outfit-sand-cardigan",
+        "gardener-outfit-green-jacket",
+        "elder-outfit-plum-shawl"
+      ]
+    },
+    {
+      "count": 4,
+      "buildMs": 1.993399999999994,
+      "update": {
+        "frames": 120,
+        "avgMs": 0.008641666666667429,
+        "p95Ms": 0.013600000000010937,
+        "maxMs": 0.07949999999999591
+      },
+      "static": {
+        "count": 4,
+        "characters": 4,
+        "drawCallsPerCharacter": 4,
+        "trianglesPerCharacter": 3756,
+        "verticesPerCharacter": 2212,
+        "totalDrawCalls": 16,
+        "totalTriangles": 15024,
+        "totalVertices": 8848,
+        "geometryBytesShared": 192120,
+        "materialCountBase": 4,
+        "materialsPerCharacter": 4,
+        "bonesPerCharacter": 24,
+        "estimatedSkeletonBytes": 6144
+      },
+      "heapDeltaBytes": -2050472,
+      "allSkinnedValid": true,
+      "recipeIds": [
+        "commuter-outfit-navy-coat",
+        "student-outfit-sand-cardigan",
+        "gardener-outfit-green-jacket",
+        "elder-outfit-plum-shawl"
+      ]
+    },
+    {
+      "count": 8,
+      "buildMs": 2.288799999999995,
+      "update": {
+        "frames": 120,
+        "avgMs": 0.01611333333333332,
+        "p95Ms": 0.023400000000009413,
+        "maxMs": 0.5661999999999949
+      },
+      "static": {
+        "count": 8,
+        "characters": 8,
+        "drawCallsPerCharacter": 4,
+        "trianglesPerCharacter": 3756,
+        "verticesPerCharacter": 2212,
+        "totalDrawCalls": 32,
+        "totalTriangles": 30048,
+        "totalVertices": 17696,
+        "geometryBytesShared": 192120,
+        "materialCountBase": 4,
+        "materialsPerCharacter": 4,
+        "bonesPerCharacter": 24,
+        "estimatedSkeletonBytes": 12288
+      },
+      "heapDeltaBytes": 376608,
+      "allSkinnedValid": true,
+      "recipeIds": [
+        "commuter-outfit-navy-coat",
+        "student-outfit-sand-cardigan",
+        "gardener-outfit-green-jacket",
+        "elder-outfit-plum-shawl"
+      ]
+    },
+    {
+      "count": 16,
+      "buildMs": 4.078699999999998,
+      "update": {
+        "frames": 120,
+        "avgMs": 0.01899750000000123,
+        "p95Ms": 0.02770000000001005,
+        "maxMs": 0.05819999999999936
+      },
+      "static": {
+        "count": 16,
+        "characters": 16,
+        "drawCallsPerCharacter": 4,
+        "trianglesPerCharacter": 3756,
+        "verticesPerCharacter": 2212,
+        "totalDrawCalls": 64,
+        "totalTriangles": 60096,
+        "totalVertices": 35392,
+        "geometryBytesShared": 192120,
+        "materialCountBase": 4,
+        "materialsPerCharacter": 4,
+        "bonesPerCharacter": 24,
+        "estimatedSkeletonBytes": 24576
+      },
+      "heapDeltaBytes": 3593752,
+      "allSkinnedValid": true,
+      "recipeIds": [
+        "commuter-outfit-navy-coat",
+        "student-outfit-sand-cardigan",
+        "gardener-outfit-green-jacket",
+        "elder-outfit-plum-shawl"
+      ]
+    },
+    {
+      "count": 24,
+      "buildMs": 5.375399999999999,
+      "update": {
+        "frames": 120,
+        "avgMs": 0.033248333333333706,
+        "p95Ms": 0.04440000000001021,
+        "maxMs": 0.12780000000000769
+      },
+      "static": {
+        "count": 24,
+        "characters": 24,
+        "drawCallsPerCharacter": 4,
+        "trianglesPerCharacter": 3756,
+        "verticesPerCharacter": 2212,
+        "totalDrawCalls": 96,
+        "totalTriangles": 90144,
+        "totalVertices": 53088,
+        "geometryBytesShared": 192120,
+        "materialCountBase": 4,
+        "materialsPerCharacter": 4,
+        "bonesPerCharacter": 24,
+        "estimatedSkeletonBytes": 36864
+      },
+      "heapDeltaBytes": 3285520,
+      "allSkinnedValid": true,
+      "recipeIds": [
+        "commuter-outfit-navy-coat",
+        "student-outfit-sand-cardigan",
+        "gardener-outfit-green-jacket",
+        "elder-outfit-plum-shawl"
+      ]
+    }
+  ],
+  "budget": {
+    "targetCharacters": 16,
+    "drawCallsLimit": 80,
+    "cpuUpdateP95MsLimit": 5,
+    "bundleLimitKB": 1500,
+    "observedAt16": {
+      "drawCalls": 64,
+      "triangles": 60096,
+      "cpuUpdateP95Ms": 0.02770000000001005,
+      "heapDeltaBytes": 3593752
+    },
+    "pass": {
+      "drawCalls": true,
+      "cpuUpdate": true
+    },
+    "gpuMeasured": false
+  },
+  "visual": [
+    {
+      "file": "test-results\\actors\\C05\\crowd-4-presets.png",
+      "recipes": [
+        {
+          "recipeId": "commuter-outfit-navy-coat",
+          "heightMeters": 1.702,
+          "outfitId": "navy-coat"
+        },
+        {
+          "recipeId": "student-outfit-sand-cardigan",
+          "heightMeters": 1.6339,
+          "outfitId": "sand-cardigan"
+        },
+        {
+          "recipeId": "gardener-outfit-green-jacket",
+          "heightMeters": 1.7531,
+          "outfitId": "green-jacket"
+        },
+        {
+          "recipeId": "elder-outfit-plum-shawl",
+          "heightMeters": 1.5999,
+          "outfitId": "plum-shawl"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "未安装 Unity，也未下载 UMA 3.1.7 或任何 UMA 内容；UMA 配方、Unity 版本/管线、UMAGltfExporter 与 UnityGLTF 动画导出均未验证",
+    "路人为 KANATA 自制样件，非 UMA 衣橱；按停止条件建议首版保留少量固定外观（4 套）"
+  ]
+}

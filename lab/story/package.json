@@ -1,0 +1,13 @@
+{
+  "name": "kanata-story-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "preflight": "node tools/preflight.mjs",
+    "preview:bench": "node tools/preview.mjs --script bench",
+    "preview:platform": "node tools/preview.mjs --script platform",
+    "test": "node tools/build.mjs && node tools/verify-branches.mjs && node tools/verify-save.mjs",
+    "test:browser": "node tools/verify-browser.mjs"
+  }
+}

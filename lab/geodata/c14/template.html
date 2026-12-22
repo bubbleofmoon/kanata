@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C14 · 自制多块按需加载流送</title>
+<style>
+  html,body{margin:0;height:100%;background:#171f29;color:#eef2f7;font:14px/1.5 system-ui,sans-serif;overflow:hidden}
+  #ui{position:fixed;left:12px;top:12px;z-index:2;background:#0c131bdd;padding:12px;border-radius:10px;max-width:370px}
+  h1{font-size:15px;margin:0 0 6px}.warn{color:#ffd17a;font-size:12px}
+  button{background:#2c6fb7;color:#fff;border:0;border-radius:6px;padding:6px 10px;margin:3px 3px 3px 0;cursor:pointer}
+  #stats{font-family:ui-monospace,Consolas,monospace;font-size:11px;color:#cfe0f5;white-space:pre-wrap;margin-top:6px}
+</style>
+</head>
+<body>
+<!--notice-->
+<div id="ui">
+  <h1>C14 · 多块按需加载（自制连续路线）</h1>
+  <p class="warn">自制裁样 5 块/240 米；非真实地图与真机性能；帧间隔/显存在本会话未测。</p>
+  <div>
+    <button id="fwd">走到终点</button>
+    <button id="rev">返回起点</button>
+    <button id="jump220">跳转 220 米</button>
+    <button id="jump10">跳转 10 米</button>
+    <button id="reset">重置</button>
+  </div>
+  <div id="stats">初始化…</div>
+</div>
+<!--app-->
+</body>
+</html>

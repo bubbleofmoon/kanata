@@ -1,0 +1,631 @@
+{
+  "route": {
+    "capsule": {
+      "radius": 0.24,
+      "height": 1.7,
+      "avatarHeight": 1.702
+    },
+    "slopeDeg": 8,
+    "slopeRise": 0.4216225041071744,
+    "stairs": {
+      "count": 4,
+      "rise": 0.16,
+      "depth": 0.3
+    },
+    "door": {
+      "width": 0.9,
+      "height": 2.2,
+      "thickness": 0.2
+    },
+    "platformY": 1.0616225041071745,
+    "narrowDoorWidth": 0.4,
+    "railHeight": 1,
+    "waypoints": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2.6,
+        0
+      ],
+      [
+        0,
+        4.2,
+        0
+      ],
+      [
+        0,
+        6.1,
+        0
+      ],
+      [
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        9.6,
+        0
+      ]
+    ],
+    "expected": {
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "topAfterDoor": [
+        0,
+        1.0616225041071745,
+        9.6
+      ]
+    }
+  },
+  "routeRun": {
+    "reachedAll": true,
+    "waypoints": 10,
+    "frames": 1162,
+    "simulatedSeconds": 19.37,
+    "blockedHits": 0,
+    "maxGroundError": 0,
+    "minY": 0,
+    "maxY": 1.0616225041071745,
+    "finalPosition": [
+      0,
+      0,
+      0.11666666666666786
+    ],
+    "finalIdleWeight": 1,
+    "cameraStats": {
+      "occludedFrames": 337,
+      "occludedTime": 5.616666666666652,
+      "minDistance": 0.7332126831229413,
+      "maxJump": 2.4802025002312322,
+      "groundClamps": 0,
+      "insideWallFrames": 0,
+      "targetVisibleFrames": 1314,
+      "totalFrames": 1314,
+      "recoveries": 4,
+      "snapInEvents": 4,
+      "maxSnapInJump": 2.466787316877059
+    },
+    "cameraDistanceAfterRecenter": 3.2,
+    "cameraYawBeforeRecenter": 0.55,
+    "cameraYawAfterRecenter": -3.141592653589793,
+    "promptsSeen": [
+      "起点：沿坡道前进（W / 触摸摇杆）",
+      "平路：继续前往坡道",
+      "8° 坡道：上行",
+      "坡顶平台",
+      "台阶：共 4 级，每级 0.16m",
+      "上层平台：前方门框净宽 0.90m",
+      "穿过门框",
+      "平台通道：尽头为轨道边界"
+    ],
+    "sampleTrace": [
+      {
+        "t": 0.016666666666666666,
+        "x": 0,
+        "y": 0,
+        "z": 0.016666666666666666,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "起点：沿坡道前进（W / 触摸摇杆）"
+      },
+      {
+        "t": 1.5166666666666662,
+        "x": 0,
+        "y": 0,
+        "z": 1.5166666666666662,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "平路：继续前往坡道"
+      },
+      {
+        "t": 3.016666666666661,
+        "x": 0,
+        "y": 0.002342347245039038,
+        "z": 3.016666666666661,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "8° 坡道：上行"
+      },
+      {
+        "t": 4.516666666666656,
+        "x": 0,
+        "y": 0.21315359929862554,
+        "z": 4.516666666666656,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "8° 坡道：上行"
+      },
+      {
+        "t": 6.016666666666651,
+        "x": 0,
+        "y": 0.4216225041071744,
+        "z": 6.016666666666651,
+        "blocked": false,
+        "camDistance": 2.214646591300157,
+        "camOccluded": true,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "坡顶平台"
+      },
+      {
+        "t": 7.516666666666645,
+        "x": 0,
+        "y": 1.0616225041071745,
+        "z": 7.516666666666645,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "台阶：共 4 级，每级 0.16m"
+      },
+      {
+        "t": 9.016666666666694,
+        "x": 0,
+        "y": 1.0616225041071745,
+        "z": 9.016666666666694,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "平台通道：尽头为轨道边界"
+      },
+      {
+        "t": 10.516666666666769,
+        "x": 2.041077998578922e-18,
+        "y": 1.0616225041071745,
+        "z": 8.966666666666692,
+        "blocked": false,
+        "camDistance": 2.1498793497896074,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "平台通道：尽头为轨道边界"
+      },
+      {
+        "t": 12.016666666666843,
+        "x": 2.041077998578922e-18,
+        "y": 0.9016225041071744,
+        "z": 7.466666666666646,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "台阶：共 4 级，每级 0.16m"
+      },
+      {
+        "t": 13.516666666666918,
+        "x": 2.041077998578922e-18,
+        "y": 0.41693780961709254,
+        "z": 5.966666666666652,
+        "blocked": false,
+        "camDistance": 2.214646591300157,
+        "camOccluded": true,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "8° 坡道：上行"
+      },
+      {
+        "t": 15.016666666666993,
+        "x": 2.041077998578922e-18,
+        "y": 0.20612655756350612,
+        "z": 4.466666666666657,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "8° 坡道：上行"
+      },
+      {
+        "t": 16.51666666666701,
+        "x": 2.041077998578922e-18,
+        "y": 0,
+        "z": 2.9666666666666623,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "平路：继续前往坡道"
+      },
+      {
+        "t": 18.016666666666925,
+        "x": 2.041077998578922e-18,
+        "y": 0,
+        "z": 1.4666666666666677,
+        "blocked": false,
+        "camDistance": 3.2,
+        "camOccluded": false,
+        "camInsideWall": false,
+        "targetBlockedBy": null,
+        "prompt": "平路：继续前往坡道"
+      }
+    ]
+  },
+  "doorOcclusion": {
+    "finalZ": 9.500000000000075,
+    "frames": 96,
+    "occludedFrames": 25,
+    "insideWallFrames": 0,
+    "targetBlockedFrames": 0,
+    "minDistance": 0.6087232797064086,
+    "finalDistance": 3.2,
+    "finalYaw": 0
+  },
+  "wallOcclusion": {
+    "occludedFrames": 40,
+    "minDistance": 0.619454542575939,
+    "desiredDistance": 3.2,
+    "insideWallFrames": 0,
+    "recoveredAtSeconds": 0.5,
+    "maxCameraStepDuringRecovery": 0.13354936629075131,
+    "finalDistance": 3.2,
+    "finalYaw": 0
+  },
+  "rotateRecenter": {
+    "yawAfterRotate": 1.2,
+    "pitchAfterRotate": 0.54,
+    "yawAfterRecenter": 0,
+    "playerYaw": 0,
+    "maxStepDuringRecenter": 0.2743524311732027,
+    "finalPitch": 0.54
+  },
+  "counterexamples": {
+    "narrowDoor": {
+      "name": "narrowDoor",
+      "start": [
+        -2.5,
+        0
+      ],
+      "final": [
+        -2.5,
+        0,
+        1.566666666666666
+      ],
+      "blockedFrames": 86,
+      "maxStepAfterBlock": 0,
+      "finalYaw": 0,
+      "prompt": "窄门测试区：门宽 0.40m 小于角色直径，不可通过"
+    },
+    "rail": {
+      "name": "rail",
+      "start": [
+        0.5,
+        0.5
+      ],
+      "final": [
+        0.7500000000000008,
+        0,
+        0.5
+      ],
+      "blockedFrames": 150,
+      "maxStepAfterBlock": 0,
+      "finalYaw": 1.5707963267948966,
+      "prompt": "起点：沿坡道前进（W / 触摸摇杆）"
+    },
+    "trackBoundary": {
+      "name": "trackBoundary",
+      "start": [
+        0,
+        8.9
+      ],
+      "final": [
+        0,
+        1.0616225041071745,
+        9.950000000000053
+      ],
+      "blockedFrames": 117,
+      "maxStepAfterBlock": 0,
+      "finalYaw": 0,
+      "prompt": "轨道边界：禁止越过（按 S 返回）"
+    },
+    "mainDoorPass": {
+      "name": "mainDoorPass",
+      "start": [
+        0,
+        7.9
+      ],
+      "final": [
+        0,
+        1.0616225041071745,
+        9.950000000000097
+      ],
+      "blockedFrames": 57,
+      "maxStepAfterBlock": 0,
+      "finalYaw": 0,
+      "prompt": "轨道边界：禁止越过（按 S 返回）"
+    }
+  },
+  "inputMapper": {
+    "keyFwd": {
+      "move": {
+        "x": 0,
+        "y": 1,
+        "magnitude": 1
+      },
+      "world": {
+        "dx": 0,
+        "dz": 1,
+        "magnitude": 1
+      }
+    },
+    "keyDiag": {
+      "move": {
+        "x": 0.7071067811865475,
+        "y": 0.7071067811865475,
+        "magnitude": 1
+      },
+      "world": {
+        "dx": 0.7071067811865475,
+        "dz": -0.7071067811865475,
+        "magnitude": 1
+      }
+    },
+    "touch": {
+      "move": {
+        "x": 0.7071067811865475,
+        "y": 0.7071067811865475,
+        "magnitude": 0.7071067811865476
+      },
+      "world": {
+        "dx": 0.7071067811865475,
+        "dz": 0.7071067811865475,
+        "magnitude": 0.7071067811865476
+      }
+    },
+    "touchForward": {
+      "move": {
+        "x": 0,
+        "y": 1,
+        "magnitude": 1
+      },
+      "world": {
+        "dx": 1,
+        "dz": 6.123233995736766e-17,
+        "magnitude": 1
+      }
+    },
+    "keyboardRoundTrip": true,
+    "posAfterKeyboardStop": [
+      1.1613733811914188e-15,
+      0,
+      0.11666666666666786
+    ],
+    "touchReachedSlope": true,
+    "touchStopSpeed": 0
+  },
+  "backgroundStop": {
+    "movingSpeedBefore": 0.9999999999999964,
+    "directionAfterBackground": null,
+    "maxStepAfterBackground": 0,
+    "idleWeightAfter": 1,
+    "moveVectorAfter": {
+      "x": 0,
+      "y": 0,
+      "magnitude": 0
+    }
+  },
+  "firstPerson": {
+    "routeRoundTrip": true,
+    "eyeHeight": 1.55,
+    "eyeHeightMatchesGround": true,
+    "blockedOnRoute": 0,
+    "promptsSeen": [
+      "起点：沿坡道前进（W / 触摸摇杆）",
+      "平路：继续前往坡道",
+      "8° 坡道：上行",
+      "坡顶平台",
+      "台阶：共 4 级，每级 0.16m",
+      "上层平台：前方门框净宽 0.90m",
+      "穿过门框",
+      "平台通道：尽头为轨道边界"
+    ],
+    "routeEnd": {
+      "position": [
+        0,
+        0,
+        0.11666666666666786
+      ],
+      "idleWeight": 1,
+      "yaw": -3.141592653589793
+    }
+  },
+  "modeSwitch": {
+    "positionPreservedThird": true,
+    "positionPreservedFirst": true,
+    "yawPreserved": true,
+    "promptAfterThird": "平台通道：尽头为轨道边界",
+    "promptAfterFirst": "平台通道：尽头为轨道边界"
+  },
+  "visibilityCompare": [
+    {
+      "position": [
+        0,
+        2.483
+      ],
+      "firstPersonEye": [
+        0,
+        1.55,
+        2.483
+      ],
+      "firstPersonNextWaypointBlocked": null,
+      "thirdPersonCamera": [
+        -1.826,
+        2.417,
+        0.082
+      ],
+      "thirdPersonDistance": 3.2,
+      "thirdPersonOccluded": false,
+      "thirdPersonTargetBlockedBy": null,
+      "prompt": "平路：继续前往坡道"
+    },
+    {
+      "position": [
+        0,
+        4.083
+      ],
+      "firstPersonEye": [
+        0,
+        1.702,
+        4.083
+      ],
+      "firstPersonNextWaypointBlocked": null,
+      "thirdPersonCamera": [
+        -1.633,
+        2.457,
+        1.935
+      ],
+      "thirdPersonDistance": 2.863,
+      "thirdPersonOccluded": false,
+      "thirdPersonTargetBlockedBy": null,
+      "prompt": "8° 坡道：上行"
+    },
+    {
+      "position": [
+        0,
+        5.983
+      ],
+      "firstPersonEye": [
+        0,
+        1.969,
+        5.983
+      ],
+      "firstPersonNextWaypointBlocked": null,
+      "thirdPersonCamera": [
+        -1.077,
+        2.399,
+        4.566
+      ],
+      "thirdPersonDistance": 1.888,
+      "thirdPersonOccluded": true,
+      "thirdPersonTargetBlockedBy": null,
+      "prompt": "8° 坡道：上行"
+    },
+    {
+      "position": [
+        0,
+        6.883
+      ],
+      "firstPersonEye": [
+        0,
+        2.132,
+        6.883
+      ],
+      "firstPersonNextWaypointBlocked": null,
+      "thirdPersonCamera": [
+        -1.077,
+        2.561,
+        5.466
+      ],
+      "thirdPersonDistance": 1.888,
+      "thirdPersonOccluded": true,
+      "thirdPersonTargetBlockedBy": null,
+      "prompt": "台阶：共 4 级，每级 0.16m"
+    },
+    {
+      "position": [
+        0,
+        9.483
+      ],
+      "firstPersonEye": [
+        0,
+        2.612,
+        9.483
+      ],
+      "firstPersonNextWaypointBlocked": null,
+      "thirdPersonCamera": [
+        -0.493,
+        2.7,
+        8.835
+      ],
+      "thirdPersonDistance": 0.864,
+      "thirdPersonOccluded": true,
+      "thirdPersonTargetBlockedBy": null,
+      "prompt": "平台通道：尽头为轨道边界"
+    }
+  ],
+  "visual": [
+    {
+      "file": "test-results\\actors\\C04\\third-start.png",
+      "start": [
+        0,
+        0
+      ],
+      "camYaw": 0,
+      "cameraPosition": [
+        0,
+        2.417158694850606,
+        -3.016814929690708
+      ],
+      "distance": 3.2
+    },
+    {
+      "file": "test-results\\actors\\C04\\third-slope.png",
+      "start": [
+        0,
+        4.5
+      ],
+      "camYaw": 0,
+      "cameraPosition": [
+        0,
+        2.6279699469041935,
+        1.483185070309292
+      ],
+      "distance": 3.2
+    },
+    {
+      "file": "test-results\\actors\\C04\\third-door-occluded.png",
+      "start": [
+        0,
+        9.3
+      ],
+      "camYaw": 0.65,
+      "cameraPosition": [
+        -0.3534250241262501,
+        2.6182025982242427,
+        8.835092108742057
+      ],
+      "distance": 0.619454542575939
+    },
+    {
+      "file": "test-results\\actors\\C04\\third-platform-recentered.png",
+      "start": [
+        0,
+        9.4
+      ],
+      "camYaw": 0,
+      "cameraPosition": [
+        0,
+        3.4787811989577806,
+        6.383185070309292
+      ],
+      "distance": 3.2
+    }
+  ],
+  "limits": [
+    "角色为 KANATA 自制程序样件（1.70m），路线为程序灰盒，不代表日坂真实地形或碰撞"
+  ]
+}

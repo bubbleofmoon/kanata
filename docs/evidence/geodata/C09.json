@@ -1,0 +1,257 @@
+{
+  "ticket": "C09",
+  "factClass": "synthetic-self-made",
+  "verdict": "算法与页面已用自制样例验证；真实正射/裸地/检查点/DSM 缺失，未作真实验收，未标记通过。",
+  "checks": {
+    "syntheticRegistrationComputed": true,
+    "misalignedRegionPreserved": true,
+    "planarToleranceExceededAsExpected": true,
+    "dsmHeightsComputed": true,
+    "heightErrorsWithinTolerance": true,
+    "noDsmNoHeightInference": true,
+    "treeCanopyExcluded": true,
+    "overlayUnknownExcluded": true,
+    "offlineHtmlStaticPass": true,
+    "browserChecksPass": true
+  },
+  "numbers": {
+    "heldOutRmseM": 0.3362,
+    "heldOutMaxM": 0.6197,
+    "maxHeightErrorM": 0,
+    "layerAdded": [
+      "self-b2"
+    ],
+    "noDsmPlanarOnly": true
+  },
+  "browserReport": {
+    "label": "C09 离线页面开关与同机位核对",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "initial": {
+        "layerEnabled": false,
+        "orthoVisible": false,
+        "visibleBuildingIds": [
+          "self-b1",
+          "self-b3"
+        ],
+        "duplicateIds": 0,
+        "cam": [
+          0.631271,
+          0,
+          0.775562,
+          0,
+          0.396668,
+          0.859308,
+          -0.322869,
+          0,
+          -0.666446,
+          0.511459,
+          0.542456,
+          0,
+          -38,
+          78,
+          118,
+          1
+        ]
+      },
+      "enabled": {
+        "layerEnabled": true,
+        "orthoVisible": true,
+        "visibleBuildingIds": [
+          "self-b1",
+          "self-b3",
+          "self-b2"
+        ],
+        "duplicateIds": 0,
+        "cam": [
+          0.631271,
+          0,
+          0.775562,
+          0,
+          0.396668,
+          0.859308,
+          -0.322869,
+          0,
+          -0.666446,
+          0.511459,
+          0.542456,
+          0,
+          -38,
+          78,
+          118,
+          1
+        ]
+      },
+      "disabled": {
+        "layerEnabled": false,
+        "orthoVisible": false,
+        "visibleBuildingIds": [
+          "self-b1",
+          "self-b3"
+        ],
+        "duplicateIds": 0,
+        "cam": [
+          0.631271,
+          0,
+          0.775562,
+          0,
+          0.396668,
+          0.859308,
+          -0.322869,
+          0,
+          -0.666446,
+          0.511459,
+          0.542456,
+          0,
+          -38,
+          78,
+          118,
+          1
+        ]
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "beforeBaseOnly": true,
+        "afterAddsOneUnique": true,
+        "revokeRestores": true,
+        "cameraUnchanged": true,
+        "orthoMeshToggled": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c09/C09-ortho-layers.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 762285
+    }
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c09/C09-ortho-layers.html",
+    "htmlBytes": 762285,
+    "orthoPng": "lab/geodata/dist/c09/ortho-self-made.png",
+    "orthoSha256": "2e1a9cd8bb29ba801dd817f138dcffdc708f7197ea25dfd459f9a886266c44ee",
+    "resultWithDsm": "lab/geodata/dist/c09/result-with-dsm.json",
+    "resultNoDsm": "lab/geodata/dist/c09/result-no-dsm.json",
+    "layer": "lab/geodata/dist/c09/layer-with-dsm.json",
+    "screenshots": [
+      "lab/geodata/test-results/c09/before-layer.png",
+      "lab/geodata/test-results/c09/after-layer.png"
+    ],
+    "screenshotsNote": "已拍摄"
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:05.653Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": {
+      "ortho": {
+        "id": "c09-self-ortho",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "384x384 自制像素图，含道路、三栋屋顶、两处树冠、文字遮挡",
+        "units": "像素 0.25 米；覆盖 96x96 米；局部错位区 +2 像素",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+        "sha256": "2e1a9cd8bb29ba801dd817f138dcffdc708f7197ea25dfd459f9a886266c44ee",
+        "pixelSizeM": 0.25,
+        "size": [
+          384,
+          384
+        ],
+        "nominalAffine": {
+          "x0": -1.35,
+          "z0": 0.9,
+          "scale": 0.25,
+          "crs": "自制局部米制（X 东，Z 南）",
+          "verticalDatum": "自制局部高程基准（非实测）"
+        },
+        "localDistortion": {
+          "x0": 56,
+          "z0": 56,
+          "shiftPx": 2
+        }
+      },
+      "ground": {
+        "id": "c09-self-ground",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "1 米节点裸地格网",
+        "units": "米，局部高程基准",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+        "grid": [
+          97,
+          97
+        ],
+        "stepM": 1
+      },
+      "dsm": {
+        "id": "c09-self-dsm",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "1 米节点表面格网（含屋顶与树冠，16 个缺值节点）",
+        "units": "米，与裸地同基准",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+        "grid": [
+          97,
+          97
+        ],
+        "stepM": 1
+      },
+      "groundTruthUsedFor": "仅生成与评价，不参与配准；配准只用 3 个控制点"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    },
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    }
+  }
+}

@@ -1,0 +1,1431 @@
+{
+  "ticket": "C15",
+  "generatedAt": "2026-12-22T12:49:24.200Z",
+  "factClass": "synthetic-self-made",
+  "disclaimer": "自制树形模板与固定种子（非真实树种认定/无外部素材）；Unity、MTree 与实际设备性能未测。",
+  "startup": {
+    "unityAndMTreeAvailable": false,
+    "realSpeciesInventoryPresent": false,
+    "missing": [
+      "Unity 隔离工程与 MTree 包（未安装）",
+      "真实树种/树位/花期依据",
+      "目标设备性能预算与真机帧间隔"
+    ],
+    "syntheticFallback": "网页侧独立共用模板（两类树形×两树龄×近远 LOD）+ 固定种子与自制路边试区"
+  },
+  "provenanceRecords": {
+    "templates": {
+      "broadleaf": {
+        "label": "普通阔叶（自制广义模板，非具体树种鉴定）",
+        "form": "broadleaf",
+        "flowering": false,
+        "ages": [
+          "young",
+          "mature"
+        ],
+        "templateSha256": {}
+      },
+      "conifer": {
+        "label": "针叶树（自制广义模板，非具体树种鉴定）",
+        "form": "conifer",
+        "flowering": false,
+        "ages": [
+          "young",
+          "mature"
+        ],
+        "templateSha256": {}
+      },
+      "broadleaf-flowering": {
+        "label": "自制开花阔叶测试模板（只用于作者指定开花株；非真实树种认定）",
+        "form": "broadleaf",
+        "flowering": true,
+        "ages": [
+          "young",
+          "mature"
+        ],
+        "templateSha256": {}
+      }
+    },
+    "placements": [
+      {
+        "id": "tree-1",
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 101,
+        "x": 6,
+        "z": 5.5,
+        "evidence": "mapped-tagged",
+        "floweringSpecified": false,
+        "factClass": "synthetic-self-made"
+      },
+      {
+        "id": "tree-2",
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 202,
+        "x": 14,
+        "z": 5.5,
+        "evidence": "mapped-tagged",
+        "floweringSpecified": false,
+        "factClass": "synthetic-self-made"
+      },
+      {
+        "id": "tree-3",
+        "template": "broadleaf",
+        "age": "young",
+        "seed": 303,
+        "x": 22,
+        "z": 5.5,
+        "evidence": "mapped-tagged",
+        "floweringSpecified": false,
+        "factClass": "synthetic-self-made"
+      },
+      {
+        "id": "tree-4",
+        "template": "conifer",
+        "age": "mature",
+        "seed": 404,
+        "x": 30,
+        "z": 6.2,
+        "evidence": "mapped-tagged",
+        "floweringSpecified": false,
+        "factClass": "synthetic-self-made"
+      },
+      {
+        "id": "tree-5",
+        "template": "conifer",
+        "age": "young",
+        "seed": 505,
+        "x": 38,
+        "z": 6.2,
+        "evidence": "mapped-tagged",
+        "floweringSpecified": false,
+        "factClass": "synthetic-self-made"
+      },
+      {
+        "id": "tree-6",
+        "template": "broadleaf-flowering",
+        "age": "mature",
+        "seed": 606,
+        "x": 46,
+        "z": 5.5,
+        "evidence": "author-specified",
+        "floweringSpecified": true,
+        "factClass": "synthetic-self-made"
+      },
+      {
+        "id": "tree-7",
+        "template": null,
+        "age": null,
+        "seed": null,
+        "x": 54,
+        "z": 5.5,
+        "evidence": "unknown",
+        "floweringSpecified": false,
+        "factClass": "synthetic-self-made"
+      }
+    ],
+    "controlBlank": {
+      "id": "no-vegetation-control",
+      "x": 10,
+      "z": -6,
+      "evidence": "none",
+      "expected": "blank-no-placement"
+    },
+    "license": "项目自有代码生成，随仓库 LICENSE；未使用 Unity/MTree/EZ-Tree 或任何第三方模型贴图"
+  },
+  "geometry": {
+    "hashes": {
+      "tree-1": {
+        "near": "dc98bc2760a5e13e027a1a70e3eedc5e938cff75a8c31599974724b3bf52a5fe",
+        "far": "69762e9b5a4cbef3061075b6ff2187ed5599c80a8d4d16f090a51fe2f89c11df"
+      },
+      "tree-2": {
+        "near": "c6d3ba02a25597c56297f8aca4e27dad8f2c8e71d4fc7beecd4267d9bcf89d29",
+        "far": "49b72a6d1212bd5a7f5982e399699b5ec87e15ed5526e5739cf58e6dc96ad40e"
+      },
+      "tree-3": {
+        "near": "86ec06f4d884345b4c56456e6cccedc34407a09240af8642c91eb1f0a0c71838",
+        "far": "a9c0a0cc8b9702c38df4adfa889a03bfcc8c4a68861333114d6e2d449f92a77f"
+      },
+      "tree-4": {
+        "near": "4591e379887702a1605e6a0e4e852e47a37c923b3bf6d6ca0d33a9b668719566",
+        "far": "74a6f67ed7ee999302b27894937f5b59127e0f0f6eb98768890a04471ecc8941"
+      },
+      "tree-5": {
+        "near": "9d9027b439a26ab26d30cd3a469025b83cf88d44e29cb8936dbd6b4fe153b942",
+        "far": "460577876341181bb44188c10e45f3a3ae64abd118ccefcb4a06f8e90e654823"
+      },
+      "tree-6": {
+        "near": "2420874ede22f7ca2b66456819ed0b652737b969a21c96e549bbb47f5b848137",
+        "far": "e4dfdb8f70686ec93ae471498631506f400f5d01e2c2b57ab9848db27628df84"
+      }
+    },
+    "statsByTree": {
+      "tree-1": {
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 101,
+        "near": {
+          "wood": {
+            "vertices": 532,
+            "triangles": 532,
+            "bytes": 9576
+          },
+          "foliage": {
+            "vertices": 672,
+            "triangles": 336,
+            "bytes": 10080
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 868,
+          "vertices": 1204,
+          "bytes": 19656,
+          "blossomTriangles": 0
+        },
+        "far": {
+          "wood": {
+            "vertices": 72,
+            "triangles": 72,
+            "bytes": 1296
+          },
+          "foliage": {
+            "vertices": 28,
+            "triangles": 14,
+            "bytes": 420
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 86,
+          "vertices": 100,
+          "bytes": 1716,
+          "blossomTriangles": 0
+        },
+        "heightM": 8.8,
+        "blossomsNearTriangles": 0,
+        "blossomsFarTriangles": 0
+      },
+      "tree-2": {
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 202,
+        "near": {
+          "wood": {
+            "vertices": 532,
+            "triangles": 532,
+            "bytes": 9576
+          },
+          "foliage": {
+            "vertices": 672,
+            "triangles": 336,
+            "bytes": 10080
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 868,
+          "vertices": 1204,
+          "bytes": 19656,
+          "blossomTriangles": 0
+        },
+        "far": {
+          "wood": {
+            "vertices": 72,
+            "triangles": 72,
+            "bytes": 1296
+          },
+          "foliage": {
+            "vertices": 28,
+            "triangles": 14,
+            "bytes": 420
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 86,
+          "vertices": 100,
+          "bytes": 1716,
+          "blossomTriangles": 0
+        },
+        "heightM": 8.8,
+        "blossomsNearTriangles": 0,
+        "blossomsFarTriangles": 0
+      },
+      "tree-3": {
+        "template": "broadleaf",
+        "age": "young",
+        "seed": 303,
+        "near": {
+          "wood": {
+            "vertices": 188,
+            "triangles": 188,
+            "bytes": 3384
+          },
+          "foliage": {
+            "vertices": 160,
+            "triangles": 80,
+            "bytes": 2400
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 268,
+          "vertices": 348,
+          "bytes": 5784,
+          "blossomTriangles": 0
+        },
+        "far": {
+          "wood": {
+            "vertices": 56,
+            "triangles": 56,
+            "bytes": 1008
+          },
+          "foliage": {
+            "vertices": 20,
+            "triangles": 10,
+            "bytes": 300
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 66,
+          "vertices": 76,
+          "bytes": 1308,
+          "blossomTriangles": 0
+        },
+        "heightM": 4.8,
+        "blossomsNearTriangles": 0,
+        "blossomsFarTriangles": 0
+      },
+      "tree-4": {
+        "template": "conifer",
+        "age": "mature",
+        "seed": 404,
+        "near": {
+          "wood": {
+            "vertices": 42,
+            "triangles": 42,
+            "bytes": 756
+          },
+          "foliage": {
+            "vertices": 63,
+            "triangles": 56,
+            "bytes": 1092
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 98,
+          "vertices": 105,
+          "bytes": 1848,
+          "blossomTriangles": 0
+        },
+        "far": {
+          "wood": {
+            "vertices": 24,
+            "triangles": 24,
+            "bytes": 432
+          },
+          "foliage": {
+            "vertices": 20,
+            "triangles": 16,
+            "bytes": 336
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 40,
+          "vertices": 44,
+          "bytes": 768,
+          "blossomTriangles": 0
+        },
+        "heightM": 11.2,
+        "blossomsNearTriangles": 0,
+        "blossomsFarTriangles": 0
+      },
+      "tree-5": {
+        "template": "conifer",
+        "age": "young",
+        "seed": 505,
+        "near": {
+          "wood": {
+            "vertices": 42,
+            "triangles": 42,
+            "bytes": 756
+          },
+          "foliage": {
+            "vertices": 36,
+            "triangles": 32,
+            "bytes": 624
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 74,
+          "vertices": 78,
+          "bytes": 1380,
+          "blossomTriangles": 0
+        },
+        "far": {
+          "wood": {
+            "vertices": 24,
+            "triangles": 24,
+            "bytes": 432
+          },
+          "foliage": {
+            "vertices": 10,
+            "triangles": 8,
+            "bytes": 168
+          },
+          "blossoms": {
+            "vertices": 0,
+            "triangles": 0,
+            "bytes": 0
+          },
+          "triangles": 32,
+          "vertices": 34,
+          "bytes": 600,
+          "blossomTriangles": 0
+        },
+        "heightM": 5.4,
+        "blossomsNearTriangles": 0,
+        "blossomsFarTriangles": 0
+      },
+      "tree-6": {
+        "template": "broadleaf-flowering",
+        "age": "mature",
+        "seed": 606,
+        "near": {
+          "wood": {
+            "vertices": 460,
+            "triangles": 460,
+            "bytes": 8280
+          },
+          "foliage": {
+            "vertices": 576,
+            "triangles": 288,
+            "bytes": 8640
+          },
+          "blossoms": {
+            "vertices": 384,
+            "triangles": 192,
+            "bytes": 5760
+          },
+          "triangles": 748,
+          "vertices": 1036,
+          "bytes": 16920,
+          "blossomTriangles": 192
+        },
+        "far": {
+          "wood": {
+            "vertices": 64,
+            "triangles": 64,
+            "bytes": 1152
+          },
+          "foliage": {
+            "vertices": 24,
+            "triangles": 12,
+            "bytes": 360
+          },
+          "blossoms": {
+            "vertices": 24,
+            "triangles": 12,
+            "bytes": 360
+          },
+          "triangles": 76,
+          "vertices": 88,
+          "bytes": 1512,
+          "blossomTriangles": 12
+        },
+        "heightM": 8.4,
+        "blossomsNearTriangles": 192,
+        "blossomsFarTriangles": 12
+      }
+    },
+    "lodStats": {
+      "tree-1": {
+        "nearTriangles": 868,
+        "farTriangles": 86,
+        "farLighter": true
+      },
+      "tree-2": {
+        "nearTriangles": 868,
+        "farTriangles": 86,
+        "farLighter": true
+      },
+      "tree-3": {
+        "nearTriangles": 268,
+        "farTriangles": 66,
+        "farLighter": true
+      },
+      "tree-4": {
+        "nearTriangles": 98,
+        "farTriangles": 40,
+        "farLighter": true
+      },
+      "tree-5": {
+        "nearTriangles": 74,
+        "farTriangles": 32,
+        "farLighter": true
+      },
+      "tree-6": {
+        "nearTriangles": 748,
+        "farTriangles": 76,
+        "farLighter": true
+      }
+    },
+    "checks": {
+      "determinism": true,
+      "seedsDiffer": true,
+      "deletionIsolation": true,
+      "ageAndForm": {
+        "broadleafMatureTallerThanYoung": true,
+        "coniferMatureTallerThanYoung": true,
+        "broadleafMatureMoreTriangles": true,
+        "coniferMatureMoreTriangles": true,
+        "twoFormsDiffer": true
+      },
+      "allLodLighter": true
+    }
+  },
+  "seasonalAndStyle": {
+    "springState": [
+      {
+        "id": "tree-1",
+        "blank": false,
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 101,
+        "x": 6,
+        "z": 5.5,
+        "y": 10.305,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-2",
+        "blank": false,
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 202,
+        "x": 14,
+        "z": 5.5,
+        "y": 10.6,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-3",
+        "blank": false,
+        "template": "broadleaf",
+        "age": "young",
+        "seed": 303,
+        "x": 22,
+        "z": 5.5,
+        "y": 10.711,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-4",
+        "blank": false,
+        "template": "conifer",
+        "age": "mature",
+        "seed": 404,
+        "x": 30,
+        "z": 6.2,
+        "y": 10.702,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-5",
+        "blank": false,
+        "template": "conifer",
+        "age": "young",
+        "seed": 505,
+        "x": 38,
+        "z": 6.2,
+        "y": 10.729,
+        "visible": true,
+        "lod": "far",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-6",
+        "blank": false,
+        "template": "broadleaf-flowering",
+        "age": "mature",
+        "seed": 606,
+        "x": 46,
+        "z": 5.5,
+        "y": 10.92,
+        "visible": true,
+        "lod": "far",
+        "bloom": true,
+        "blossomVisible": true,
+        "petalsActive": true,
+        "blossomCastShadow": true,
+        "bloomSeason": "spring",
+        "style": "restored"
+      },
+      {
+        "id": "tree-7",
+        "blank": true,
+        "reason": "species-unknown-leave-blank",
+        "template": null,
+        "visible": false,
+        "lod": null,
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false
+      }
+    ],
+    "summerState": [
+      {
+        "id": "tree-1",
+        "blank": false,
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 101,
+        "x": 6,
+        "z": 5.5,
+        "y": 10.305,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-2",
+        "blank": false,
+        "template": "broadleaf",
+        "age": "mature",
+        "seed": 202,
+        "x": 14,
+        "z": 5.5,
+        "y": 10.6,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-3",
+        "blank": false,
+        "template": "broadleaf",
+        "age": "young",
+        "seed": 303,
+        "x": 22,
+        "z": 5.5,
+        "y": 10.711,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-4",
+        "blank": false,
+        "template": "conifer",
+        "age": "mature",
+        "seed": 404,
+        "x": 30,
+        "z": 6.2,
+        "y": 10.702,
+        "visible": true,
+        "lod": "near",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-5",
+        "blank": false,
+        "template": "conifer",
+        "age": "young",
+        "seed": 505,
+        "x": 38,
+        "z": 6.2,
+        "y": 10.729,
+        "visible": true,
+        "lod": "far",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": null,
+        "style": "restored"
+      },
+      {
+        "id": "tree-6",
+        "blank": false,
+        "template": "broadleaf-flowering",
+        "age": "mature",
+        "seed": 606,
+        "x": 46,
+        "z": 5.5,
+        "y": 10.92,
+        "visible": true,
+        "lod": "far",
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false,
+        "bloomSeason": "spring",
+        "style": "restored"
+      },
+      {
+        "id": "tree-7",
+        "blank": true,
+        "reason": "species-unknown-leave-blank",
+        "template": null,
+        "visible": false,
+        "lod": null,
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false
+      }
+    ],
+    "springBloomIds": [
+      "tree-6"
+    ],
+    "summerBloomIds": [],
+    "bloomSyncInvariant": true,
+    "unknownBlank": [
+      {
+        "id": "tree-7",
+        "blank": true,
+        "reason": "species-unknown-leave-blank",
+        "template": null,
+        "visible": false,
+        "lod": null,
+        "bloom": false,
+        "blossomVisible": false,
+        "petalsActive": false,
+        "blossomCastShadow": false
+      }
+    ],
+    "styleKeepsPositions": true,
+    "rule": "只有 template.flowering 且 floweringSpecified=true 且处于 template.bloomSeason 的植株在对应季节开花、落瓣与投影一起显示/退出；未知种类留空。"
+  },
+  "lodAndRoute": {
+    "nearThresholdM": 34,
+    "views": [
+      {
+        "cameraX": 0,
+        "nearIds": [
+          "tree-1",
+          "tree-2",
+          "tree-3",
+          "tree-4"
+        ],
+        "farIds": [
+          "tree-5",
+          "tree-6"
+        ],
+        "exactlyOneLodPerRenderedTree": true,
+        "blankCount": 1
+      },
+      {
+        "cameraX": 6,
+        "nearIds": [
+          "tree-1",
+          "tree-2",
+          "tree-3",
+          "tree-4",
+          "tree-5"
+        ],
+        "farIds": [
+          "tree-6"
+        ],
+        "exactlyOneLodPerRenderedTree": true,
+        "blankCount": 1
+      },
+      {
+        "cameraX": 18,
+        "nearIds": [
+          "tree-1",
+          "tree-2",
+          "tree-3",
+          "tree-4",
+          "tree-5",
+          "tree-6"
+        ],
+        "farIds": [],
+        "exactlyOneLodPerRenderedTree": true,
+        "blankCount": 1
+      },
+      {
+        "cameraX": 30,
+        "nearIds": [
+          "tree-1",
+          "tree-2",
+          "tree-3",
+          "tree-4",
+          "tree-5",
+          "tree-6"
+        ],
+        "farIds": [],
+        "exactlyOneLodPerRenderedTree": true,
+        "blankCount": 1
+      },
+      {
+        "cameraX": 46,
+        "nearIds": [
+          "tree-2",
+          "tree-3",
+          "tree-4",
+          "tree-5",
+          "tree-6"
+        ],
+        "farIds": [
+          "tree-1"
+        ],
+        "exactlyOneLodPerRenderedTree": true,
+        "blankCount": 1
+      },
+      {
+        "cameraX": 60,
+        "nearIds": [
+          "tree-4",
+          "tree-5",
+          "tree-6"
+        ],
+        "farIds": [
+          "tree-1",
+          "tree-2",
+          "tree-3"
+        ],
+        "exactlyOneLodPerRenderedTree": true,
+        "blankCount": 1
+      }
+    ]
+  },
+  "resourceCompare": {
+    "note": "包体与几何字节为 Node 导出/统计真实值；绘制调用为页面结构估算；浏览器只查交互，未采集帧间隔及显存。",
+    "single": {
+      "trees": 1,
+      "glbBytes": 41076,
+      "nearTriangles": 868,
+      "farTriangles": 86,
+      "geometryBytesNearFar": 21372,
+      "drawCallsEstimate": 2
+    },
+    "reuse": {
+      "trees": 4,
+      "glbBytes": 162764,
+      "nearTrianglesRendered": 3472,
+      "farTrianglesRendered": 344,
+      "uniqueGeometryBytesNearFar": 21372,
+      "drawCallsEstimate": 2,
+      "sharing": "四株共享同一组近/远几何；页面计划用 InstancedMesh（木材/叶片两批），只画当前 LOD"
+    },
+    "multiform": {
+      "trees": 4,
+      "glbBytes": 71684,
+      "nearTriangles": 1308,
+      "farTriangles": 224,
+      "geometryBytesNearFar": 33060,
+      "drawCallsEstimate": 8
+    },
+    "browserMeasured": {
+      "drawCalls": null,
+      "frameIntervalMs": null,
+      "jsHeapBytes": null,
+      "reason": "本项只测试交互，未采集浏览器开销"
+    }
+  },
+  "checks": {
+    "deterministicRebuild": true,
+    "individualSeedsDiffer": true,
+    "deletingOneKeepsOthers": true,
+    "twoFormsAndTwoAgesDiffer": true,
+    "farLighterThanNear": true,
+    "exactlyOneLodPerTree": true,
+    "onlySpecifiedFloweringTreeBloomsInSpring": true,
+    "summerAllBloomOff": true,
+    "blossomPetalsShadowSynchronized": true,
+    "unknownSpeciesAndControlBlank": true,
+    "noSakuraOrAllTreeBloom": true,
+    "styleDoesNotMoveTrees": true,
+    "resourceExportCompleted": true,
+    "unityMtreUndetermined": false,
+    "browserChecksPass": true,
+    "offlineHtmlStaticPass": true
+  },
+  "stopDecision": {
+    "triggeredPartially": true,
+    "reason": "Unity/MTree 真实流程与真实树种依据缺失，且浏览器帧间隔/显存/绘制调用未在本会话实测；网页侧自制库已验证确定性、删除隔离、近远 LOD、花期同步与画风不动树位。",
+    "nextMinimum": [
+      "在隔离 Unity 工程用 MTree 制作两类树形与近远档，保留原参数与烘焙输出并核对重开恢复",
+      "提供真实树种/树位/花期依据，未知项保持空白",
+      "在目标设备复测绘制调用、内存、帧间隔与近远切换闪烁"
+    ]
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c15/C15-vegetation.html",
+    "htmlBytes": 513302,
+    "singleGlb": "lab/geodata/dist/c15/single-mature-broadleaf.glb",
+    "reuseGlb": "lab/geodata/dist/c15/reuse-4-same-shape.glb",
+    "multiformGlb": "lab/geodata/dist/c15/multiform-4-trees.glb"
+  },
+  "browserReport": {
+    "label": "C15 网页植被、季节与画风核对",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "initial": {
+        "season": "summer",
+        "style": "restored",
+        "position": 6,
+        "yaw": 0,
+        "bloomIds": [],
+        "positions": [
+          {
+            "id": "tree-1",
+            "x": 6,
+            "y": 10.305,
+            "z": 5.5
+          },
+          {
+            "id": "tree-2",
+            "x": 14,
+            "y": 10.6,
+            "z": 5.5
+          },
+          {
+            "id": "tree-3",
+            "x": 22,
+            "y": 10.711,
+            "z": 5.5
+          },
+          {
+            "id": "tree-4",
+            "x": 30,
+            "y": 10.702,
+            "z": 6.2
+          },
+          {
+            "id": "tree-5",
+            "x": 38,
+            "y": 10.729,
+            "z": 6.2
+          },
+          {
+            "id": "tree-6",
+            "x": 46,
+            "y": 10.92,
+            "z": 5.5
+          },
+          {
+            "id": "tree-7",
+            "x": 54,
+            "y": 11.28,
+            "z": 5.5
+          }
+        ],
+        "lodVisibleCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blossomSync": true,
+        "petalsActive": false,
+        "drawCalls": 14,
+        "forward": [
+          0.9130889403123086,
+          0,
+          0.4077604530595697
+        ]
+      },
+      "spring": {
+        "season": "spring",
+        "style": "restored",
+        "position": 6,
+        "yaw": 0,
+        "bloomIds": [
+          "tree-6"
+        ],
+        "positions": [
+          {
+            "id": "tree-1",
+            "x": 6,
+            "y": 10.305,
+            "z": 5.5
+          },
+          {
+            "id": "tree-2",
+            "x": 14,
+            "y": 10.6,
+            "z": 5.5
+          },
+          {
+            "id": "tree-3",
+            "x": 22,
+            "y": 10.711,
+            "z": 5.5
+          },
+          {
+            "id": "tree-4",
+            "x": 30,
+            "y": 10.702,
+            "z": 6.2
+          },
+          {
+            "id": "tree-5",
+            "x": 38,
+            "y": 10.729,
+            "z": 6.2
+          },
+          {
+            "id": "tree-6",
+            "x": 46,
+            "y": 10.92,
+            "z": 5.5
+          },
+          {
+            "id": "tree-7",
+            "x": 54,
+            "y": 11.28,
+            "z": 5.5
+          }
+        ],
+        "lodVisibleCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blossomSync": true,
+        "petalsActive": true,
+        "drawCalls": 14,
+        "forward": [
+          0.9130889403123086,
+          0,
+          0.4077604530595697
+        ]
+      },
+      "summer": {
+        "season": "summer",
+        "style": "restored",
+        "position": 6,
+        "yaw": 0,
+        "bloomIds": [],
+        "positions": [
+          {
+            "id": "tree-1",
+            "x": 6,
+            "y": 10.305,
+            "z": 5.5
+          },
+          {
+            "id": "tree-2",
+            "x": 14,
+            "y": 10.6,
+            "z": 5.5
+          },
+          {
+            "id": "tree-3",
+            "x": 22,
+            "y": 10.711,
+            "z": 5.5
+          },
+          {
+            "id": "tree-4",
+            "x": 30,
+            "y": 10.702,
+            "z": 6.2
+          },
+          {
+            "id": "tree-5",
+            "x": 38,
+            "y": 10.729,
+            "z": 6.2
+          },
+          {
+            "id": "tree-6",
+            "x": 46,
+            "y": 10.92,
+            "z": 5.5
+          },
+          {
+            "id": "tree-7",
+            "x": 54,
+            "y": 11.28,
+            "z": 5.5
+          }
+        ],
+        "lodVisibleCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blossomSync": true,
+        "petalsActive": false,
+        "drawCalls": 16,
+        "forward": [
+          0.9130889403123086,
+          0,
+          0.4077604530595697
+        ]
+      },
+      "white": {
+        "season": "summer",
+        "style": "white",
+        "position": 6,
+        "yaw": 0,
+        "bloomIds": [],
+        "positions": [
+          {
+            "id": "tree-1",
+            "x": 6,
+            "y": 10.305,
+            "z": 5.5
+          },
+          {
+            "id": "tree-2",
+            "x": 14,
+            "y": 10.6,
+            "z": 5.5
+          },
+          {
+            "id": "tree-3",
+            "x": 22,
+            "y": 10.711,
+            "z": 5.5
+          },
+          {
+            "id": "tree-4",
+            "x": 30,
+            "y": 10.702,
+            "z": 6.2
+          },
+          {
+            "id": "tree-5",
+            "x": 38,
+            "y": 10.729,
+            "z": 6.2
+          },
+          {
+            "id": "tree-6",
+            "x": 46,
+            "y": 10.92,
+            "z": 5.5
+          },
+          {
+            "id": "tree-7",
+            "x": 54,
+            "y": 11.28,
+            "z": 5.5
+          }
+        ],
+        "lodVisibleCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blossomSync": true,
+        "petalsActive": false,
+        "drawCalls": 14,
+        "forward": [
+          0.9130889403123086,
+          0,
+          0.4077604530595697
+        ]
+      },
+      "walk": {
+        "season": "summer",
+        "style": "white",
+        "position": 46,
+        "yaw": 0,
+        "bloomIds": [],
+        "positions": [
+          {
+            "id": "tree-1",
+            "x": 6,
+            "y": 10.305,
+            "z": 5.5
+          },
+          {
+            "id": "tree-2",
+            "x": 14,
+            "y": 10.6,
+            "z": 5.5
+          },
+          {
+            "id": "tree-3",
+            "x": 22,
+            "y": 10.711,
+            "z": 5.5
+          },
+          {
+            "id": "tree-4",
+            "x": 30,
+            "y": 10.702,
+            "z": 6.2
+          },
+          {
+            "id": "tree-5",
+            "x": 38,
+            "y": 10.729,
+            "z": 6.2
+          },
+          {
+            "id": "tree-6",
+            "x": 46,
+            "y": 10.92,
+            "z": 5.5
+          },
+          {
+            "id": "tree-7",
+            "x": 54,
+            "y": 11.28,
+            "z": 5.5
+          }
+        ],
+        "lodVisibleCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blossomSync": true,
+        "petalsActive": false,
+        "drawCalls": 14,
+        "forward": [
+          0.9130889403123084,
+          0,
+          0.40776045305957026
+        ]
+      },
+      "back": {
+        "season": "summer",
+        "style": "white",
+        "position": 46,
+        "yaw": 3.141592653589793,
+        "bloomIds": [],
+        "positions": [
+          {
+            "id": "tree-1",
+            "x": 6,
+            "y": 10.305,
+            "z": 5.5
+          },
+          {
+            "id": "tree-2",
+            "x": 14,
+            "y": 10.6,
+            "z": 5.5
+          },
+          {
+            "id": "tree-3",
+            "x": 22,
+            "y": 10.711,
+            "z": 5.5
+          },
+          {
+            "id": "tree-4",
+            "x": 30,
+            "y": 10.702,
+            "z": 6.2
+          },
+          {
+            "id": "tree-5",
+            "x": 38,
+            "y": 10.729,
+            "z": 6.2
+          },
+          {
+            "id": "tree-6",
+            "x": 46,
+            "y": 10.92,
+            "z": 5.5
+          },
+          {
+            "id": "tree-7",
+            "x": 54,
+            "y": 11.28,
+            "z": 5.5
+          }
+        ],
+        "lodVisibleCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blossomSync": true,
+        "petalsActive": false,
+        "drawCalls": 14,
+        "forward": [
+          -0.9130889403123084,
+          0,
+          -0.40776045305957026
+        ]
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "springOnlySpecifiedBlooms": true,
+        "summerNoBloom": true,
+        "blossomPetalsShadowSync": true,
+        "styleKeepsTreePositions": true,
+        "exactlyOneLodVisible": true,
+        "walkedAndLookedBack": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c15/C15-vegetation.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 513302
+    }
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:24.201Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": [
+      {
+        "id": "c15-self-made-vegetation",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "自制树形模板、固定种子与路边试区",
+        "units": "米/顶点/字节",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性"
+      }
+    ],
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    }
+  }
+}

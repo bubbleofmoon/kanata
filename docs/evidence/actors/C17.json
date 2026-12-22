@@ -1,0 +1,275 @@
+{
+  "source": {
+    "bytes": 17776,
+    "sha256": "b95b1f702000f6a7e61ccb66e8fc604424b269f8cdddf5fca603b6883277f729",
+    "animations": [
+      "idle",
+      "nod",
+      "wave",
+      "victory",
+      "newOutfit",
+      "summon",
+      "heroes"
+    ],
+    "morphWeightChannels": 5,
+    "morphTargets": [
+      2
+    ],
+    "externalUris": [
+      {
+        "kind": "buffer",
+        "index": 1,
+        "uri": "audio/voice.wav"
+      },
+      {
+        "kind": "image",
+        "index": 1,
+        "uri": "video/borrowed-character.png"
+      }
+    ],
+    "extensionsUsed": [
+      "KHR_audio_emitter"
+    ],
+    "skinJoints": 4,
+    "hasForbiddenExtras": true
+  },
+  "filtered": {
+    "inspection": {
+      "label": "filtered.glb",
+      "bytes": 14448,
+      "sha256": "95ca4a63a0acb02ebf1c547bd02c14262b58e74e8037032b34eec183feeab87d",
+      "structure": {
+        "ok": true,
+        "errors": []
+      },
+      "animations": [
+        "idle",
+        "nod",
+        "wave"
+      ],
+      "channelPaths": [
+        "rotation"
+      ],
+      "morphWeightChannels": 0,
+      "morphTargets": [
+        2
+      ],
+      "morphTargetNames": [
+        "smile",
+        "angry"
+      ],
+      "externalUris": [],
+      "extensionsUsed": [],
+      "images": 1,
+      "buffers": 1,
+      "materials": [
+        "CharacterMat"
+      ],
+      "extras": {
+        "safeNote": "keep-me"
+      },
+      "skinJoints": 4
+    },
+    "manifest": {
+      "checks": {
+        "allowedPresent": true,
+        "forbiddenAbsent": true,
+        "noWeightChannels": true,
+        "noExternalUris": true,
+        "noDangerousExtensions": true,
+        "skinPreserved": true,
+        "valid": true,
+        "morphTargetsConsistent": true
+      },
+      "pass": true,
+      "removedAnimations": [
+        {
+          "name": "victory",
+          "channels": 3,
+          "targets": [
+            "rotation",
+            "weights"
+          ]
+        },
+        {
+          "name": "newOutfit",
+          "channels": 2,
+          "targets": [
+            "rotation",
+            "weights"
+          ]
+        },
+        {
+          "name": "summon",
+          "channels": 3,
+          "targets": [
+            "rotation",
+            "weights"
+          ]
+        },
+        {
+          "name": "heroes",
+          "channels": 4,
+          "targets": [
+            "rotation",
+            "weights"
+          ]
+        }
+      ],
+      "removedMorphWeightChannels": [
+        {
+          "animation": "nod",
+          "node": 5
+        }
+      ],
+      "removedExternalImages": [
+        {
+          "index": 1,
+          "name": "borrowed-external-image",
+          "uri": "video/borrowed-character.png"
+        }
+      ],
+      "removedExternalBuffers": [
+        {
+          "index": 1,
+          "uri": "audio/voice.wav",
+          "byteLength": 32
+        }
+      ],
+      "removedExtensions": [
+        {
+          "scope": "root",
+          "key": "KHR_audio_emitter"
+        },
+        {
+          "scope": "extensionsUsed",
+          "key": "KHR_audio_emitter"
+        }
+      ],
+      "removedMaterials": [
+        {
+          "index": 1,
+          "name": "BorrowedExternalMat"
+        }
+      ],
+      "strippedExtras": [
+        "extras.audioTracks",
+        "extras.voiceClips",
+        "extras.borrowedVideos",
+        "extras.lipSync",
+        "asset.extras.lipRecording",
+        "scenes[0].extras.voiceClips",
+        "nodes[5].extras.audioClip"
+      ],
+      "sourceSha": "b95b1f702000f6a7e61ccb66e8fc604424b269f8cdddf5fca603b6883277f729",
+      "outputSha": "95ca4a63a0acb02ebf1c547bd02c14262b58e74e8037032b34eec183feeab87d"
+    }
+  },
+  "nomorph": {
+    "inspection": {
+      "label": "filtered-nomorph.glb",
+      "bytes": 11604,
+      "sha256": "5ef46422240fbe01ca12a8adbd94f8ed4ea2b6f660ff791b3894b59b29294362",
+      "structure": {
+        "ok": true,
+        "errors": []
+      },
+      "animations": [
+        "idle",
+        "nod",
+        "wave"
+      ],
+      "channelPaths": [
+        "rotation"
+      ],
+      "morphWeightChannels": 0,
+      "morphTargets": [
+        0
+      ],
+      "morphTargetNames": [],
+      "externalUris": [],
+      "extensionsUsed": [],
+      "images": 1,
+      "buffers": 1,
+      "materials": [
+        "CharacterMat"
+      ],
+      "extras": {
+        "safeNote": "keep-me"
+      },
+      "skinJoints": 4
+    },
+    "manifest": {
+      "checks": {
+        "allowedPresent": true,
+        "forbiddenAbsent": true,
+        "noWeightChannels": true,
+        "noExternalUris": true,
+        "noDangerousExtensions": true,
+        "skinPreserved": true,
+        "valid": true,
+        "morphTargetsConsistent": true
+      },
+      "pass": true,
+      "prunedMorphTargets": true
+    }
+  },
+  "reproducibility": {
+    "sameSha": true,
+    "sha256": "95ca4a63a0acb02ebf1c547bd02c14262b58e74e8037032b34eec183feeab87d",
+    "bytes": 14448
+  },
+  "webReadbackNode": {
+    "threeVersion": "180",
+    "clips": [
+      "idle",
+      "nod",
+      "wave"
+    ],
+    "joints": 4,
+    "morphTargets": [
+      "angry",
+      "smile"
+    ],
+    "sequence": [
+      {
+        "clip": "idle",
+        "duration": 1,
+        "samples": 60,
+        "changedJoints": 2,
+        "finite": true,
+        "maxDelta": 0.7173560637686514
+      },
+      {
+        "clip": "nod",
+        "duration": 1,
+        "samples": 60,
+        "changedJoints": 1,
+        "finite": true,
+        "maxDelta": 0.24740395881746924
+      },
+      {
+        "clip": "wave",
+        "duration": 1,
+        "samples": 60,
+        "changedJoints": 1,
+        "finite": true,
+        "maxDelta": 0.7173560637686514
+      },
+      {
+        "clip": "idle",
+        "duration": 1,
+        "samples": 60,
+        "changedJoints": 2,
+        "finite": true,
+        "maxDelta": 0.7173560637686514,
+        "restoreMax": 0
+      }
+    ],
+    "restoredToIdle": true
+  },
+  "limits": [
+    "未下载、未读取 DeepFish 混合文件（用户禁止且环境离线）；导出器仅用 KANATA 自造混合样本实测",
+    "许可清单仅为自制合成数据；若将来对获准的上游文件运行，仍须逐件核对模型、贴图、动作许可与署名"
+  ]
+}

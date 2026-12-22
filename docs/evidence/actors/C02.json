@@ -1,0 +1,537 @@
+{
+  "asset": {
+    "bytes": 238704,
+    "sha256": "90088cdf2306b564a64796af570fe7d84e1482040c50b7e2c6a25faf06aa1119",
+    "animations": [
+      "Idle",
+      "Walk"
+    ],
+    "stride": 0.6,
+    "cycle": 1.2,
+    "nominalSpeed": 1
+  },
+  "clipCheck": {
+    "clip": "Walk",
+    "duration": 1.2000000476837158,
+    "hipsTrackCount": 1,
+    "hipsRange": {
+      "x": 0,
+      "y": 0.029999971389770508,
+      "z": 0
+    },
+    "hasForwardRootMotion": false
+  },
+  "routes": {
+    "flat-before": {
+      "terrain": "flat",
+      "syncPhaseToSpeed": false,
+      "moveSpeed": 0.85,
+      "frames": 527,
+      "movingFrames": 424,
+      "left": {
+        "supportFrames": 208,
+        "segments": 8,
+        "maxHorizontalDrift": 0.08768367612292488,
+        "meanSegmentDrift": 0.06680442714388381,
+        "worstSegment": {
+          "startTime": 6.766666666666648,
+          "endTime": 7.349999999999979,
+          "frames": 36,
+          "maxDrift": 0.08768367612292488,
+          "maxDriftTime": 7.349999999999981
+        },
+        "minHeight": -0.009554129757508148,
+        "maxHeight": 3.2421810458593825e-08
+      },
+      "right": {
+        "supportFrames": 216,
+        "segments": 6,
+        "maxHorizontalDrift": 0.08768365666567357,
+        "meanSegmentDrift": 0.0876836555267933,
+        "worstSegment": {
+          "startTime": 2.716666666666662,
+          "endTime": 3.299999999999993,
+          "frames": 36,
+          "maxDrift": 0.08768365666567357,
+          "maxDriftTime": 3.2999999999999954
+        },
+        "minHeight": -0.0007830512280793539,
+        "maxHeight": 3.296055102464113e-08
+      },
+      "maxHorizontalDrift": 0.08768367612292488,
+      "minSoleHeight": -0.009554129757508148,
+      "maxSoleHeight": 3.296055102464113e-08,
+      "stopDriftFromRelease": 0,
+      "stopFootShift": {
+        "stop1": {
+          "left": 0.2764622692312333,
+          "right": 0.2764602264234197,
+          "frames": 36
+        },
+        "stop2": {
+          "left": 0.27646226923123307,
+          "right": 0.2764602264234197,
+          "frames": 36
+        }
+      },
+      "finalWeights": {
+        "walk": 0,
+        "idle": 1
+      },
+      "finalPosition": {
+        "x": 3.6780225534392045e-16,
+        "y": 0,
+        "z": -1.5,
+        "yaw": 3.141592653589793
+      },
+      "forwardEnd": {
+        "x": 0,
+        "y": 0,
+        "z": 1.5033333333333323
+      },
+      "beforeComparison": true
+    },
+    "flat-after": {
+      "terrain": "flat",
+      "syncPhaseToSpeed": true,
+      "moveSpeed": 0.85,
+      "frames": 527,
+      "movingFrames": 424,
+      "left": {
+        "supportFrames": 210,
+        "segments": 6,
+        "maxHorizontalDrift": 0.014345122049821413,
+        "meanSegmentDrift": 0.0049853416789966505,
+        "worstSegment": {
+          "startTime": 0.016666666666666666,
+          "endTime": 0.35,
+          "frames": 21,
+          "maxDrift": 0.014345122049821413,
+          "maxDriftTime": 0.3333333333333333
+        },
+        "minHeight": -0.009403830793236187,
+        "maxHeight": 1.668930046938577e-08
+      },
+      "right": {
+        "supportFrames": 214,
+        "segments": 6,
+        "maxHorizontalDrift": 0.0003294272615858018,
+        "meanSegmentDrift": 0.000218939174277936,
+        "worstSegment": {
+          "startTime": 0.36666666666666664,
+          "endTime": 1.0500000000000012,
+          "frames": 42,
+          "maxDrift": 0.0003294272615858018,
+          "maxDriftTime": 1.0333333333333332
+        },
+        "minHeight": -0.0007812176698734491,
+        "maxHeight": -1.8390958200775742e-10
+      },
+      "maxHorizontalDrift": 0.014345122049821413,
+      "minSoleHeight": -0.009403830793236187,
+      "maxSoleHeight": 1.668930046938577e-08,
+      "stopDriftFromRelease": 0,
+      "stopFootShift": {
+        "stop1": {
+          "left": 0.2764622692312333,
+          "right": 0.2764602264234197,
+          "frames": 36
+        },
+        "stop2": {
+          "left": 0.27646226923123307,
+          "right": 0.2764602264234197,
+          "frames": 36
+        }
+      },
+      "finalWeights": {
+        "walk": 0,
+        "idle": 1
+      },
+      "finalPosition": {
+        "x": 3.6780225534392045e-16,
+        "y": 0,
+        "z": -1.5,
+        "yaw": 3.141592653589793
+      },
+      "forwardEnd": {
+        "x": 0,
+        "y": 0,
+        "z": 1.5033333333333323
+      }
+    },
+    "flat-nominal": {
+      "terrain": "flat",
+      "syncPhaseToSpeed": true,
+      "moveSpeed": 1,
+      "frames": 465,
+      "movingFrames": 362,
+      "left": {
+        "supportFrames": 180,
+        "segments": 6,
+        "maxHorizontalDrift": 0.01684512204982269,
+        "meanSegmentDrift": 0.005856473043359188,
+        "worstSegment": {
+          "startTime": 0.016666666666666666,
+          "endTime": 0.3,
+          "frames": 18,
+          "maxDrift": 0.01684512204982269,
+          "maxDriftTime": 0.2833333333333333
+        },
+        "minHeight": -0.009554129757508148,
+        "maxHeight": 3.2421810458593825e-08
+      },
+      "right": {
+        "supportFrames": 182,
+        "segments": 6,
+        "maxHorizontalDrift": 0.00036213921495120704,
+        "meanSegmentDrift": 0.0003046251316324485,
+        "worstSegment": {
+          "startTime": 4.4499999999999895,
+          "endTime": 5.033333333333321,
+          "frames": 36,
+          "maxDrift": 0.00036213921495120704,
+          "maxDriftTime": 5.016666666666656
+        },
+        "minHeight": -0.0007830512209331814,
+        "maxHeight": 3.296055102464113e-08
+      },
+      "maxHorizontalDrift": 0.01684512204982269,
+      "minSoleHeight": -0.009554129757508148,
+      "maxSoleHeight": 3.296055102464113e-08,
+      "stopDriftFromRelease": 0,
+      "stopFootShift": {
+        "stop1": {
+          "left": 0.2764622692312333,
+          "right": 0.2764602264234197,
+          "frames": 36
+        },
+        "stop2": {
+          "left": 0.27646226923123307,
+          "right": 0.2764602264234197,
+          "frames": 36
+        }
+      },
+      "finalWeights": {
+        "walk": 0,
+        "idle": 1
+      },
+      "finalPosition": {
+        "x": 3.694351177427846e-16,
+        "y": 0,
+        "z": -1.5,
+        "yaw": 3.141592653589793
+      },
+      "forwardEnd": {
+        "x": 0,
+        "y": 0,
+        "z": 1.516666666666666
+      }
+    },
+    "slope-before": {
+      "terrain": "slope-8deg",
+      "syncPhaseToSpeed": false,
+      "moveSpeed": 0.85,
+      "frames": 527,
+      "movingFrames": 424,
+      "left": {
+        "supportFrames": 208,
+        "segments": 8,
+        "maxHorizontalDrift": 0.08211363427765828,
+        "meanSegmentDrift": 0.06270756539713342,
+        "worstSegment": {
+          "startTime": 2.116666666666664,
+          "endTime": 2.6999999999999953,
+          "frames": 36,
+          "maxDrift": 0.08211363427765828,
+          "maxDriftTime": 2.6999999999999975
+        },
+        "minHeight": -0.009648023660552396,
+        "maxHeight": 3.2740438069001065e-08
+      },
+      "right": {
+        "supportFrames": 216,
+        "segments": 6,
+        "maxHorizontalDrift": 0.08211361565219732,
+        "meanSegmentDrift": 0.0820049083030805,
+        "worstSegment": {
+          "startTime": 2.716666666666662,
+          "endTime": 3.299999999999993,
+          "frames": 36,
+          "maxDrift": 0.08211361565219732,
+          "maxDriftTime": 3.2999999999999954
+        },
+        "minHeight": -0.0007907467208092822,
+        "maxHeight": 3.3284473233141654e-08
+      },
+      "maxHorizontalDrift": 0.08211363427765828,
+      "minSoleHeight": -0.009648023660552396,
+      "maxSoleHeight": 3.3284473233141654e-08,
+      "stopDriftFromRelease": 0,
+      "stopFootShift": {
+        "stop1": {
+          "left": 0.2744399624954801,
+          "right": 0.2731014247530308,
+          "frames": 36
+        },
+        "stop2": {
+          "left": 0.2731035523675709,
+          "right": 0.2744380442553236,
+          "frames": 36
+        }
+      },
+      "finalWeights": {
+        "walk": 0,
+        "idle": 1
+      },
+      "finalPosition": {
+        "x": 3.6780225534392045e-16,
+        "y": -0.2108112520535872,
+        "z": -1.5,
+        "yaw": 3.141592653589793
+      },
+      "forwardEnd": {
+        "x": 0,
+        "y": 0.211279721502595,
+        "z": 1.5033333333333323
+      },
+      "beforeComparison": true
+    },
+    "slope-after": {
+      "terrain": "slope-8deg",
+      "syncPhaseToSpeed": true,
+      "moveSpeed": 0.85,
+      "frames": 527,
+      "movingFrames": 424,
+      "left": {
+        "supportFrames": 210,
+        "segments": 6,
+        "maxHorizontalDrift": 0.01488266755850276,
+        "meanSegmentDrift": 0.008252678512991043,
+        "worstSegment": {
+          "startTime": 0.016666666666666666,
+          "endTime": 0.35,
+          "frames": 21,
+          "maxDrift": 0.01488266755850276,
+          "maxDriftTime": 0.05
+        },
+        "minHeight": -0.009496247622309578,
+        "maxHeight": 1.6853315798481816e-08
+      },
+      "right": {
+        "supportFrames": 214,
+        "segments": 6,
+        "maxHorizontalDrift": 0.0057046685202618574,
+        "meanSegmentDrift": 0.0046081842251829335,
+        "worstSegment": {
+          "startTime": 1.7666666666666653,
+          "endTime": 2.466666666666663,
+          "frames": 43,
+          "maxDrift": 0.0057046685202618574,
+          "maxDriftTime": 2.466666666666665
+        },
+        "minHeight": -0.0007888951431768848,
+        "maxHeight": -1.857170806029984e-10
+      },
+      "maxHorizontalDrift": 0.01488266755850276,
+      "minSoleHeight": -0.009496247622309578,
+      "maxSoleHeight": 1.6853315798481816e-08,
+      "stopDriftFromRelease": 0,
+      "stopFootShift": {
+        "stop1": {
+          "left": 0.2744399624954801,
+          "right": 0.2731014247530308,
+          "frames": 36
+        },
+        "stop2": {
+          "left": 0.2731035523675709,
+          "right": 0.2744380442553236,
+          "frames": 36
+        }
+      },
+      "finalWeights": {
+        "walk": 0,
+        "idle": 1
+      },
+      "finalPosition": {
+        "x": 3.6780225534392045e-16,
+        "y": -0.2108112520535872,
+        "z": -1.5,
+        "yaw": 3.141592653589793
+      },
+      "forwardEnd": {
+        "x": 0,
+        "y": 0.211279721502595,
+        "z": 1.5033333333333323
+      },
+      "expectedRise": 0.42209097355618214,
+      "observedRise": 0.4220909735561822,
+      "rootPitchRad": 0.13962634015954636
+    },
+    "slope-nominal": {
+      "terrain": "slope-8deg",
+      "syncPhaseToSpeed": true,
+      "moveSpeed": 1,
+      "frames": 465,
+      "movingFrames": 362,
+      "left": {
+        "supportFrames": 180,
+        "segments": 6,
+        "maxHorizontalDrift": 0.0173178813754864,
+        "meanSegmentDrift": 0.009146686667224199,
+        "worstSegment": {
+          "startTime": 0.016666666666666666,
+          "endTime": 0.3,
+          "frames": 18,
+          "maxDrift": 0.0173178813754864,
+          "maxDriftTime": 0.05
+        },
+        "minHeight": -0.009648023660552424,
+        "maxHeight": 3.274043806206217e-08
+      },
+      "right": {
+        "supportFrames": 182,
+        "segments": 6,
+        "maxHorizontalDrift": 0.005603800290881034,
+        "meanSegmentDrift": 0.0045740040258774595,
+        "worstSegment": {
+          "startTime": 4.4499999999999895,
+          "endTime": 5.033333333333321,
+          "frames": 36,
+          "maxDrift": 0.005603800290881034,
+          "maxDriftTime": 5.033333333333323
+        },
+        "minHeight": -0.0007907467135927007,
+        "maxHeight": 3.328447331640838e-08
+      },
+      "maxHorizontalDrift": 0.0173178813754864,
+      "minSoleHeight": -0.009648023660552424,
+      "maxSoleHeight": 3.328447331640838e-08,
+      "stopDriftFromRelease": 0,
+      "stopFootShift": {
+        "stop1": {
+          "left": 0.2744399624954801,
+          "right": 0.2731014247530308,
+          "frames": 36
+        },
+        "stop2": {
+          "left": 0.2731035523675709,
+          "right": 0.2744380442553236,
+          "frames": 36
+        }
+      },
+      "finalWeights": {
+        "walk": 0,
+        "idle": 1
+      },
+      "finalPosition": {
+        "x": 3.694351177427846e-16,
+        "y": -0.2108112520535872,
+        "z": -1.5,
+        "yaw": 3.141592653589793
+      },
+      "forwardEnd": {
+        "x": 0,
+        "y": 0.21315359929862693,
+        "z": 1.516666666666666
+      }
+    }
+  },
+  "turnAndStop": {
+    "targetYaw": 1.5707963267948966,
+    "finalYaw": 1.5707963267948966,
+    "facingDotTarget": 1,
+    "movedX": 1.2500000000000004,
+    "stopPos": [
+      1.2500000000000004,
+      7.654042494670969e-17
+    ],
+    "afterWaitPos": [
+      1.2500000000000004,
+      7.654042494670969e-17
+    ],
+    "stopHoldDelta": 0,
+    "idleWeightAtStop": 1,
+    "idleWeightAfterWait": 1,
+    "sampleTrace": [
+      {
+        "t": 0.02,
+        "x": 0,
+        "z": 0,
+        "yaw": 0.1,
+        "speed": 0
+      },
+      {
+        "t": 0.27,
+        "x": 0.017,
+        "z": 0,
+        "yaw": 1.571,
+        "speed": 1
+      },
+      {
+        "t": 0.52,
+        "x": 0.267,
+        "z": 0,
+        "yaw": 1.571,
+        "speed": 1
+      },
+      {
+        "t": 0.77,
+        "x": 0.517,
+        "z": 0,
+        "yaw": 1.571,
+        "speed": 1
+      },
+      {
+        "t": 1.02,
+        "x": 0.767,
+        "z": 0,
+        "yaw": 1.571,
+        "speed": 1
+      },
+      {
+        "t": 1.27,
+        "x": 1.017,
+        "z": 0,
+        "yaw": 1.571,
+        "speed": 1
+      }
+    ]
+  },
+  "wallStop": {
+    "hitTime": 0.5166666666666666,
+    "posAtEnd": [
+      0,
+      0.5
+    ],
+    "maxDeltaAfterHit": 0,
+    "finalZ": 0.5,
+    "blocked": true
+  },
+  "visual": [
+    {
+      "name": "walk-flat-side",
+      "file": "test-results\\actors\\C02\\walk-flat-side.png",
+      "slope": 0,
+      "position": [
+        0,
+        0,
+        -0.5000000000000002
+      ],
+      "time": 1.0000000000000013
+    },
+    {
+      "name": "walk-slope8-side",
+      "file": "test-results\\actors\\C02\\walk-slope8-side.png",
+      "slope": 0.13962634015954636,
+      "position": [
+        0,
+        -0.07027041735119575,
+        -0.5000000000000002
+      ],
+      "time": 1.0000000000000013
+    }
+  ],
+  "limits": [
+    "未取得 VRoid AvatarSample A 或 Ekza CC0 VRMA，动作与蒙皮均为 KANATA 自制程序样件；真实 VRM 人形与真实 VRMA 重定向未测"
+  ]
+}

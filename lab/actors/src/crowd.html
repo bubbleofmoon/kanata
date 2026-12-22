@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KANATA · 路人外观与同屏开销 #56</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+  html, body { margin: 0; height: 100%; background: #1b2028; color: #edf1f6; overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; }
+  #ui { position: fixed; left: 12px; top: 12px; width: 330px; max-height: calc(100vh - 24px); overflow: auto;
+        background: rgba(17,21,28,.9); border: 1px solid #3d4858; border-radius: 10px; padding: 12px; box-sizing: border-box; font-size: 12px; }
+  h1 { font-size: 15px; margin: 0 0 8px; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+  button { background: #2a3545; color: #edf1f6; border: 1px solid #4b5c72; border-radius: 6px; padding: 5px 8px; cursor: pointer; font-size: 12px; }
+  button.active { background: #4d7fb5; border-color: #96bfeb; }
+  #metrics { white-space: pre-wrap; font-family: Consolas, monospace; font-size: 11px; color: #c2d3e6; background: #10151d; border-radius: 6px; padding: 7px; margin-top: 6px; }
+  .hint { color: #92a3b8; line-height: 1.45; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="ui">
+  <h1>路人外观配方与同屏开销 · #56</h1>
+  <div class="hint">自制角色样件与 4 套固定配方（无 Unity UMA 资源）。固定机位与画质，切换同屏人数观察增量；换装不改变人物标识、路线或任务。</div>
+  <div class="row">
+    <button data-count="0">空场</button>
+    <button data-count="1">1 人</button>
+    <button data-count="4" class="active">4 人</button>
+    <button data-count="8">8 人</button>
+    <button data-count="16">16 人</button>
+  </div>
+  <div class="row">
+    <button id="change-outfit">首个路人换装</button>
+    <button id="measure">测量 3 秒帧间隔</button>
+  </div>
+  <div id="metrics">加载中…</div>
+</div>
+<!--app-->
+</body>
+</html>

@@ -1,0 +1,407 @@
+{
+  "ticket": "C10",
+  "generatedAt": "2026-12-22T12:49:09.485Z",
+  "factClass": "synthetic-self-made",
+  "disclaimer": "自制立体像对与自制相机/检查点；非真实立体卫星、非实测。未安装/未运行 NASA Ames Stereo Pipeline。",
+  "startup": {
+    "realInputPresent": false,
+    "missing": [
+      "左侧授权影像",
+      "右侧授权影像",
+      "有效重叠区",
+      "相机参数/RPC",
+      "独立高程检查资料",
+      "许可与离线加工条件"
+    ],
+    "decision": {
+      "status": "STOP_资料评估",
+      "run": false,
+      "missing": [
+        "左侧授权影像",
+        "右侧授权影像",
+        "有效重叠区",
+        "相机参数/RPC",
+        "独立高程检查资料",
+        "许可与离线加工条件"
+      ],
+      "message": "仅有单幅图/缺相机模型/缺独立核验依据或授权不清时停在资料评估。"
+    },
+    "syntheticFallback": "固定种子渲染左右视图（含坡度、屋顶、树冠、无纹理块、云影、遮挡空洞）验证匹配/置信/空洞/报错路径"
+  },
+  "data": {
+    "left": {
+      "id": "c10-left",
+      "kind": "synthetic-self-made",
+      "label": "自制样例（非实测，不可冒充实测）",
+      "what": "自制左视影像 160x160",
+      "units": "像素；相机高度 80 米、基线 24 米、焦距 210 像素",
+      "origin": "本次由 lab/geodata 脚本按固定种子生成",
+      "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+      "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+      "sha256": "7e351a33bd14e949158341f1a7178b1515e783bb3c5b3c5335aa270bab3427ae"
+    },
+    "right": {
+      "id": "c10-right",
+      "kind": "synthetic-self-made",
+      "label": "自制样例（非实测，不可冒充实测）",
+      "what": "自制右视影像 160x160",
+      "units": "同上",
+      "origin": "本次由 lab/geodata 脚本按固定种子生成",
+      "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+      "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+      "sha256": "8600549bf0aa83665818e589e7067ad5d65ec7e2760284d657c6e97d4c0e9bef"
+    },
+    "camera": {
+      "left": {
+        "id": "left",
+        "x": -12,
+        "y": 0,
+        "h": 80
+      },
+      "right": {
+        "id": "right",
+        "x": 12,
+        "y": 0,
+        "h": 80
+      }
+    },
+    "truthUsedFor": "只用于生成与独立留出点评价，不参与匹配"
+  },
+  "matching": {
+    "algorithm": "自制 5x5 ZNCC 块匹配 + 抛物线亚像素 + 左右一致性检查（非 NASA Ames Stereo Pipeline；未安装 ASP）",
+    "milliseconds": 66.9,
+    "searchRangePx": [
+      56,
+      78
+    ],
+    "nccMin": 0.72,
+    "varianceMin": 100,
+    "uniquenessMarginMin": 0.008,
+    "lrMaxPx": 1,
+    "totalPixels": 25600,
+    "validPx": 6690,
+    "coverage": 0.2613,
+    "coverageOfValidLeftPixels": 0.4776,
+    "lowConfidencePixels": 5240,
+    "lrRejectedPixels": 1050,
+    "speckleRejectedPixels": 1027,
+    "invalidLeftPixels": 11593,
+    "meanNccValid": 0.908
+  },
+  "independentCheckpoints": {
+    "classMetrics": {
+      "ground": {
+        "checkpoints": 183,
+        "valid": 147,
+        "coverage": 0.8033,
+        "stereo": {
+          "n": 147,
+          "maeM": 0.615,
+          "rmseM": 1.649,
+          "p95M": 3.35,
+          "maxM": 8.516
+        },
+        "existingBareEarthVsSameTruth": {
+          "n": 183,
+          "maeM": 0.288,
+          "rmseM": 0.318,
+          "p95M": 0.449,
+          "maxM": 0.45
+        }
+      },
+      "tree": {
+        "checkpoints": 12,
+        "valid": 12,
+        "coverage": 1,
+        "stereo": {
+          "n": 12,
+          "maeM": 0.491,
+          "rmseM": 0.715,
+          "p95M": 1.861,
+          "maxM": 1.861
+        },
+        "existingBareEarthVsSameTruth": {
+          "n": 12,
+          "maeM": 3.588,
+          "rmseM": 3.954,
+          "p95M": 6.226,
+          "maxM": 6.226
+        }
+      },
+      "roof": {
+        "checkpoints": 24,
+        "valid": 24,
+        "coverage": 1,
+        "stereo": {
+          "n": 24,
+          "maeM": 0.354,
+          "rmseM": 0.633,
+          "p95M": 1.689,
+          "maxM": 2.221
+        },
+        "existingBareEarthVsSameTruth": {
+          "n": 24,
+          "maeM": 6.738,
+          "rmseM": 6.859,
+          "p95M": 8.416,
+          "maxM": 8.442
+        }
+      }
+    },
+    "regionStats": {
+      "textureless": {
+        "x0": -20,
+        "x1": -12,
+        "y0": 8,
+        "y1": 16,
+        "validPoints": 67,
+        "expectedIfMatched": 185.8,
+        "suppressionRatio": 0.3605,
+        "core": {
+          "x0": -19.4,
+          "x1": -12.6,
+          "y0": 8.6,
+          "y1": 15.4,
+          "validPoints": 11,
+          "expectedIfMatched": 134.3,
+          "suppressionRatio": 0.0819,
+          "note": "0.6 米内缩用于避开与有纹理邻域重叠的 5x5 匹配窗口边界。"
+        },
+        "pixelBased": {
+          "totalValidLeftPixels": 420,
+          "matchedValidPixels": 82,
+          "retainedRatio": 0.1952,
+          "coreTotalValidLeftPixels": 272,
+          "coreMatchedValidPixels": 0,
+          "coreRetainedRatio": 0,
+          "note": "按左图像素来源统计：core 为 5x5 窗口完全落在无纹理块内的像素；边界窗口与邻域有纹理重叠。"
+        }
+      },
+      "cloudShadow": {
+        "x0": 6,
+        "x1": 18,
+        "y0": -20,
+        "y1": -10,
+        "validPoints": 409
+      },
+      "buildingOcclusionEstimate": "左右一致性拒绝与空洞像素计入 lowConf/lrRejected；屋顶边缘与背向面可能缺值"
+    },
+    "note": "自制 1 米网格 DSM 与自制“既有”2 米裸地格网对照；真值检查点按类别统计，屋顶/树冠不是裸地。"
+  },
+  "cost": {
+    "matchingMs": 66.9,
+    "manualRepairMinutes": null,
+    "manualRepairStatus": "未做人工修补，耗时为 null",
+    "aspRun": false,
+    "aspirationalCostNote": "未试 ASP；若要在真实数据上扩大区域，须另计参数准备、孔洞修补和人工核查。"
+  },
+  "stopDecision": {
+    "triggered": true,
+    "reason": "真实启动条件（授权立体影像对、重叠、相机/RPC、独立高程检查）缺失；现有研究指出道口 100 米内已有 0.5 米激光/地面格网和 0.25 米正射，立体卫星若不能补足缺口或精度不优，不应扩大区域。",
+    "realInputDecision": "STOP 资料评估；自制试验只证明算法/报错路径。",
+    "nextMinimum": [
+      "若获得授权立体像对，记录时相、重叠、相机/RPC 与坐标基准",
+      "预留不参与配准的独立高程点，按地面/树冠/屋顶分类报告",
+      "与已有 0.5 米激光/格网比较覆盖、空洞和误差后再决定是否送入建模"
+    ]
+  },
+  "checks": {
+    "syntheticSurfaceMatchingRun": true,
+    "lrConsistencyAndConfidenceActive": true,
+    "texturelessSuppressed": true,
+    "groundCheckpointsValid": true,
+    "roofCheckpointsValid": true,
+    "treeCheckpointsValid": true,
+    "notTreatedAsBareEarth": true,
+    "startupRealBlocked": true,
+    "startupMissingCameraBlocked": true,
+    "startupMissingHoldoutBlocked": true,
+    "startupSelfReady": true,
+    "offlineHtmlStaticPass": true,
+    "browserChecksPass": true
+  },
+  "artifacts": {
+    "html": "lab/geodata/dist/c10/C10-stereo.html",
+    "htmlBytes": 537023,
+    "leftPng": "lab/geodata/dist/c10/left-self-made.png",
+    "rightPng": "lab/geodata/dist/c10/right-self-made.png",
+    "layerJson": "lab/geodata/dist/c10/stereo-layer.json",
+    "startupChecks": "lab/geodata/dist/c10/startup-checks.json"
+  },
+  "browserReport": {
+    "label": "C10 离线表面层开关核对",
+    "available": true,
+    "status": "executed",
+    "checks": {
+      "ok": true,
+      "errors": [],
+      "network": [],
+      "initial": {
+        "stereoVisible": false,
+        "baseVisible": true,
+        "camera": [
+          0.828283,
+          0,
+          0.560309,
+          0,
+          0.323303,
+          0.816739,
+          -0.477926,
+          0,
+          -0.457626,
+          0.577007,
+          0.676491,
+          0,
+          -46,
+          62,
+          68,
+          1
+        ]
+      },
+      "enabled": {
+        "stereoVisible": true,
+        "baseVisible": true,
+        "camera": [
+          0.828283,
+          0,
+          0.560309,
+          0,
+          0.323303,
+          0.816739,
+          -0.477926,
+          0,
+          -0.457626,
+          0.577007,
+          0.676491,
+          0,
+          -46,
+          62,
+          68,
+          1
+        ]
+      },
+      "disabled": {
+        "stereoVisible": false,
+        "baseVisible": true,
+        "camera": [
+          0.828283,
+          0,
+          0.560309,
+          0,
+          0.323303,
+          0.816739,
+          -0.477926,
+          0,
+          -0.457626,
+          0.577007,
+          0.676491,
+          0,
+          -46,
+          62,
+          68,
+          1
+        ]
+      },
+      "checks": {
+        "noNetwork": true,
+        "noErrors": true,
+        "initialHidden": true,
+        "toggled": true,
+        "restored": true,
+        "baseRestored": true
+      }
+    }
+  },
+  "offlineHtmlStatic": {
+    "file": "lab/geodata/dist/c10/C10-stereo.html",
+    "external": [],
+    "checks": {
+      "hasDoctype": true,
+      "hasInlineScript": true,
+      "noExternalResources": true,
+      "hasThreeLicense": true,
+      "hasProjectLicense": true,
+      "expectedStrings": true,
+      "bytes": 537023
+    }
+  },
+  "provenance": {
+    "checkedAt": "2026-12-22T12:49:09.487Z",
+    "workspace": "lab/geodata",
+    "writeScope": [
+      "lab/geodata/",
+      "docs/evidence/geodata/"
+    ],
+    "inputs": [
+      {
+        "id": "c10-stereo-pair",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "自制左右视影像、相机与真值",
+        "units": "像素/米",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性",
+        "camera": {
+          "left": {
+            "id": "left",
+            "x": -12,
+            "y": 0,
+            "h": 80
+          },
+          "right": {
+            "id": "right",
+            "x": 12,
+            "y": 0,
+            "h": 80
+          }
+        },
+        "baselineM": 24
+      },
+      {
+        "id": "c10-existing-grid",
+        "kind": "synthetic-self-made",
+        "label": "自制样例（非实测，不可冒充实测）",
+        "what": "自制带噪 2 米裸地格网（对照用）",
+        "units": "米",
+        "origin": "本次由 lab/geodata 脚本按固定种子生成",
+        "license": "项目自有代码生成，随仓库 LICENSE；不含第三方影像或模型",
+        "usage": "仅用于验证算法、报错路径与离线页面可检查性"
+      }
+    ],
+    "tools": {
+      "node": "v26.8.1",
+      "platform": "win32",
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "sharp": "0.35.6",
+      "playwrightCore": "1.66.1",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    "licenses": {
+      "three": {
+        "version": "0.180.0",
+        "license": "MIT",
+        "path": "examples/sakura/node_modules/three/LICENSE"
+      },
+      "esbuild": {
+        "version": "0.28.2",
+        "license": "MIT",
+        "usage": "仅本机构建，不分发可执行文件"
+      },
+      "sharp": {
+        "version": "0.35.6",
+        "license": "Apache-2.0",
+        "usage": "仅本机像素读写；libvips 等随包依赖按各自许可，未随本仓库分发"
+      },
+      "playwrightCore": {
+        "version": "1.66.1",
+        "license": "Apache-2.0",
+        "usage": "仅本机自动化检查；复用本机 Chrome"
+      },
+      "chrome": {
+        "usage": "本机只读浏览器，不下载、不登录、不分发"
+      }
+    }
+  }
+}
