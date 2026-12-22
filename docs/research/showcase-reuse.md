@@ -76,6 +76,22 @@
 | [Live2D 互动查看器](https://www.bilibili.com/toy/miku-live2d-rig/index.html) | 视线跟随、眨眼、物理、线框、图层分离和重置 | 借鉴表情调试面板。若另做二维对话立绘，再查 [Cubism 样例](https://www.live2d.com/zh-CHS/learn/sample/simple-model/)及[分类使用条件](https://www.live2d.com/learn/sample/model-terms/) |
 | [假面骑士 3D 演示](https://www.bilibili.com/toy/kamenrider_3d/index.html) | 桌面页面明确提示仅限哔哩哔哩 App 内访问 | 未实测移动端。首轮无需依赖它 |
 
+<a id="character-lighting"></a>
+
+## 角色受光参考 · KKS Chara Studio
+
+**检索名待确认。** 暂未核实 `endfieldkatsu` 是哪一个项目的正式名称。最接近的公开资料是塔罗斯菌的[前瞻演示](https://www.bilibili.com/video/BV11tat6zEfb/)与[后续测试](https://www.bilibili.com/video/BV1oxaB6QEt7/)。作者说明在 KKS Chara Studio 录制，项目不附游戏角色或贴图。[MuelDash 的英文演示说明](https://www.youtube.com/watch?v=K5HFi11HgLI)列出当时的 EndFieldStudio 0.9.43 和 EndField.Shader.CharacterNPR 0.71.0，描述了面部受光、头发高光、分材质表现和轮廓。这些是演示说明中的版本与效果，尚未核实两位发布者是否指同一发行包。
+
+**可借鉴的部分**　把面部、头发、服装拆开观察。下表供 [#52 原创角色](../tickets/candidates/C01.md) 回读时选用，复拍可借用 [#67](../tickets/candidates/C16.md) 的机位记录。使用自己的模型和贴图，固定姿势、曝光与镜头，每次只改变一项。
+
+| 对照 | 怎样观察 |
+|---|---|
+| 固定正脸，让主光从左侧转到右侧 | 鼻梁、眼窝和刘海投影是否突跳，明暗交界有没有遮住表情 |
+| 固定光源，人物从正面转到侧面和背面 | 高光是否跟着头发体积，发梢、脸颊和耳边的轮廓有无断线或双线 |
+| 保持同帧，轮换 VRM 与标准材质 GLB | 分别记录布料、金属或皮革的读感、缺失的材质通道和必要的网页补偿。没有对应材质时写明未测 |
+
+**可直接复用的入口**　[pixiv 的 VRMLoaderPlugin](https://github.com/pixiv/three-vrm/blob/v3.6.1/packages/three-vrm/src/VRMLoaderPlugin.ts) 默认接入 [MToon 模块](https://github.com/pixiv/three-vrm/blob/v3.6.1/packages/three-vrm-materials-mtoon/package.json)，采用 [MIT](https://github.com/pixiv/three-vrm/blob/v3.6.1/LICENSE)。先用 [VRM 的 MToon 规范](https://github.com/vrm-c/vrm-specification/blob/94e82dd346fa6cf0337c4421728640e5252dd38e/specification/VRMC_materials_mtoon-1.0/README.md)中的明暗色、阴影过渡、边缘光和描边做对照。脸部专用阴影和发丝高光须看实测差距再决定是否额外制作。现有资料未确认 KKS 插件能导出 Three.js 材质，也未核实其源码和分发许可。本轮未安装、运行或移植该插件。
+
 ## 暂不纳入游戏工程
 
 - **官方素材也要看软件分发条款。** [KAMATTE AI](https://kizunaai.com/download/kamatteaimodel/) 和 [Halloween 2026](https://kizunaai.com/download/kizuna-ai_halloween-2026-model/) 有官方下载，但[官方二创指南的三维模型条款](https://kizunaai.com/guideline/)明确禁止分发内置原版或改版模型的软件。公开网页和离线游戏包不随附这些模型。
