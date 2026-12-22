@@ -1,0 +1,451 @@
+{
+  "ticket": "K7a",
+  "status": "automated-data-checks-passed-browser-screenshots-pending",
+  "generatedAtUtc": "2026-12-22T12:49:03.401Z",
+  "device": {
+    "node": "v26.8.1",
+    "npm": "npm/11.19.0 node/v26.8.1 win32 x64 workspaces/false",
+    "os": "win32 node x64",
+    "platform": "win32"
+  },
+  "inputHashChecks": [
+    {
+      "id": "osm-route-snapshot",
+      "file": "snapshot/kamakura.json",
+      "status": "match",
+      "expected": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "actual": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193"
+    },
+    {
+      "id": "plateau-buildings-snapshot",
+      "file": "snapshot/plateau.json",
+      "status": "match",
+      "expected": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "actual": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0"
+    },
+    {
+      "id": "kanagawa-terrain-snapshot",
+      "file": "snapshot/terrain.json",
+      "status": "match",
+      "expected": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "actual": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3"
+    },
+    {
+      "id": "earth-texture",
+      "file": "assets/earth.webp",
+      "status": "match",
+      "expected": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+      "actual": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec"
+    }
+  ],
+  "sourceProvenance": [
+    {
+      "id": "osm-route-snapshot",
+      "version": "实验快照 2026-12-12T21:21:21Z，取自 b3842817a86fe96ac9e5d293edfab26955c8b3c5/data",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "retrieval": "只读复制自 examples/kamakura/data/kamakura.json（原样本树副本）",
+      "processing": "仅转换为局部米制坐标与校验，不改动原始数据；运行时离线读取，不请求地图服务。",
+      "scope": "道路 165632713 的五个控制点、五个候选视点、51 条周边道路折线、4 条铁路折线、1 条海岸线。快照不含原始 OSM 节点 ID、版本号或变更集；节点 ID 需由原始 OSM 文件回查。"
+    },
+    {
+      "id": "plateau-buildings-snapshot",
+      "version": "2024 年度 52397460 网格 LOD1 实验快照，取自 b3842817a86fe96ac9e5d293edfab26955c8b3c5/data",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024",
+      "license": "PDL 1.0（原则）/ PLATEAU 第 3 条允许商用并与 CC BY 4.0 兼容；模型权利归镰仓市",
+      "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+      "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "retrieval": "只读复制自 examples/kamakura/data/plateau.json（原样本树副本）",
+      "processing": "实验快照仅保留 id、footprint、base、height；生产导入独立校验高度、底面闭合与许可来源，保留拒收与降级记录。",
+      "scope": "较大矩形筛选后的 71 栋有效建筑。原始百米圆相交统计为 33 栋（含 1 栋缺值），快照已筛除缺值建筑；两者口径分别报告。"
+    },
+    {
+      "id": "kanagawa-terrain-snapshot",
+      "version": "FY2021 09MD5232，快照从 0.5 米重采样为 2 米、分米保存",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "license": "CC BY 4.0",
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+      "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "retrieval": "只读复制自 examples/kamakura/data/terrain.json（原样本树副本）",
+      "processing": "缺值保持缺失并记录位置；地形网格仅用于派生地表与剖面，不改写为海拔零。",
+      "scope": "局部范围 X[-110,110] m、Z[-192,64] m，2 米间距，129×111 格；有效 13,467 格，缺值 852 格（不按 0 处理）。"
+    },
+    {
+      "id": "earth-texture",
+      "version": "样片资源副本，取自 examples/kamakura/assets/earth.webp",
+      "sourceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "license": "Public Domain（Natural Earth）；样片着色版沿用原样片说明",
+      "attribution": "Earth texture derived from Natural Earth I, public domain, recolored with synthetic cloud cover.",
+      "sha256": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+      "retrieval": "只读复制自 examples/kamakura/assets/earth.webp",
+      "processing": "原图嵌入单文件 HTML，运行时不发网络请求。",
+      "scope": "仅用于地球入口的离线底图；不用于街区贴图或影像重建。"
+    }
+  ],
+  "coordinateConvention": {
+    "origin": {
+      "lat": 35.3066013,
+      "lon": 139.5020923,
+      "epsgLocal": "EPSG:6677"
+    },
+    "projection": {
+      "name": "JGD2011 / Japan Plane Rectangular CS IX (TM) relative to crossing anchor",
+      "a": 6378137,
+      "invF": 298.257222101,
+      "k0": 0.9999,
+      "lat0Deg": 36,
+      "lon0Deg": 139.83333333333334,
+      "axes": "X=east(+), Y=up(elevation), Z=south(+)",
+      "horizontalUnit": "metre",
+      "verticalDatum": "Kanagawa FY2021 ground grid, Tokyo Bay mean sea level (Tokyo Peil)",
+      "lonLatOrder": "input arrays are [longitude, latitude]"
+    },
+    "axes": "X east, Y up, Z south, metres",
+    "lonLatOrder": "[longitude, latitude]"
+  },
+  "route": {
+    "valid": true,
+    "wayId": 165632713,
+    "lengthMetres": 92.546129,
+    "referenceLengthMetres": 92.545606,
+    "planarDeltaMetres": 0.000523,
+    "startHeightMetres": 20.177459,
+    "endHeightMetres": 10.733298,
+    "heightStartDeltaMetres": -0.002541,
+    "heightEndDeltaMetres": 0.003298,
+    "startEndHeightReference": {
+      "start": 20.18,
+      "end": 10.73
+    },
+    "nodesNorthToSouth": [
+      {
+        "pathIndex": 0,
+        "m": 0,
+        "lat": 35.3074913,
+        "lon": 139.5020223,
+        "x": -6.034423,
+        "z": -98.763948,
+        "wayPointIndex": 7,
+        "distanceToCrossingOrigin": 98.948
+      },
+      {
+        "pathIndex": 1,
+        "m": 28.880879,
+        "lat": 35.3072315,
+        "lon": 139.5020422,
+        "x": -4.321465,
+        "z": -69.933913,
+        "wayPointIndex": 6,
+        "distanceToCrossingOrigin": 70.067
+      },
+      {
+        "pathIndex": 2,
+        "m": 52.945419,
+        "lat": 35.3070168,
+        "lon": 139.5020798,
+        "x": -0.982048,
+        "z": -46.102203,
+        "wayPointIndex": 5,
+        "distanceToCrossingOrigin": 46.113
+      },
+      {
+        "pathIndex": 3,
+        "m": 82.347894,
+        "lat": 35.3067529,
+        "lon": 139.5021094,
+        "x": 1.611541,
+        "z": -16.814342,
+        "wayPointIndex": 4,
+        "distanceToCrossingOrigin": 16.891
+      },
+      {
+        "pathIndex": 4,
+        "m": 92.546129,
+        "lat": 35.3066614,
+        "lon": 139.5020987,
+        "x": 0.604402,
+        "z": -6.665959,
+        "wayPointIndex": 3,
+        "distanceToCrossingOrigin": 6.693
+      }
+    ],
+    "wayPointIndices": [
+      7,
+      6,
+      5,
+      4,
+      3
+    ],
+    "expectedWayIndices": [
+      7,
+      6,
+      5,
+      4,
+      3
+    ],
+    "wayIndicesMatch": true,
+    "nodeIds": null,
+    "nodeIdProvenance": "snapshot-lacks-original-osm-node-ids",
+    "documentedExpectedNodeIdsNorthToSouth": [
+      6282054869,
+      6717865188,
+      4347526780,
+      4347526786,
+      3937277730
+    ],
+    "documentedCrossingNodeId": 3937261506,
+    "documentedNodeIdsStatus": "unverified-without-raw-osm",
+    "originOutsideWalkable": true,
+    "endNorthOfCrossing": true,
+    "crossingDistanceAtEndMetres": 6.6933,
+    "views": [
+      {
+        "index": 0,
+        "m": 0,
+        "nodeIndex": 0,
+        "bearing": 174,
+        "x": -6.034423,
+        "z": -98.763948,
+        "groundY": 20.177459,
+        "eyeY": 21.8175,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 1,
+        "m": 28.880879,
+        "nodeIndex": 1,
+        "bearing": 171,
+        "x": -4.321465,
+        "z": -69.933913,
+        "groundY": 17.49286,
+        "eyeY": 19.1329,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 2,
+        "m": 52.945419,
+        "nodeIndex": 2,
+        "bearing": 175,
+        "x": -0.982048,
+        "z": -46.102203,
+        "groundY": 15.01022,
+        "eyeY": 16.6502,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 3,
+        "m": 82.347894,
+        "nodeIndex": 3,
+        "bearing": 185,
+        "x": 1.611541,
+        "z": -16.814342,
+        "groundY": 11.829203,
+        "eyeY": 13.4692,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 4,
+        "m": 92.546129,
+        "nodeIndex": 4,
+        "bearing": 184,
+        "x": 0.604402,
+        "z": -6.665959,
+        "groundY": 10.733298,
+        "eyeY": 12.3733,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      }
+    ]
+  },
+  "profileSample": [
+    {
+      "m": 0,
+      "x": -6.0344,
+      "z": -98.7639,
+      "y": 20.1775
+    },
+    {
+      "m": 0.9951,
+      "x": -5.9754,
+      "z": -97.7706,
+      "y": 20.0771
+    },
+    {
+      "m": 1.9902,
+      "x": -5.9164,
+      "z": -96.7772,
+      "y": 19.9777
+    },
+    {
+      "m": 2.9854,
+      "x": -5.8574,
+      "z": -95.7838,
+      "y": 19.8884
+    },
+    {
+      "m": 3.9805,
+      "x": -5.7983,
+      "z": -94.7905,
+      "y": 19.8334
+    },
+    {
+      "m": 4.9756,
+      "x": -5.7393,
+      "z": -93.7971,
+      "y": 19.768
+    },
+    {
+      "m": 90.5559,
+      "x": 0.801,
+      "z": -8.6465,
+      "y": 10.9099
+    },
+    {
+      "m": 91.551,
+      "x": 0.7027,
+      "z": -7.6562,
+      "y": 10.7828
+    },
+    {
+      "m": 92.5461,
+      "x": 0.6044,
+      "z": -6.666,
+      "y": 10.7333
+    }
+  ],
+  "projectionRoundtrip": [
+    {
+      "name": "origin",
+      "errorDegrees": 0
+    },
+    {
+      "name": "east-offset",
+      "lon": 139.5030923,
+      "local": {
+        "x": 90.94125907824127,
+        "z": 0.30340503630577587
+      },
+      "back": {
+        "lon": 139.50309230000005,
+        "lat": 35.30660130000003
+      },
+      "errorDegrees": 6.703246762680666e-14,
+      "eastPositive": false
+    },
+    {
+      "name": "south-offset",
+      "lon": 139.5020923,
+      "lat": 35.305701299999996,
+      "local": {
+        "x": -0.33511091590480646,
+        "z": 99.85212871422118
+      },
+      "back": {
+        "lon": 139.5020923,
+        "lat": 35.30570130000004
+      },
+      "errorDegrees": 4.263256414560601e-14,
+      "southPositive": false
+    }
+  ],
+  "reorderCheck": {
+    "inputPermutation": "features reversed, views reversed, plateau buildings reversed; way node order preserved",
+    "routeEqual": true,
+    "fullCanonicalModelEqual": true,
+    "reorderedCanonicalSha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899",
+    "baselineCanonicalSha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899"
+  },
+  "brokenRouteSample": {
+    "mutation": "removed intermediate path point index 2; way geometry unchanged",
+    "routeValid": false,
+    "diagnostics": [
+      {
+        "code": "route-connection-broken",
+        "severity": "error",
+        "betweenPathIndex": 1,
+        "fromWayIndex": 6,
+        "toWayIndex": 4,
+        "expectedNextWayIndex": 5,
+        "message": "相邻控制点在源道路节点顺序中不连续，拒绝把断开路线视为连通。"
+      }
+    ]
+  },
+  "nullCellSample": {
+    "mutation": "terrain.decimetres[47][52] set to null (was 201 dm)",
+    "locationMetres": {
+      "x": -6,
+      "z": -98
+    },
+    "routeValid": false,
+    "node0": {
+      "index": 0,
+      "m": 0,
+      "lon": 139.5020223,
+      "lat": 35.3074913,
+      "x": -6.034423,
+      "z": -98.763948,
+      "wayPointIndex": 7,
+      "nodeId": null,
+      "nodeIdProvenance": "unavailable-in-snapshot",
+      "terrainHeight": null,
+      "y": null
+    },
+    "missingRecord": {
+      "code": "route-elevation-missing",
+      "severity": "error",
+      "pathIndex": 0,
+      "m": 0,
+      "x": -6.034423,
+      "z": -98.763948,
+      "reason": "null-value",
+      "missingCells": [
+        {
+          "row": 47,
+          "col": 52,
+          "reason": "null-value",
+          "raw": null
+        }
+      ],
+      "message": "路线节点地形缺值，不能作为有效高程。"
+    },
+    "profileAtZero": {
+      "m": 0,
+      "x": -6.0344,
+      "z": -98.7639,
+      "y": null
+    },
+    "filledWithZero": false,
+    "terrainNullCount": 853,
+    "baselineTerrainNullCount": 852
+  },
+  "rawIntakeStatus": {
+    "status": "awaiting-raw-files",
+    "missing": [
+      {
+        "id": "osm-way-165632713",
+        "expectedFile": "osm-way-165632713.json",
+        "sourceUrl": "https://www.openstreetmap.org/way/165632713"
+      },
+      {
+        "id": "plateau-2024-bldg-gml",
+        "expectedFile": "52397460_bldg_6697_op.gml",
+        "sourceUrl": "https://assets.cms.plateau.reearth.io/assets/24/fdd285-69b7-4ded-acab-5182de9a966a/14204_kamakura-shi_city_2024_citygml_1_op.zip"
+      },
+      {
+        "id": "kanagawa-grid-2021-09md5232",
+        "expectedFile": "09MD5232.zip",
+        "sourceUrl": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Grid/CSV/09/MD/52/09MD5232.zip"
+      }
+    ],
+    "notes": [
+      "本工具只读取本地原始文件，不下载、不登录、不上传。",
+      "公开链接与预期摘要来自 docs/research/input-checks.md；若原始文件更新，按摘要差异记录后决定是否升级整组基线。"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ticket": "K8a",
+  "status": "automated-geometry-checks-passed-browser-globe-flight-cancel-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.711Z",
+  "entryTargetConsistency": {
+    "entryState": {
+      "m": 0,
+      "bearing": 174,
+      "pitch": 0,
+      "routeLength": 92.546129,
+      "viewIndex": 0
+    },
+    "resetState": {
+      "m": 0,
+      "bearing": 174,
+      "pitch": 0,
+      "routeLength": 92.546129,
+      "viewIndex": 0
+    },
+    "sameTarget": true,
+    "cameraPose": {
+      "x": -6.034423,
+      "y": 21.8175,
+      "z": -98.763948,
+      "groundY": 20.1775,
+      "bearing": 174,
+      "pitch": 0,
+      "fov": 56
+    },
+    "note": "点击入口、点击标记后进入、连续放大与减少动态均以同一 resetStreetState 与 cameraPoseFor 为落点。"
+  },
+  "globeMarkerMapping": {
+    "origin": {
+      "lat": 35.3066013,
+      "lon": 139.5020923,
+      "epsgLocal": "EPSG:6677"
+    },
+    "markerVectorLocal": {
+      "x": -0.6205646158944911,
+      "y": 0.5779516513669609,
+      "z": -0.5299730617511852
+    },
+    "textureUV": {
+      "u": 0.8875058119444443,
+      "v": 0.696147785
+    },
+    "sphereParamPoint": {
+      "x": -0.6205646158944905,
+      "y": 0.5779516513669608,
+      "z": -0.5299730617511859
+    },
+    "uvParamDiff": 8.741904837807691e-16,
+    "uvMappingConsistent": true,
+    "frontnessCentered": 1,
+    "frontnessBackside": -1,
+    "rotatedCentered": {
+      "x": 5.551115123125783e-17,
+      "y": 0,
+      "z": 1
+    },
+    "backsideHiddenByGeometry": true,
+    "anchorRoundtripMetres": 0,
+    "note": "标记位于球面正确经纬度；转到背面时 frontness 为负并隐藏，不把标记错贴到正面。"
+  },
+  "reducedMotionTarget": {
+    "reducedMotionUsesSameFinish": true,
+    "targetState": {
+      "m": 0,
+      "bearing": 174,
+      "pitch": 0,
+      "routeLength": 92.546129,
+      "viewIndex": 0
+    },
+    "note": "减少动态跳过飞行动画，直接抵达同一坡顶；真实浏览器行为待自动测试补证。"
+  },
+  "cancelFlight": {
+    "phaseDurationsSeconds": {
+      "globeZoom": 0.75,
+      "localDescent": 1.3
+    },
+    "cancelEntryPoints": [
+      "按钮 #btn-cancel-flight",
+      "Esc 键"
+    ],
+    "browserReplayStatus": "pending-browser-environment"
+  },
+  "offlineSingleFile": {
+    "plannedArtifact": "production/dist/Kanata-Production.html",
+    "runtimeExternalRequestsAtDesign": "none",
+    "browserOfflineCheckStatus": "pending-browser-environment"
+  }
+}

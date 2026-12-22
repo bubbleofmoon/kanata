@@ -1,0 +1,910 @@
+{
+  "ticket": "K9c",
+  "status": "automated-timeline-and-scene-checks-passed-browser-crossing-screenshots-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.703Z",
+  "timeline": {
+    "config": {
+      "id": "crossing-timeline-v1",
+      "periodSeconds": 26,
+      "warningStart": 4,
+      "gateLowerStart": 6,
+      "gateLowerEnd": 7.8,
+      "trainEnter": 8.2,
+      "gateRaiseStart": 13.9,
+      "gateRaiseEnd": 15.7,
+      "speedMetresPerSecond": 5
+    },
+    "trainConfig": {
+      "id": "enoden-two-car-v1",
+      "carCount": 2,
+      "carLength": 12.8,
+      "carGap": 0.6,
+      "width": 2.6,
+      "height": 3.45
+    },
+    "summary": {
+      "periodSeconds": 26,
+      "totalLengthMetres": 26.200000000000003,
+      "crossingS": 923.899,
+      "tailClearSeconds": 13.44,
+      "events": [
+        {
+          "t": 4,
+          "event": "warning-start",
+          "label": "预警灯开始闪烁"
+        },
+        {
+          "t": 6,
+          "event": "gate-lower-start",
+          "label": "栏杆开始落下"
+        },
+        {
+          "t": 7.8,
+          "event": "gate-down",
+          "label": "栏杆落到位"
+        },
+        {
+          "t": 8.2,
+          "event": "train-enter",
+          "label": "车头进入道口"
+        },
+        {
+          "t": 13.44,
+          "event": "train-clear",
+          "label": "车尾清空道口"
+        },
+        {
+          "t": 13.9,
+          "event": "gate-raise-start",
+          "label": "栏杆开始抬起"
+        },
+        {
+          "t": 15.7,
+          "event": "gate-up",
+          "label": "栏杆复位"
+        }
+      ],
+      "checks": {
+        "warningBeforeGateLower": true,
+        "gateDownBeforeTrainEnter": true,
+        "trainClearBeforeGateRaise": true,
+        "gateUpAfterTailClear": true
+      }
+    },
+    "sampledStepSeconds": 0.01,
+    "violations": [],
+    "occupiedSamples": 525,
+    "gateClosedWhileOccupied": 525,
+    "allOccupiedSamplesGateClosed": true,
+    "warningLightsAlternate": true,
+    "transitions": [
+      {
+        "t": 0,
+        "gate": "up",
+        "occupied": false,
+        "warning": false
+      },
+      {
+        "t": 4.01,
+        "gate": "up",
+        "occupied": false,
+        "warning": true
+      },
+      {
+        "t": 6.01,
+        "gate": "lowering",
+        "occupied": false,
+        "warning": true
+      },
+      {
+        "t": 7.81,
+        "gate": "down",
+        "occupied": false,
+        "warning": true
+      },
+      {
+        "t": 8.2,
+        "gate": "down",
+        "occupied": true,
+        "warning": true
+      },
+      {
+        "t": 13.45,
+        "gate": "down",
+        "occupied": false,
+        "warning": true
+      },
+      {
+        "t": 13.91,
+        "gate": "raising",
+        "occupied": false,
+        "warning": true
+      },
+      {
+        "t": 15.71,
+        "gate": "up",
+        "occupied": false,
+        "warning": false
+      }
+    ],
+    "maxWheelRailResidualMetres": 0
+  },
+  "keyStates": [
+    {
+      "timeSeconds": 0,
+      "gate": {
+        "state": "up",
+        "downAmount": 0,
+        "closed": false
+      },
+      "warning": {
+        "active": false,
+        "blinkPhase": 0,
+        "left": false,
+        "right": false
+      },
+      "occupied": false,
+      "trainVisible": false,
+      "frontS": 882.899,
+      "rearS": 856.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 876.499,
+          "center": {
+            "x": -46.968,
+            "y": 10.3,
+            "z": -6.211,
+            "bearing": 92.83
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 863.099,
+          "center": {
+            "x": -60.352,
+            "y": 10.3,
+            "z": -6.873,
+            "bearing": 92.83
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 4,
+      "gate": {
+        "state": "up",
+        "downAmount": 0,
+        "closed": false
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 0,
+        "left": true,
+        "right": false
+      },
+      "occupied": false,
+      "trainVisible": true,
+      "frontS": 902.899,
+      "rearS": 876.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 896.499,
+          "center": {
+            "x": -27.073,
+            "y": 10.3,
+            "z": -4.22,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 883.099,
+          "center": {
+            "x": -40.391,
+            "y": 10.3,
+            "z": -5.693,
+            "bearing": 96.18
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 6,
+      "gate": {
+        "state": "lowering",
+        "downAmount": 0,
+        "closed": false
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 0,
+        "left": true,
+        "right": false
+      },
+      "occupied": false,
+      "trainVisible": true,
+      "frontS": 912.899,
+      "rearS": 886.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 906.499,
+          "center": {
+            "x": -17.192,
+            "y": 10.3,
+            "z": -2.68,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 893.099,
+          "center": {
+            "x": -30.449,
+            "y": 10.3,
+            "z": -4.616,
+            "bearing": 96.18
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 7.8,
+      "gate": {
+        "state": "lowering",
+        "downAmount": 1,
+        "closed": false
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 1,
+        "left": false,
+        "right": true
+      },
+      "occupied": false,
+      "trainVisible": true,
+      "frontS": 921.899,
+      "rearS": 895.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 915.499,
+          "center": {
+            "x": -8.3,
+            "y": 10.3,
+            "z": -1.294,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 902.099,
+          "center": {
+            "x": -21.54,
+            "y": 10.3,
+            "z": -3.357,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 8.2,
+      "gate": {
+        "state": "down",
+        "downAmount": 1,
+        "closed": true
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 0,
+        "left": true,
+        "right": false
+      },
+      "occupied": true,
+      "trainVisible": true,
+      "frontS": 923.899,
+      "rearS": 897.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 917.499,
+          "center": {
+            "x": -6.324,
+            "y": 10.3,
+            "z": -0.986,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 904.099,
+          "center": {
+            "x": -19.564,
+            "y": 10.3,
+            "z": -3.049,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 10,
+      "gate": {
+        "state": "down",
+        "downAmount": 1,
+        "closed": true
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 0,
+        "left": true,
+        "right": false
+      },
+      "occupied": true,
+      "trainVisible": true,
+      "frontS": 932.899,
+      "rearS": 906.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 926.499,
+          "center": {
+            "x": 2.569,
+            "y": 10.3,
+            "z": 0.401,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 913.099,
+          "center": {
+            "x": -10.671,
+            "y": 10.3,
+            "z": -1.663,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 12,
+      "gate": {
+        "state": "down",
+        "downAmount": 1,
+        "closed": true
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 0,
+        "left": true,
+        "right": false
+      },
+      "occupied": true,
+      "trainVisible": true,
+      "frontS": 942.899,
+      "rearS": 916.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 936.499,
+          "center": {
+            "x": 12.449,
+            "y": 10.3,
+            "z": 1.946,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 923.099,
+          "center": {
+            "x": -0.79,
+            "y": 10.3,
+            "z": -0.123,
+            "bearing": 98.86
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 13.44,
+      "gate": {
+        "state": "down",
+        "downAmount": 1,
+        "closed": true
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 0,
+        "left": true,
+        "right": false
+      },
+      "occupied": true,
+      "trainVisible": true,
+      "frontS": 950.099,
+      "rearS": 923.899,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 943.699,
+          "center": {
+            "x": 19.563,
+            "y": 10.3,
+            "z": 3.057,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 930.299,
+          "center": {
+            "x": 6.323,
+            "y": 10.3,
+            "z": 0.988,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 13.9,
+      "gate": {
+        "state": "down",
+        "downAmount": 1,
+        "closed": true
+      },
+      "warning": {
+        "active": true,
+        "blinkPhase": 1,
+        "left": false,
+        "right": true
+      },
+      "occupied": false,
+      "trainVisible": true,
+      "frontS": 952.399,
+      "rearS": 926.199,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 945.999,
+          "center": {
+            "x": 21.835,
+            "y": 10.3,
+            "z": 3.413,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 932.599,
+          "center": {
+            "x": 8.596,
+            "y": 10.3,
+            "z": 1.343,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 15.7,
+      "gate": {
+        "state": "up",
+        "downAmount": 0,
+        "closed": false
+      },
+      "warning": {
+        "active": false,
+        "blinkPhase": 1,
+        "left": false,
+        "right": false
+      },
+      "occupied": false,
+      "trainVisible": true,
+      "frontS": 961.399,
+      "rearS": 935.199,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 954.999,
+          "center": {
+            "x": 30.727,
+            "y": 10.3,
+            "z": 4.802,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 941.599,
+          "center": {
+            "x": 17.488,
+            "y": 10.3,
+            "z": 2.733,
+            "bearing": 98.88
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    },
+    {
+      "timeSeconds": 20,
+      "gate": {
+        "state": "up",
+        "downAmount": 0,
+        "closed": false
+      },
+      "warning": {
+        "active": false,
+        "blinkPhase": 0,
+        "left": false,
+        "right": false
+      },
+      "occupied": false,
+      "trainVisible": true,
+      "frontS": 982.899,
+      "rearS": 956.699,
+      "cars": [
+        {
+          "index": 0,
+          "centerS": 976.499,
+          "center": {
+            "x": 51.987,
+            "y": 10.3,
+            "z": 8.005,
+            "bearing": 98.42
+          },
+          "contactResidualMetres": 0
+        },
+        {
+          "index": 1,
+          "centerS": 963.099,
+          "center": {
+            "x": 38.731,
+            "y": 10.3,
+            "z": 6.043,
+            "bearing": 98.42
+          },
+          "contactResidualMetres": 0
+        }
+      ]
+    }
+  ],
+  "cameraClearance": {
+    "minRouteToRailCenterlineMetres": 6.693,
+    "carHalfWidthMetres": 1.3,
+    "minimumLateralClearanceMetres": 5.393,
+    "cameraAboveTrackTopClearanceMetres": -1.497,
+    "cameraNeverInsideTrain": true
+  },
+  "modeStability": [
+    {
+      "timeSeconds": 8.5,
+      "geometryUnchangedAcrossModes": true,
+      "trainPlacementUnchanged": true,
+      "gateAnglesUnchanged": true,
+      "train": [
+        {
+          "visible": true,
+          "x": -4.8415,
+          "y": 10.42,
+          "z": -0.7547,
+          "ry": -0.15463
+        },
+        {
+          "visible": true,
+          "x": -18.0817,
+          "y": 10.42,
+          "z": -2.8184,
+          "ry": -0.15463
+        }
+      ],
+      "gateArmRotationZ": [
+        0,
+        0
+      ],
+      "crossingSummary": {
+        "gate": "down",
+        "occupied": true,
+        "occupiedWhite": true
+      }
+    },
+    {
+      "timeSeconds": 10.5,
+      "geometryUnchangedAcrossModes": true,
+      "trainPlacementUnchanged": true,
+      "gateAnglesUnchanged": true,
+      "train": [
+        {
+          "visible": true,
+          "x": 5.0388,
+          "y": 10.42,
+          "z": 0.7875,
+          "ry": -0.15503
+        },
+        {
+          "visible": true,
+          "x": -8.201,
+          "y": 10.42,
+          "z": -1.2783,
+          "ry": -0.15463
+        }
+      ],
+      "gateArmRotationZ": [
+        0,
+        0
+      ],
+      "crossingSummary": {
+        "gate": "down",
+        "occupied": true,
+        "occupiedWhite": true
+      }
+    },
+    {
+      "timeSeconds": 12.5,
+      "geometryUnchangedAcrossModes": true,
+      "trainPlacementUnchanged": true,
+      "gateAnglesUnchanged": true,
+      "train": [
+        {
+          "visible": true,
+          "x": 14.9189,
+          "y": 10.42,
+          "z": 2.3316,
+          "ry": -0.15503
+        },
+        {
+          "visible": true,
+          "x": 1.6796,
+          "y": 10.42,
+          "z": 0.2625,
+          "ry": -0.15503
+        }
+      ],
+      "gateArmRotationZ": [
+        0,
+        0
+      ],
+      "crossingSummary": {
+        "gate": "down",
+        "occupied": true,
+        "occupiedWhite": true
+      }
+    }
+  ],
+  "baselineBinding": {
+    "railBaselineY": 10.3,
+    "trackTopY": 10.42,
+    "trainOriginY": [
+      10.42,
+      10.42
+    ],
+    "wheelBottomRelativeToTrackTop": [
+      0,
+      0
+    ],
+    "gatePivotY": [
+      11.38,
+      11.38
+    ],
+    "gatePivotOffsetFromBaseline": [
+      1.08,
+      1.08
+    ],
+    "lampY": [
+      12.65,
+      12.65,
+      12.65,
+      12.65
+    ],
+    "lampOffsetFromBaseline": [
+      2.35,
+      2.35,
+      2.35,
+      2.35
+    ],
+    "allBoundToRailBaseline": true
+  },
+  "railTrace": {
+    "primaryWayId": 1080901865,
+    "connectedWayIds": [
+      243590741,
+      1080901865,
+      631842930
+    ],
+    "excludedFeatures": [
+      {
+        "id": 1080901866,
+        "type": "rail",
+        "reason": "parallel-unresolved-without-ortho",
+        "note": "与 631842930 共享端点但中段分离，缺少正射影像/权威核对，未纳入主轨道基准；保留记录供原始资料复核。"
+      }
+    ],
+    "crossing": {
+      "x": 0,
+      "z": 0,
+      "s": 923.899,
+      "distanceToAnchor": 0,
+      "index": 58
+    },
+    "baselineY": 10.3,
+    "gaugeMetres": 1.067,
+    "trackElevationMode": "crossing-anchor-terrain-benchmark-constant",
+    "artAdjustments": [
+      {
+        "aspect": "track-elevation",
+        "basis": "道口锚点地形 10.30 m 统一基准，其余区段未独立实测",
+        "kind": "art/engineering simplification"
+      },
+      {
+        "aspect": "rail-profile-and-sleepers",
+        "basis": "铁路线 1080901865 及相连折线",
+        "kind": "art-interpretation"
+      },
+      {
+        "aspect": "catenary-poles-and-wires",
+        "basis": "沿轨道间距规则布置，非逐杆测绘",
+        "kind": "art-interpretation"
+      },
+      {
+        "aspect": "crossing-signals-gates",
+        "basis": "道口锚点和轨道基准对齐，外形为艺术演绎",
+        "kind": "art-interpretation"
+      },
+      {
+        "aspect": "train",
+        "basis": "绿白两节车厢、轮组贴轨和循环时序为演示设计",
+        "kind": "art-interpretation"
+      }
+    ],
+    "trainEntity": {
+      "id": "prop:train:01",
+      "type": "train",
+      "source": "art-interpretation",
+      "sourceLayer": "osm-route-snapshot",
+      "geometryClass": "two-car-train-on-rail",
+      "rule": "enoden-two-car-v1",
+      "seed": 388970078,
+      "geometry": {
+        "carCount": 2,
+        "carLength": 12.8,
+        "carGap": 0.6,
+        "width": 2.6,
+        "height": 3.45,
+        "bogieOffset": 4.096,
+        "wheelRadius": 0.43,
+        "trackGauge": 1.067,
+        "windowRows": 5,
+        "pantograph": true
+      },
+      "slots": {
+        "green": "summerTrainGreen",
+        "cream": "summerTrainCream",
+        "roof": "summerTrainRoof",
+        "glass": "summerTrainGlass",
+        "interior": "summerTrainInterior",
+        "wheel": "summerRailSteel"
+      },
+      "defaultSlots": {
+        "green": "summerTrainGreen",
+        "cream": "summerTrainCream",
+        "roof": "summerTrainRoof",
+        "glass": "summerTrainGlass",
+        "interior": "summerTrainInterior",
+        "wheel": "summerRailSteel"
+      },
+      "overrides": []
+    },
+    "crossingEntity": {
+      "id": "prop:crossing:01",
+      "type": "crossing",
+      "source": "art-interpretation",
+      "sourceLayer": "osm-route-snapshot",
+      "geometryClass": "crossing-assembly-on-rail-benchmark",
+      "rule": "crossing-timeline-v1",
+      "seed": 3487516218,
+      "geometry": {
+        "x": 0,
+        "z": 0,
+        "y": 10.3,
+        "roadHalfWidth": 2.65,
+        "posts": [
+          {
+            "id": "post-west",
+            "x": -2.95,
+            "z": -3.3,
+            "side": -1,
+            "armLength": 2.75
+          },
+          {
+            "id": "post-east",
+            "x": 2.95,
+            "z": -3.15,
+            "side": 1,
+            "armLength": 2.75
+          }
+        ],
+        "lampsHeight": 3.35,
+        "crossbuckSize": 0.72,
+        "gateArmHeight": 1.08,
+        "gateArmThickness": 0.09,
+        "artAdjustments": [
+          "signal-post-position-artistic",
+          "gate-arm-style-artistic"
+        ]
+      },
+      "slots": {
+        "post": "summerPoleGray",
+        "yellow": "summerCrossingYellow",
+        "black": "summerCrossingBlack",
+        "lamp": "summerSignalRed",
+        "dark": "summerSignalDark"
+      },
+      "defaultSlots": {
+        "post": "summerPoleGray",
+        "yellow": "summerCrossingYellow",
+        "black": "summerCrossingBlack",
+        "lamp": "summerSignalRed",
+        "dark": "summerSignalDark"
+      },
+      "overrides": []
+    }
+  },
+  "landmarkRetention": {
+    "rebuildEqual": true,
+    "crossingOverrideApplied": [
+      {
+        "target": "prop:crossing:01",
+        "slot": "lamp",
+        "material": "summerCrossingYellow",
+        "previousMaterial": "summerSignalRed",
+        "note": "地标覆盖保留测试",
+        "author": "test",
+        "date": null,
+        "applied": true
+      }
+    ],
+    "crossingStillPresent": true,
+    "trainStillPresent": true,
+    "crossingLampSlot": "summerCrossingYellow",
+    "trainPlacementOnRail": [
+      {
+        "x": 2.569,
+        "y": 10.3,
+        "z": 0.401,
+        "bearing": 98.88
+      },
+      {
+        "x": -10.671,
+        "y": 10.3,
+        "z": -1.663,
+        "bearing": 98.86
+      }
+    ]
+  },
+  "fourViewpointScreenshotStatus": "pending-browser-environment",
+  "jointReviewWithK9b": "尚未进行浏览器联合画面评审；联合结论留给正式验收。"
+}

@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "receiptFile": "production/.scratch/raw/source-receipt.json",
+  "receiptVerifiedAt": "2026-12-22T11:54:20.003429+00:00",
+  "networkUsed": false,
+  "rawFiles": [
+    {
+      "id": "osm-way-165632713",
+      "layer": "road",
+      "file": "production/.scratch/raw/osm-way-165632713.json",
+      "bytes": 6178,
+      "sha256": "89409718b0f6da6f92869fc232070fd7a0f35599ebe8eae474aa3c6ee92a1b6d",
+      "receiptVerifiedAt": "2026-12-22T11:54:20.003429+00:00",
+      "receiptSource": "https://api.openstreetmap.org/api/0.6/way/165632713/full.json",
+      "receiptMatch": true,
+      "manifestExpectedSha256": null,
+      "manifestMatch": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/165632713",
+      "version": "OSM way 165632713 v17（2024-02-25T00:26:57Z），节点 3937261506 v10（2025-01-28T00:47:31Z）",
+      "scope": "way 165632713 的完整节点序列与 30 个被引用节点；本次核查不联网重取。",
+      "retrieval": "已按 production/tools/fetch-area.py 获取的本地只读副本 production/.scratch/raw/；本次审计只读并核对 receipt。",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "verticalDatum": null,
+      "processing": "按 way 节点标识与连接关系重建五节点可走下坡路线；另做元素重排、断路与缺节点异常测试。"
+    },
+    {
+      "id": "plateau-2024-bldg-gml",
+      "layer": "buildings",
+      "file": "production/.scratch/raw/52397460_bldg_6697_op.gml",
+      "bytes": 8028250,
+      "sha256": "109e4299a8ea1b27f99e63582b1a474e1ac811890b0791d622d619d6ed3a8cfd",
+      "receiptVerifiedAt": "2026-12-22T11:54:20.003429+00:00",
+      "receiptSource": "https://assets.cms.plateau.reearth.io/assets/24/fdd285-69b7-4ded-acab-5182de9a966a/14204_kamakura-shi_city_2024_citygml_1_op.zip",
+      "receiptMatch": true,
+      "manifestExpectedSha256": "109e4299a8ea1b27f99e63582b1a474e1ac811890b0791d622d619d6ed3a8cfd",
+      "manifestMatch": true,
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024",
+      "version": "镰仓市 / 国土交通省 PLATEAU 2024 年度，52397460_bldg_6697_op.gml，标准产品规格 4.1，EPSG:6697",
+      "scope": "52397460 网格建筑 GML 单文件（662 栋）；不含邻幅、道路或附属 GeoJSON。",
+      "retrieval": "由 fetch-area.py 从官方 CityGML 包中按范围请求取出单文件并保存在本地只读副本；本次审计不联网。",
+      "license": "PDL 1.0（原则）/ PLATEAU 第 3 条允许商用并与 CC BY 4.0 兼容；模型权利归镰仓市",
+      "licenseUrl": "https://www.mlit.go.jp/plateau/site-policy/",
+      "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+      "verticalDatum": null,
+      "processing": "解析 LOD0 屋檐多边形、LOD1 Solid、measuredHeight 与 LOD2 语义面；保留源 ID、底高、有效高度及缺值/回退推断标记。"
+    },
+    {
+      "id": "kanagawa-grid-2021-09md5232",
+      "layer": "terrain",
+      "file": "production/.scratch/raw/09MD5232.zip",
+      "bytes": 8008990,
+      "sha256": "ed514bbb72e625770b5c092829063572209ea94280c5f4304077397d0bc30269",
+      "receiptVerifiedAt": "2026-12-22T11:54:20.003429+00:00",
+      "receiptSource": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Grid/CSV/09/MD/52/09MD5232.zip",
+      "receiptMatch": true,
+      "manifestExpectedSha256": "ed514bbb72e625770b5c092829063572209ea94280c5f4304077397d0bc30269",
+      "manifestMatch": true,
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "version": "神奈川县 2021 财年机载激光 0.5 米地面格网 09MD5232，CSV 无表头，第五列为标记",
+      "scope": "整幅 2000 列 × 1150 行网格范围；稀疏记录 1,724,752 条（含 22,071 条标记 -9999）。",
+      "retrieval": "已按官方 URL 获取的本地只读 ZIP；本次审计只读并核对 receipt。",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+      "verticalDatum": "东京湾平均海面（Tokyo Peil）",
+      "processing": "按原始 0.5 米格心做严格双线性采样；四角任一缺记录或标记 -9999 即返回缺值，不按海拔 0 或重加权填补。"
+    },
+    {
+      "id": "kanagawa-ortho-2021-09md5232",
+      "layer": "ortho",
+      "file": "production/.scratch/raw/ortho-09MD5232.zip",
+      "bytes": 25092058,
+      "sha256": "6101e9b8aaf6d74725821fb3a2449eb8af3b9e63dfaa52efc8f79cbf6719d00c",
+      "receiptVerifiedAt": "2026-12-22T11:54:20.003429+00:00",
+      "receiptSource": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Ortho/TIFF/09/MD/52/09MD5232.zip",
+      "receiptMatch": true,
+      "manifestExpectedSha256": null,
+      "manifestMatch": null,
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "version": "神奈川县 2021 财年 09MD5232 正射 TIFF（4000×3000，0.25 米/像素）；影像精确拍摄日期未内嵌于 TIFF/TFW",
+      "scope": "09MD5232 同幅正射与 TFW；平面覆盖以 TFW 为准，2D 影像无高程。",
+      "retrieval": "已按官方 URL 获取的本地只读 ZIP；本次审计只读并核对 receipt。",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+      "verticalDatum": "不适用（二维正射影像）；裸地格网为东京湾平均海面（Tokyo Peil）",
+      "processing": "解析 TFW 米制坐标并裁剪小范围本地 WebP 产物；仅按 TFW 与局部基准对齐，未作独立控制点配准。"
+    }
+  ],
+  "snapshotReferences": [
+    {
+      "id": "osm-route-snapshot",
+      "file": "examples/kamakura/data/kamakura.json",
+      "bytes": 16133,
+      "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "expectedSha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "match": true,
+      "purpose": "仅作路线、视点与周边要素对照；不得当作原始重建。"
+    },
+    {
+      "id": "plateau-buildings-snapshot",
+      "file": "examples/kamakura/data/plateau.json",
+      "bytes": 16024,
+      "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "expectedSha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "match": true,
+      "purpose": "仅作 71 栋既有 ID、底高、高度和轮廓对照；不得当作原始重建。"
+    },
+    {
+      "id": "kanagawa-terrain-snapshot",
+      "file": "examples/kamakura/data/terrain.json",
+      "bytes": 56518,
+      "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "expectedSha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "match": true,
+      "purpose": "仅作 2 米快照与五点剖面参照；不得当作原始 0.5 米格网。"
+    },
+    {
+      "id": "geography-reference",
+      "file": "examples/kamakura/evidence/geography.json",
+      "bytes": 2078,
+      "sha256": "b921ea81b8f8c27dbe96d200acbb90d7ea57914d7b8a94707618a12aade46973",
+      "expectedSha256": null,
+      "match": null,
+      "purpose": "既有参照长度、五节点坐标与高程表，仅作对照。"
+    }
+  ],
+  "coordinateConvention": {
+    "name": "JGD2011 / Japan Plane Rectangular CS IX (EPSG:6677) relative to crossing anchor",
+    "a": 6378137.0,
+    "invF": 298.257222101,
+    "k0": 0.9999,
+    "lat0Deg": 36.0,
+    "lon0Deg": 139.83333333333334,
+    "axes": "X=east(+), Y=up(elevation), Z=south(+)",
+    "horizontalUnit": "metre",
+    "lonLatOrder": "external GeoJSON/snapshot arrays are [longitude, latitude]; CityGML posList is latitude longitude height",
+    "verticalDatum": "神奈川县 2021 财年裸地格网，东京湾平均海面（Tokyo Peil）",
+    "origin": {
+      "lat": 35.3066013,
+      "lon": 139.5020923,
+      "epsgLocal": "EPSG:6677"
+    },
+    "anchorAbsoluteEpsg6677": {
+      "easting": -30122.206285041633,
+      "northing": -76876.36541139652
+    }
+  },
+  "dependencies": {
+    "python": "Python 3.13.17（仅标准库）",
+    "node": "Node.js v26.8.1",
+    "sharp": "sharp 0.35.6（examples/sakura/node_modules/sharp，本地已有，Apache-2.0；本次只用于 TIFF 解码与本地 WebP 编码）",
+    "libvips": "8.18.8（随 sharp 提供）"
+  },
+  "projectionChecks": {
+    "projection": {
+      "name": "JGD2011 / Japan Plane Rectangular CS IX (EPSG:6677) relative to crossing anchor",
+      "a": 6378137.0,
+      "invF": 298.257222101,
+      "k0": 0.9999,
+      "lat0Deg": 36.0,
+      "lon0Deg": 139.83333333333334,
+      "axes": "X=east(+), Y=up(elevation), Z=south(+)",
+      "horizontalUnit": "metre",
+      "lonLatOrder": "external GeoJSON/snapshot arrays are [longitude, latitude]; CityGML posList is latitude longitude height",
+      "verticalDatum": "神奈川县 2021 财年裸地格网，东京湾平均海面（Tokyo Peil）"
+    },
+    "origin": {
+      "lat": 35.3066013,
+      "lon": 139.5020923,
+      "epsgLocal": "EPSG:6677"
+    },
+    "anchorAbsoluteEpsg6677": {
+      "easting": -30122.206285041633,
+      "northing": -76876.36541139652
+    },
+    "manifestApproxEastingNorth": [
+      -30122.21,
+      -76876.37
+    ],
+    "manifestTerrainOrigin": [
+      -30122.206285009186,
+      -76876.36540315981
+    ],
+    "deltaAnchorVsTerrainOriginMetres": {
+      "easting": -3.244713298045099e-08,
+      "northing": -8.236704161390662e-06
+    },
+    "originLocalAtAnchor": {
+      "x": 0.0,
+      "z": -0.0
+    },
+    "roundtrip": {
+      "pointsTested": 8,
+      "maxErrorMetres": 2.0929763497789033e-09,
+      "worstPoint": {
+        "x": -180.0,
+        "z": 110.0
+      },
+      "maxErrorAtOriginAndLonLatOffsetsMetres": 0.0,
+      "offsetRecords": [
+        {
+          "lat": 35.3066013,
+          "lon": 139.5020923,
+          "local": {
+            "x": 0.0,
+            "z": -0.0
+          },
+          "returned": {
+            "lon": 139.5020923,
+            "lat": 35.3066013
+          },
+          "errorMetres": 0.0
+        },
+        {
+          "lat": 35.307601299999995,
+          "lon": 139.5020923,
+          "local": {
+            "x": 0.37067620379457367,
+            "z": -110.93573522222869
+          },
+          "returned": {
+            "lon": 139.5020923,
+            "lat": 35.307601299999995
+          },
+          "errorMetres": 0.0
+        },
+        {
+          "lat": 35.3066013,
+          "lon": 139.5030923,
+          "local": {
+            "x": 90.93776176104438,
+            "z": 0.30339336830365937
+          },
+          "returned": {
+            "lon": 139.5030923,
+            "lat": 35.3066013
+          },
+          "errorMetres": 0.0
+        },
+        {
+          "lat": 35.306101299999995,
+          "lon": 139.50259229999998,
+          "local": {
+            "x": 45.283826376951765,
+            "z": 55.61967115725565
+          },
+          "returned": {
+            "lon": 139.50259229999998,
+            "lat": 35.306101299999995
+          },
+          "errorMetres": 0.0
+        }
+      ]
+    },
+    "productionGeoComparison": {
+      "note": "仅只读复刻 production/src/geo.js 作差异报告；本次不修改既有文件。",
+      "productionImplementationAbsolute": {
+        "north": -76884.05691428501,
+        "east": -30123.364735700026
+      },
+      "differenceVsEpsg6677Metres": {
+        "easting": -1.1584506583931216,
+        "northing": -7.69150288849778
+      },
+      "cause": "N 在原点纬度 36° 取值而非输入纬度；子午弧差未乘 k0。"
+    }
+  }
+}

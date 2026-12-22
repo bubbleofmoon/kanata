@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "baselineId": "kamakura-daysaka-snapshot-2026-12-12",
+  "description": "实验快照 b384281 的独立输入副本，仅作正式生产基线与差分核验。原始资料未随仓库提供，需按 rawSources 读取并回查节点、异常楼高和完整许可记录。",
+  "origin": {
+    "lat": 35.3066013,
+    "lon": 139.5020923
+  },
+  "coordinateConvention": {
+    "horizontalUnit": "metre",
+    "axes": "X east (+), Y up (elevation above vertical datum), Z south (+)",
+    "lonLatOrder": "[longitude, latitude]",
+    "projection": "JGD2011 / Japan Plane Rectangular CS IX (GRS80, CM 139°50′, lat0 36°, k0 0.9999) relative to crossing anchor",
+    "approxEastingNorth": [-30122.21, -76876.37],
+    "note": "近似绝对坐标沿用 input-checks 记录；本地坐标由同一投影相对锚点计算，往返校对见 test-results。"
+  },
+  "snapshotFiles": [
+    {
+      "id": "osm-route-snapshot",
+      "file": "snapshot/kamakura.json",
+      "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "bytes": 16133,
+      "source": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "sourceUrlWay": "https://www.openstreetmap.org/way/165632713",
+      "version": "实验快照 2026-12-12T21:21:21Z，取自 b3842817a86fe96ac9e5d293edfab26955c8b3c5/data",
+      "retrieval": "只读复制自 examples/kamakura/data/kamakura.json（原样本树副本）",
+      "scope": "道路 165632713 的五个控制点、五个候选视点、51 条周边道路折线、4 条铁路折线、1 条海岸线。快照不含原始 OSM 节点 ID、版本号或变更集；节点 ID 需由原始 OSM 文件回查。",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "processing": "仅转换为局部米制坐标与校验，不改动原始数据；运行时离线读取，不请求地图服务。"
+    },
+    {
+      "id": "plateau-buildings-snapshot",
+      "file": "snapshot/plateau.json",
+      "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "bytes": 16024,
+      "source": "镰仓市 / 国土交通省 PLATEAU 2024 LOD1",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024",
+      "version": "2024 年度 52397460 网格 LOD1 实验快照，取自 b3842817a86fe96ac9e5d293edfab26955c8b3c5/data",
+      "retrieval": "只读复制自 examples/kamakura/data/plateau.json（原样本树副本）",
+      "scope": "较大矩形筛选后的 71 栋有效建筑。原始百米圆相交统计为 33 栋（含 1 栋缺值），快照已筛除缺值建筑；两者口径分别报告。",
+      "license": "PDL 1.0（原则）/ PLATEAU 第 3 条允许商用并与 CC BY 4.0 兼容；模型权利归镰仓市",
+      "licenseUrl": "https://www.mlit.go.jp/plateau/site-policy/",
+      "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+      "processing": "实验快照仅保留 id、footprint、base、height；生产导入独立校验高度、底面闭合与许可来源，保留拒收与降级记录。"
+    },
+    {
+      "id": "kanagawa-terrain-snapshot",
+      "file": "snapshot/terrain.json",
+      "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "bytes": 56518,
+      "source": "神奈川县 2021 财年机载激光 0.5 米地面格网 09MD5232",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "sourceZip": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Grid/CSV/09/MD/52/09MD5232.zip",
+      "version": "FY2021 09MD5232，快照从 0.5 米重采样为 2 米、分米保存",
+      "retrieval": "只读复制自 examples/kamakura/data/terrain.json（原样本树副本）",
+      "scope": "局部范围 X[-110,110] m、Z[-192,64] m，2 米间距，129×111 格；有效 13,467 格，缺值 852 格（不按 0 处理）。",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+      "verticalDatum": "东京湾平均海面（Tokyo Peil）",
+      "processing": "缺值保持缺失并记录位置；地形网格仅用于派生地表与剖面，不改写为海拔零。"
+    },
+    {
+      "id": "earth-texture",
+      "file": "assets/earth.webp",
+      "sha256": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+      "bytes": 2793046,
+      "source": "Natural Earth I（公有领域），样片重新着色并合成云层",
+      "sourceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "version": "样片资源副本，取自 examples/kamakura/assets/earth.webp",
+      "retrieval": "只读复制自 examples/kamakura/assets/earth.webp",
+      "scope": "仅用于地球入口的离线底图；不用于街区贴图或影像重建。",
+      "license": "Public Domain（Natural Earth）；样片着色版沿用原样片说明",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Earth texture derived from Natural Earth I, public domain, recolored with synthetic cloud cover.",
+      "processing": "原图嵌入单文件 HTML，运行时不发网络请求。"
+    }
+  ],
+  "rawSources": [
+    {
+      "id": "osm-way-165632713",
+      "expectedFile": "osm-way-165632713.json",
+      "sourceUrl": "https://www.openstreetmap.org/way/165632713",
+      "license": "ODbL 1.0",
+      "expectedSha256": null,
+      "note": "需使用 Overpass/OSM API 导出包含 nodes 与 way 节点的原始 JSON；核对节点 6282054869、6717865188、4347526780、4347526786、3937277730 与道口 3937261506 的编号和连通顺序。当前环境未提供原始文件。"
+    },
+    {
+      "id": "plateau-2024-bldg-gml",
+      "expectedFile": "52397460_bldg_6697_op.gml",
+      "sourceUrl": "https://assets.cms.plateau.reearth.io/assets/24/fdd285-69b7-4ded-acab-5182de9a966a/14204_kamakura-shi_city_2024_citygml_1_op.zip",
+      "license": "PLATEAU / PDL 1.0",
+      "expectedSha256": "109e4299a8ea1b27f99e63582b1a474e1ac811890b0791d622d619d6ed3a8cfd",
+      "note": "ZIP 内 udx/bldg/52397460_bldg_6697_op.gml。核对 bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc 的 measuredHeight=-9999、LOD1 上下差 3 米及 100 米圆内 33 栋统计；当前环境未提供原始文件。"
+    },
+    {
+      "id": "kanagawa-grid-2021-09md5232",
+      "expectedFile": "09MD5232.zip",
+      "sourceUrl": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Grid/CSV/09/MD/52/09MD5232.zip",
+      "license": "CC BY 4.0",
+      "expectedSha256": "ed514bbb72e625770b5c092829063572209ea94280c5f4304077397d0bc30269",
+      "note": "核对 ZIP 摘要并解压 0.5 米格网 CSV；当前环境未提供原始文件。"
+    }
+  ]
+}

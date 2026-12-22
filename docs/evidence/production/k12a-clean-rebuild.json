@@ -1,0 +1,67 @@
+{
+  "tool": "clean-rebuild",
+  "generatedAtUtc": "2026-12-22T12:49:02.6850141Z",
+  "repoRoot": ".",
+  "note": "离线复建使用 npm ci --ignore-scripts 和原生 esbuild CLI。普通开发可用 npm ci 和 node tools/build.mjs。",
+  "commands": [
+    "Copy production/{src,tools,inputs,package.json,package-lock.json} + LICENSE/NOTICE to clean dir",
+    "npm ci --offline --no-audit --no-fund --ignore-scripts --prefix <clean>/production",
+    "pwsh -NoProfile -File <clean>/production/tools/build.ps1"
+  ],
+  "node": "v26.8.1",
+  "npm": "11.19.0",
+  "lockSha256": "ec4ae2aedfb3f7f7235d67dea246e21c47bc8f0ddb99a9f412ce09ea2c6d5822",
+  "inputHashes": {
+    "kamakura.json": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+    "plateau.json": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+    "terrain.json": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+    "earth.webp": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec"
+  },
+  "runs": [
+    {
+      "name": "clean-a",
+      "path": "production\\.scratch\\rebuild-588d7860172b40028cd22f199cead1d7\\clean-a",
+      "npmExitCode": 0,
+      "buildExitCode": 0,
+      "durationSeconds": 4.56,
+      "hashes": {
+        "Kanata-Production.html": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+        "model.json": "b600d0127dd6fcd6eb6afc0e0317695d360c50eb8628ec415f1ed3024a36c44a",
+        "LICENSES.txt": "dd89ced84542958e546ce54e8fff893b13eeb0848bc89d6a8ebc3cfcc2967061",
+        "build-manifest.json": "fff4140da6b64a82606f108685cb32649a948a16a01108f895bdb675479b6d03"
+      },
+      "secondBuild": {
+        "exitCode": 0,
+        "hashes": {
+          "Kanata-Production.html": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+          "model.json": "b600d0127dd6fcd6eb6afc0e0317695d360c50eb8628ec415f1ed3024a36c44a",
+          "LICENSES.txt": "dd89ced84542958e546ce54e8fff893b13eeb0848bc89d6a8ebc3cfcc2967061",
+          "build-manifest.json": "fff4140da6b64a82606f108685cb32649a948a16a01108f895bdb675479b6d03"
+        },
+        "identical": true
+      },
+      "npmLog": "production\\.scratch\\rebuild-588d7860172b40028cd22f199cead1d7\\clean-a-npm.log",
+      "buildLog": "production\\.scratch\\rebuild-588d7860172b40028cd22f199cead1d7\\clean-a-build.log"
+    },
+    {
+      "name": "clean-b",
+      "path": "production\\.scratch\\rebuild-588d7860172b40028cd22f199cead1d7\\clean-b",
+      "npmExitCode": 0,
+      "buildExitCode": 0,
+      "durationSeconds": 3.98,
+      "hashes": {
+        "Kanata-Production.html": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+        "model.json": "b600d0127dd6fcd6eb6afc0e0317695d360c50eb8628ec415f1ed3024a36c44a",
+        "LICENSES.txt": "dd89ced84542958e546ce54e8fff893b13eeb0848bc89d6a8ebc3cfcc2967061",
+        "build-manifest.json": "fff4140da6b64a82606f108685cb32649a948a16a01108f895bdb675479b6d03"
+      },
+      "secondBuild": null,
+      "npmLog": "production\\.scratch\\rebuild-588d7860172b40028cd22f199cead1d7\\clean-b-npm.log",
+      "buildLog": "production\\.scratch\\rebuild-588d7860172b40028cd22f199cead1d7\\clean-b-build.log"
+    }
+  ],
+  "identicalAcrossCleanCopies": true,
+  "secondBuildIdentical": true,
+  "elapsedSeconds": 9.2,
+  "noteCleanup": "clean-a/b 保留在 .scratch 供复查；如不需可手动删除"
+}

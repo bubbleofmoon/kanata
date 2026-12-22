@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "sourceId": "kanagawa-ortho-2021-09md5232",
+  "layer": {
+    "name": "神奈川县 2021 财年 09MD5232 正射 TIFF",
+    "version": "FY2021 09MD5232；精确拍摄日期未内嵌于 TIFF/TFW",
+    "acquisitionDate": "未内嵌精确日期；目录年代为 2021 财年，来源 URL 路径 2021/01",
+    "resolutionMetres": 0.25,
+    "coverage": {
+      "tilePixelSize": [
+        4000,
+        3000
+      ],
+      "tileCoverageLocalApprox": {
+        "xmin": -877.6687149583668,
+        "xmax": 122.08128504163324,
+        "zmin": -376.2404113965167,
+        "zmax": 373.5095886034833
+      },
+      "cropBoundsLocal": {
+        "xmin": -180.29371495836676,
+        "xmax": 119.95628504163324,
+        "zmin": -210.36541139651672,
+        "zmax": 109.88458860348328
+      }
+    },
+    "horizontalDatum": "日本平面直角坐标第 IX 带（EPSG:6677 米制，按 TFW 数值与投影锚点对齐）",
+    "verticalDatum": "不适用（二维正射影像）；裸地格网为东京湾平均海面（Tokyo Peil）",
+    "missingData": {
+      "embeddedNoData": "sharp 元数据无 alpha 通道；未发现内嵌 NoData 标签（详见 artifacts.json 的 sharp 元数据）",
+      "alpha": false,
+      "mask": "未提供外部掩膜",
+      "note": "影像统计范围见 artifacts.json；不把影像颜色当高程。"
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+    "distribution": "县级开放数据；再分发保留署名、许可与加工说明；本产物只含小范围裁切。"
+  },
+  "tfw": {
+    "values": [
+      0.25,
+      0.0,
+      0.0,
+      -0.25,
+      -30999.875,
+      -76500.125
+    ],
+    "pixelSizeX": 0.25,
+    "rotationY": 0.0,
+    "rotationX": 0.0,
+    "pixelSizeY": -0.25,
+    "centerUpperLeftX": -30999.875,
+    "centerUpperLeftY": -76500.125,
+    "resolutionMetres": 0.25,
+    "convention": "ESRI World File：第 5/6 行为左上像素中心的东/北坐标；第 4 行为负像素高。"
+  },
+  "innerFiles": [
+    {
+      "name": "09md5232.tfw",
+      "bytes": 43,
+      "sha256": "0cd077b595b3ecbff965ca63a514101e958abecea4a87ab3cbe4f8606b695f87"
+    },
+    {
+      "name": "09md5232.tif",
+      "bytes": 36024706,
+      "sha256": "af5b44e39d783e3e7ce402b2fd39ce60357680dab136a3f72804575d4773382f",
+      "note": "只解压到忽略目录 .scratch/source-audit/ortho 供 sharp 本地解码，不入库。"
+    }
+  ],
+  "crop": {
+    "requestLocal": {
+      "xmin": -180.0,
+      "xmax": 120.0,
+      "zmin": -210.0,
+      "zmax": 110.0
+    },
+    "pixelBounds": {
+      "left": 2790,
+      "top": 664,
+      "rightExclusive": 3991,
+      "bottomExclusive": 1945,
+      "width": 1201,
+      "height": 1281
+    },
+    "boundsLocal": {
+      "xmin": -180.29371495836676,
+      "xmax": 119.95628504163324,
+      "zmin": -210.36541139651672,
+      "zmax": 109.88458860348328
+    },
+    "note": "从只读 ZIP 临时解压到忽略目录 .scratch/source-audit/ortho 供 sharp 解码，处理后在 prepare_ortho.mjs 中清理完整 TIFF/TFW；小范围裁切产物只存 dist/source-audit/，不把完整影像或来源文件存入代码区。"
+  },
+  "anchorPixel": {
+    "colFractional": 3510.674859833467,
+    "rowFractional": 1504.9616455860669,
+    "colNearest": 3511,
+    "rowNearest": 1505,
+    "docsExpected": {
+      "col": 3511,
+      "row": 1505
+    }
+  },
+  "pixelRoundtripMaxPixels": 0.0,
+  "formulas": {
+    "eastingEpsg6677": "x0 + 0.25 * col",
+    "northingEpsg6677": "y0 - 0.25 * row",
+    "localX": "easting - anchorEasting",
+    "localZ": "anchorNorthing - northing"
+  },
+  "registration": {
+    "method": "同幅 TFW 世界文件与 EPSG:6677 局部米制数学换算；同一原点与轴向。",
+    "isIndependentGroundControl": false,
+    "note": "格网/正射配准本身不属于独立地面控制点；本项未进行独立控制点测量。"
+  },
+  "errorBudgetPreRegistered": {
+    "tfwPixelRoundTripPixels": 1e-06,
+    "independentCheckpointPlanarRMSE": 0.5,
+    "dsmHeightCandidateRMSE": 0.3,
+    "note": "独立检查点与 DSM 高度候选因缺少独立控制点/DSM 未测，不编造结果。"
+  },
+  "checkpoints": [
+    {
+      "id": "cp-route-0",
+      "type": "路线节点（源矢量，非独立控制点）",
+      "local": {
+        "x": -6.035672347425134,
+        "z": -98.75407557541621
+      },
+      "pixel": {
+        "col": 3486.5321704437665,
+        "row": 1109.945343284402
+      },
+      "independent": false,
+      "usedForRegistration": false,
+      "measurementStatus": "not_tested_no_independent_gcp"
+    },
+    {
+      "id": "cp-route-1",
+      "type": "路线节点（源矢量，非独立控制点）",
+      "local": {
+        "x": -4.322347539240582,
+        "z": -69.9269224585878
+      },
+      "pixel": {
+        "col": 3493.3854696765047,
+        "row": 1225.2539557517157
+      },
+      "independent": false,
+      "usedForRegistration": false,
+      "measurementStatus": "not_tested_no_independent_gcp"
+    },
+    {
+      "id": "cp-route-2",
+      "type": "路线节点（源矢量，非独立控制点）",
+      "local": {
+        "x": -0.9827013842113956,
+        "z": -46.0975940014323
+      },
+      "pixel": {
+        "col": 3506.7440542966215,
+        "row": 1320.5712695803377
+      },
+      "independent": false,
+      "usedForRegistration": false,
+      "measurementStatus": "not_tested_no_independent_gcp"
+    },
+    {
+      "id": "cp-route-3",
+      "type": "路线节点（源矢量，非独立控制点）",
+      "local": {
+        "x": 1.6112267732460168,
+        "z": -16.81266053611762
+      },
+      "pixel": {
+        "col": 3517.119766926451,
+        "row": 1437.7110034415964
+      },
+      "independent": false,
+      "usedForRegistration": false,
+      "measurementStatus": "not_tested_no_independent_gcp"
+    },
+    {
+      "id": "cp-route-4",
+      "type": "路线节点（源矢量，非独立控制点）",
+      "local": {
+        "x": 0.6042786360776518,
+        "z": -6.665292534409673
+      },
+      "pixel": {
+        "col": 3513.0919743777777,
+        "row": 1478.3004754484282
+      },
+      "independent": false,
+      "usedForRegistration": false,
+      "measurementStatus": "not_tested_no_independent_gcp"
+    }
+  ],
+  "featureCandidates": [
+    {
+      "id": "candidate-roof-outline-nearest-building",
+      "description": "用最近 LOD0 屋檐轮廓与正射影像屋顶边界叠加目视核对；仅作候选，未自动提取边界或宣称毫米级精度。",
+      "sourceId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+      "status": "visual_overlay_only"
+    },
+    {
+      "id": "candidate-road-curb",
+      "description": "用 OSM 主路折线与正射影像路缘/道口叠加目视核对；OSM 中心线不是路缘实测线。",
+      "sourceId": "osm-way-165632713",
+      "status": "visual_overlay_only"
+    }
+  ],
+  "dsm": {
+    "available": false,
+    "note": "提供的四份原始输入无 DSM；不能计算 DSM 减裸地格网的离地高度候选，也不能从单张正射图推断立面、背面或精确楼高。"
+  },
+  "independentCheckpointError": {
+    "status": "not_tested",
+    "reason": "缺少不参与配准的独立地面控制点或实测点位；TFW 与格网仅证明数学配准，不能代替实测精度。",
+    "maxOffsetLocation": null,
+    "needed": "独立控制点（GNSS/全站仪或权威检查点）及同基准 DSM；保留错位区域供人工复核。"
+  },
+  "featureHeightCandidate": {
+    "status": "not_tested",
+    "reason": "缺 DSM，无法从正射单图估算离地高度；不以屋顶颜色代替楼高。"
+  },
+  "slopeFromBareEarth": {
+    "status": "derived_in_viewer_overlay",
+    "note": "由原始 0.5 米裸地格网中心差分派生坡度并作为可开关叠加层；非独立检验。"
+  }
+}

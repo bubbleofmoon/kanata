@@ -1,0 +1,81 @@
+{
+  "ticket": "K12b",
+  "status": "blocked-not-published-local-subpath-preview-only",
+  "generatedAtUtc": "2026-12-22T12:34:56.985Z",
+  "localSubpath": {
+    "subpath": "/kanata/",
+    "candidateStatus": 200,
+    "candidateSha256Matches": true,
+    "candidateHtml": {
+      "title": "彼方 · 镰仓日坂",
+      "hasCanvas": true,
+      "hasScriptSrc": false,
+      "hasStylesheetLink": false,
+      "hasRootRelativeAsset": false,
+      "hasInlineScript": true
+    },
+    "previousHtml": {
+      "title": "彼方 · 镰仓日坂 | 海へ続く道",
+      "hasCanvas": true,
+      "hasScriptSrc": false,
+      "hasStylesheetLink": false,
+      "hasRootRelativeAsset": false,
+      "hasInlineScript": true
+    },
+    "candidateNoRootRelativeAssetRefs": true,
+    "candidateNoExternalScriptOrStylesheet": true,
+    "candidateSingleFile": true,
+    "note": "候选版为单文件 HTML，全部脚本、模型、地球底图与许可文本内嵌；/kanata/ 子路径下无需根路径资源。"
+  },
+  "recoverySteps": [
+    {
+      "step": 1,
+      "action": "打开 /kanata/ 预览候选版",
+      "status": 200,
+      "sha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+      "matchesCandidate": true,
+      "bytesMatch": true
+    },
+    {
+      "step": 2,
+      "action": "独立预览切换到上一可用版并重新请求 /kanata/",
+      "status": 200,
+      "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35",
+      "matchesPreviousAvailable": true,
+      "bytesMatch": true,
+      "html": {
+        "title": "彼方 · 镰仓日坂 | 海へ続く道",
+        "hasCanvas": true,
+        "hasScriptSrc": false,
+        "hasStylesheetLink": false,
+        "hasRootRelativeAsset": false,
+        "hasInlineScript": true
+      }
+    },
+    {
+      "step": 3,
+      "action": "独立预览恢复候选版并重新请求 /kanata/",
+      "status": 200,
+      "sha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+      "matchesCandidate": true,
+      "html": {
+        "title": "彼方 · 镰仓日坂",
+        "hasCanvas": true,
+        "hasScriptSrc": false,
+        "hasStylesheetLink": false,
+        "hasRootRelativeAsset": false,
+        "hasInlineScript": true
+      }
+    },
+    {
+      "step": 4,
+      "action": "直接请求 /kanata-prev/ 对照版本",
+      "status": 200,
+      "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35",
+      "matchesPreviousAvailable": true
+    }
+  ],
+  "publishAuthorized": false,
+  "published": false,
+  "note": "未收到项目负责人对本次制品与上线窗口的单独确认；仅做本地 /kanata/ 子路径与回滚预览，不替换公开页面。"
+}

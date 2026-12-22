@@ -1,0 +1,96 @@
+{
+  "markerInitial": {
+    "visible": true,
+    "frontness": 1
+  },
+  "markerAfterDrag": {
+    "visible": false,
+    "frontness": -0.2310534178863446
+  },
+  "markerAfterReset": {
+    "visible": true,
+    "frontness": 1,
+    "distance": 2.8
+  },
+  "dragShot": "images\\k8a-globe.png",
+  "pathButton": {
+    "m": 0,
+    "bearing": 174,
+    "camera": {
+      "x": -6.034423,
+      "y": 21.8175,
+      "z": -98.763948,
+      "fov": 56,
+      "rotationOrder": "YXZ",
+      "rotationX": 0,
+      "rotationY": -3.036872898470133,
+      "rotationZ": 0
+    }
+  },
+  "pathMarker": {
+    "selected": true,
+    "focusedId": "btn-enter",
+    "m": 0,
+    "bearing": 174,
+    "camera": {
+      "x": -6.034423,
+      "y": 21.8175,
+      "z": -98.763948,
+      "fov": 56,
+      "rotationOrder": "YXZ",
+      "rotationX": 0,
+      "rotationY": -3.036872898470133,
+      "rotationZ": 0
+    }
+  },
+  "pathZoom": {
+    "m": 0,
+    "bearing": 174,
+    "camera": {
+      "x": -6.034423,
+      "y": 21.8175,
+      "z": -98.763948,
+      "fov": 56,
+      "rotationOrder": "YXZ",
+      "rotationX": 0,
+      "rotationY": -3.036872898470133,
+      "rotationZ": 0
+    }
+  },
+  "sameLanding": true,
+  "cancel": {
+    "globeZoom": {
+      "shot": "images\\k8a-cancel-globe-zoom.png",
+      "appState": "globe",
+      "flight": null
+    },
+    "localDescent": {
+      "shot": "images\\k8a-cancel-local-descent.png",
+      "appState": "globe",
+      "flight": null
+    },
+    "reenterAfterCancelSameLanding": true
+  },
+  "reducedMotion": {
+    "detected": true,
+    "enteredDirectly": true,
+    "sameLanding": true,
+    "shot": "images\\k8a-reduced-motion.png"
+  },
+  "loadFailure": {
+    "errorVisible": true,
+    "errorText": "模拟载入失败：已注入一次场景数据读取错误，用于验证恢复入口。",
+    "shot": "images\\k8a-load-failure.png",
+    "retryRecovered": true,
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "requests": [
+    {
+      "url": "file:///production/dist/Kanata-Production.html?still",
+      "type": "document",
+      "method": "GET"
+    }
+  ],
+  "externalRequests": []
+}

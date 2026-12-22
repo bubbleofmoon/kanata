@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "policy": "每次只在副本中改变一种条件；原始输入始终只读。",
+  "twoRebuildComparison": {
+    "runs": 2,
+    "equal": true,
+    "hash1": "ec0cf18914d7adcee1b5e4c112bf95d4486ca2f2c50654da3a422f5870b308b5",
+    "hash2": "ec0cf18914d7adcee1b5e4c112bf95d4486ca2f2c50654da3a422f5870b308b5",
+    "normalizedDiffCount": 0,
+    "compareBy": "地物 ID + 几何/属性归一化 JSON（SHA-256）",
+    "baselineAcceptedCount": 33,
+    "baselineRejectedCount": 0
+  },
+  "rows": [
+    {
+      "id": "broken-route-link",
+      "layer": "road",
+      "featureId": "way/165632713",
+      "mutation": "副本 way.nodes 删除节点 4347526780",
+      "location": {
+        "routeSegment": 1,
+        "fromNodeId": 6717865188,
+        "toNodeId": 4347526780,
+        "sourceFile": "production/.scratch/raw/osm-way-165632713.json"
+      },
+      "detected": true,
+      "handling": "route.status=broken、usable=false；报告断点与缺失节点；不计算/不冒充连通路线长度。",
+      "sample": {
+        "mutation": "副本 way.nodes 删除节点 4347526780",
+        "status": "broken",
+        "usable": false,
+        "errors": [
+          {
+            "code": "route-node-missing-from-way",
+            "routeIndex": 2,
+            "nodeId": 4347526780
+          },
+          {
+            "code": "broken-route-link",
+            "firstBrokenSegment": 1,
+            "fromNodeId": 6717865188,
+            "toNodeId": 4347526780,
+            "reason": "node-missing-from-way"
+          },
+          {
+            "code": "route-sequence-mismatch",
+            "observed": [
+              6282054869,
+              6717865188,
+              4347526786,
+              3937277730
+            ],
+            "expected": [
+              6282054869,
+              6717865188,
+              4347526780,
+              4347526786,
+              3937277730
+            ]
+          }
+        ],
+        "brokenLinks": [
+          {
+            "routeSegment": 1,
+            "fromNodeId": 6717865188,
+            "toNodeId": 4347526780,
+            "reason": "node-missing-from-way",
+            "fromWayIndex": 5,
+            "toWayIndex": null
+          },
+          {
+            "routeSegment": 2,
+            "fromNodeId": 4347526780,
+            "toNodeId": 4347526786,
+            "reason": "node-missing-from-way",
+            "fromWayIndex": null,
+            "toWayIndex": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "missing-node-record",
+      "layer": "road",
+      "featureId": "node/4347526780",
+      "mutation": "副本 elements 删除节点 4347526780 记录，保留 way 引用",
+      "location": {
+        "nodeId": 4347526780,
+        "sourceFile": "production/.scratch/raw/osm-way-165632713.json"
+      },
+      "detected": true,
+      "handling": "route.status=broken；明确报 missing-node-record，不以数组下标继续拼接。",
+      "sample": {
+        "mutation": "副本 elements 删除节点 4347526780 记录，保留 way 引用",
+        "status": "broken",
+        "usable": false,
+        "errors": [
+          {
+            "code": "missing-node-record",
+            "routeIndex": 2,
+            "nodeId": 4347526780
+          }
+        ],
+        "brokenLinks": []
+      }
+    },
+    {
+      "id": "grid-blank-cell",
+      "layer": "terrain",
+      "featureId": "cell(i=1753,j=660)",
+      "mutation": "副本删除最靠近路线节点 4347526780 的一个双线性角格记录（置空一格）",
+      "location": {
+        "nodeId": 4347526780,
+        "pointLocal": {
+          "x": -0.9827013842113956,
+          "z": -46.0975940014323
+        },
+        "removedCell": {
+          "i": 1753,
+          "j": 660,
+          "easting": -30123.25,
+          "northing": -76830.25,
+          "x": -1.0437149583667633,
+          "z": -46.11541139651672,
+          "rawValue": 15.0,
+          "weight": 0.8466864733453776
+        },
+        "sourceFile": "production/.scratch/raw/09MD5232.zip!09md5232_0.5g.txt"
+      },
+      "detected": true,
+      "handling": "采样返回 height=null、status=missing、reason=absent-cell；报告缺值格位置与四角信息；未填 0。",
+      "sample": {
+        "nodeId": 4347526780,
+        "pointLocal": {
+          "x": -0.9827013842113956,
+          "z": -46.0975940014323
+        },
+        "removedCell": {
+          "i": 1753,
+          "j": 660,
+          "easting": -30123.25,
+          "northing": -76830.25,
+          "x": -1.0437149583667633,
+          "z": -46.11541139651672,
+          "rawValue": 15.0,
+          "weight": 0.8466864733453776
+        },
+        "originalHeight": 15.0,
+        "afterHeight": null,
+        "afterStatus": "missing",
+        "afterReason": "absent-cell",
+        "missingCells": [
+          {
+            "i": 1753,
+            "j": 660,
+            "easting": -30123.25,
+            "northing": -76830.25,
+            "x": -1.0437149583667633,
+            "z": -46.11541139651672,
+            "reason": "absent-cell"
+          }
+        ],
+        "zeroFillApplied": false
+      }
+    },
+    {
+      "id": "grid-sentinel-flag",
+      "layer": "terrain",
+      "featureId": "cell(i=1754,j=660)",
+      "mutation": "副本把一个双线性角格的第五列标记改为 -9999",
+      "location": {
+        "nodeId": 4347526780,
+        "pointLocal": {
+          "x": -0.9827013842113956,
+          "z": -46.0975940014323
+        },
+        "modifiedCell": {
+          "i": 1754,
+          "j": 660,
+          "easting": -30122.75,
+          "northing": -76830.25,
+          "x": -0.5437149583667633,
+          "z": -46.11541139651672,
+          "originalFlag": 1,
+          "newFlag": -9999
+        },
+        "sourceFile": "production/.scratch/raw/09MD5232.zip!09md5232_0.5g.txt"
+      },
+      "detected": true,
+      "handling": "采样返回 height=null、reason=sentinel-flag--9999；保守拒用该格，不把其数值当有效高程。",
+      "sample": {
+        "nodeId": 4347526780,
+        "pointLocal": {
+          "x": -0.9827013842113956,
+          "z": -46.0975940014323
+        },
+        "modifiedCell": {
+          "i": 1754,
+          "j": 660,
+          "easting": -30122.75,
+          "northing": -76830.25,
+          "x": -0.5437149583667633,
+          "z": -46.11541139651672,
+          "originalFlag": 1,
+          "newFlag": -9999
+        },
+        "afterHeight": null,
+        "afterStatus": "missing",
+        "afterReason": "sentinel-flag--9999",
+        "missingCells": [
+          {
+            "i": 1754,
+            "j": 660,
+            "easting": -30122.75,
+            "northing": -76830.25,
+            "x": -0.5437149583667633,
+            "z": -46.11541139651672,
+            "reason": "sentinel-flag--9999"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-missing-height--9999",
+      "layer": "buildings",
+      "featureId": "bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc",
+      "mutation": "原始输入即存在（非注入）：measuredHeight=-9999",
+      "location": {
+        "sourceFile": "52397460_bldg_6697_op.gml",
+        "sourceRecord": "bldg:Building[@gml:id='bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc']",
+        "distanceToOriginMetres": 84.97749539447581
+      },
+      "detected": true,
+      "handling": "保留 measuredHeightStatus=missing_-9999；以 LOD1 顶 19.218 - 底 16.218 = 3.000 米作几何回退，标记 inferred=true / degraded；未标为实测属性。",
+      "sample": {
+        "measuredHeightRaw": "-9999",
+        "lod1Base": 16.218,
+        "lod1Top": 19.218,
+        "geometryHeight": 3.0,
+        "effectiveHeight": 3.0,
+        "heightSource": "lod1_geometry_top_minus_bottom",
+        "inferenceNote": "measuredHeight 原始值 '-9999'（missing_-9999）；以 LOD1 顶标高 19.218 减底标高 16.218 = 3.000 米回退，属几何推断，不是有效实测属性。",
+        "snapshotIncludesTarget": false
+      }
+    },
+    {
+      "id": "bad-building-height",
+      "layer": "buildings",
+      "featureId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+      "mutation": "XML 副本把最近建筑 measuredHeight 从 8.8 改为 9999（超出本幅上界 70.575 米）",
+      "location": {
+        "sourceFile": "52397460_bldg_6697_op.gml",
+        "sourceRecord": "bldg:Building[@gml:id='bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499']"
+      },
+      "detected": true,
+      "handling": "标记 invalid-out-of-range；保留原始值 9999；以 LOD1 几何高 7.500 米回退，inferred=true、degraded；交付包中保留但带降级标记。",
+      "sample": {
+        "measuredHeightRaw": "9999",
+        "measuredHeightStatus": "invalid-out-of-range",
+        "geometryHeight": 7.500000000000002,
+        "effectiveHeight": 7.500000000000002,
+        "effectiveHeightSource": "lod1_geometry_top_minus_bottom",
+        "inferred": true,
+        "validationStatus": "degraded",
+        "includedInDeliverable": true
+      }
+    },
+    {
+      "id": "missing-lod1-face",
+      "layer": "buildings",
+      "featureId": "bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc",
+      "mutation": "XML 副本删去目标楼 LOD1 CompositeSurface 的第 0 个 polygon（底/壁面之一）",
+      "location": {
+        "sourceFile": "52397460_bldg_6697_op.gml",
+        "sourceRecord": "bldg:Building[@gml:id='bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc']/bldg:lod1Solid",
+        "removedSurfaceMemberIndex": 0
+      },
+      "detected": true,
+      "handling": "壳体边流形检查发现开放边，标记 open-lod1-shell；该对象拒收，不进入交付包；相邻合法对象仍保留。",
+      "sample": {
+        "validationStatus": "rejected",
+        "errors": [
+          {
+            "code": "open-lod1-shell",
+            "openEdgeCount": 4
+          }
+        ],
+        "shell": {
+          "manifold": false,
+          "openEdgeCount": 4,
+          "edgeCount": 12,
+          "vertexIncidences": 20
+        },
+        "polygonCountAfter": 5,
+        "rejected": [
+          {
+            "id": "bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc",
+            "layer": "buildings",
+            "sourceId": "plateau-2024-bldg-gml",
+            "reason": "geometry-invalid",
+            "detail": [
+              {
+                "code": "open-lod1-shell",
+                "openEdgeCount": 4
+              }
+            ]
+          }
+        ],
+        "legalNeighborIncluded": true,
+        "restoreEqualsBaseline": true
+      }
+    },
+    {
+      "id": "missing-license-object",
+      "layer": "buildings",
+      "featureId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+      "mutation": "副本把最近建筑许可覆盖为 null",
+      "location": {
+        "sourceFile": "52397460_bldg_6697_op.gml",
+        "sourceRecord": "bldg:Building[@gml:id='bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499']"
+      },
+      "detected": true,
+      "handling": "拒收 missing-license，不进入交付包；合法相邻对象仍带 license/attribution/sourceRecord 可追溯；恢复合法输入后从空输出重建与基线一致。",
+      "sample": {
+        "rejected": [
+          {
+            "id": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+            "layer": "buildings",
+            "sourceId": "plateau-2024-bldg-gml",
+            "reason": "missing-license",
+            "detail": "对象缺少许可标记，未进入交付包"
+          }
+        ],
+        "unlicensedIdInAccepted": false,
+        "legalNeighbor": {
+          "id": "bldg_adf323c2-4daa-4f44-b0a7-08e85a4bfdec",
+          "sourceId": "plateau-2024-bldg-gml",
+          "license": "PDL 1.0（原则）/ PLATEAU 第 3 条允许商用并与 CC BY 4.0 兼容；模型权利归镰仓市",
+          "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+          "sourceRecord": "core:cityObjectMember/bldg:Building[@gml:id='bldg_adf323c2-4daa-4f44-b0a7-08e85a4bfdec']"
+        },
+        "restoreEqualsBaseline": true
+      }
+    },
+    {
+      "id": "unknown-source-object",
+      "layer": "buildings",
+      "featureId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+      "mutation": "副本把最近建筑来源改为未登记 external-unknown-source",
+      "location": {
+        "sourceFile": "52397460_bldg_6697_op.gml",
+        "sourceRecord": "bldg:Building[@gml:id='bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499']"
+      },
+      "detected": true,
+      "handling": "拒收 unknown-source，不进入交付包；相邻合法对象保留；恢复后从空输出重建与基线一致。",
+      "sample": {
+        "rejected": [
+          {
+            "id": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+            "layer": "buildings",
+            "sourceId": "external-unknown-source",
+            "reason": "unknown-source",
+            "detail": "来源登记表不存在该 sourceId"
+          }
+        ],
+        "unknownIdInAccepted": false,
+        "legalNeighborIncluded": true,
+        "restoreEqualsBaseline": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "title": "KANATA 原始资料核查来源与授权登记",
+  "origin": {
+    "lat": 35.3066013,
+    "lon": 139.5020923,
+    "epsgLocal": "EPSG:6677",
+    "note": "道口节点 3937261506 的原点；输入经纬度按 WGS84 近似 JGD2011，不作历元或地壳位移修正。"
+  },
+  "rawSources": [
+    {
+      "id": "osm-way-165632713",
+      "layer": "road",
+      "file": "osm-way-165632713.json",
+      "receiptSource": "https://api.openstreetmap.org/api/0.6/way/165632713/full.json",
+      "sourceUrl": "https://www.openstreetmap.org/way/165632713",
+      "version": "OSM way 165632713 v17（2024-02-25T00:26:57Z），节点 3937261506 v10（2025-01-28T00:47:31Z）",
+      "scope": "way 165632713 的完整节点序列与 30 个被引用节点；本次核查不联网重取。",
+      "retrieval": "已按 production/tools/fetch-area.py 获取的本地只读副本 production/.scratch/raw/；本次审计只读并核对 receipt。",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "processing": "按 way 节点标识与连接关系重建五节点可走下坡路线；另做元素重排、断路与缺节点异常测试。"
+    },
+    {
+      "id": "plateau-2024-bldg-gml",
+      "layer": "buildings",
+      "file": "52397460_bldg_6697_op.gml",
+      "receiptSource": "https://assets.cms.plateau.reearth.io/assets/24/fdd285-69b7-4ded-acab-5182de9a966a/14204_kamakura-shi_city_2024_citygml_1_op.zip",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024",
+      "version": "镰仓市 / 国土交通省 PLATEAU 2024 年度，52397460_bldg_6697_op.gml，标准产品规格 4.1，EPSG:6697",
+      "scope": "52397460 网格建筑 GML 单文件（662 栋）；不含邻幅、道路或附属 GeoJSON。",
+      "retrieval": "由 fetch-area.py 从官方 CityGML 包中按范围请求取出单文件并保存在本地只读副本；本次审计不联网。",
+      "license": "PDL 1.0（原则）/ PLATEAU 第 3 条允许商用并与 CC BY 4.0 兼容；模型权利归镰仓市",
+      "licenseUrl": "https://www.mlit.go.jp/plateau/site-policy/",
+      "attribution": "出典：鎌倉市「3D都市モデル（Project PLATEAU）鎌倉市（2024年度）」を加工して作成。",
+      "processing": "解析 LOD0 屋檐多边形、LOD1 Solid、measuredHeight 与 LOD2 语义面；保留源 ID、底高、有效高度及缺值/回退推断标记。"
+    },
+    {
+      "id": "kanagawa-grid-2021-09md5232",
+      "layer": "terrain",
+      "file": "09MD5232.zip",
+      "innerFile": "09md5232_0.5g.txt",
+      "receiptSource": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Grid/CSV/09/MD/52/09MD5232.zip",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "version": "神奈川县 2021 财年机载激光 0.5 米地面格网 09MD5232，CSV 无表头，第五列为标记",
+      "scope": "整幅 2000 列 × 1150 行网格范围；稀疏记录 1,724,752 条（含 22,071 条标记 -9999）。",
+      "retrieval": "已按官方 URL 获取的本地只读 ZIP；本次审计只读并核对 receipt。",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+      "verticalDatum": "东京湾平均海面（Tokyo Peil）",
+      "processing": "按原始 0.5 米格心做严格双线性采样；四角任一缺记录或标记 -9999 即返回缺值，不按海拔 0 或重加权填补。"
+    },
+    {
+      "id": "kanagawa-ortho-2021-09md5232",
+      "layer": "ortho",
+      "file": "ortho-09MD5232.zip",
+      "innerFile": "09md5232.tif",
+      "receiptSource": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Ortho/TIFF/09/MD/52/09MD5232.zip",
+      "sourceUrl": "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "version": "神奈川县 2021 财年 09MD5232 正射 TIFF（4000×3000，0.25 米/像素）；影像精确拍摄日期未内嵌于 TIFF/TFW",
+      "scope": "09MD5232 同幅正射与 TFW；平面覆盖以 TFW 为准，2D 影像无高程。",
+      "retrieval": "已按官方 URL 获取的本地只读 ZIP；本次审计只读并核对 receipt。",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+      "verticalDatum": "不适用（二维正射影像）；裸地格网为东京湾平均海面（Tokyo Peil）",
+      "processing": "解析 TFW 米制坐标并裁剪小范围本地 WebP 产物；仅按 TFW 与局部基准对齐，未作独立控制点配准。"
+    }
+  ],
+  "snapshotReferences": [
+    {
+      "id": "osm-route-snapshot",
+      "file": "examples/kamakura/data/kamakura.json",
+      "sha256": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+      "purpose": "仅作路线、视点与周边要素对照；不得当作原始重建。"
+    },
+    {
+      "id": "plateau-buildings-snapshot",
+      "file": "examples/kamakura/data/plateau.json",
+      "sha256": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+      "purpose": "仅作 71 栋既有 ID、底高、高度和轮廓对照；不得当作原始重建。"
+    },
+    {
+      "id": "kanagawa-terrain-snapshot",
+      "file": "examples/kamakura/data/terrain.json",
+      "sha256": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+      "purpose": "仅作 2 米快照与五点剖面参照；不得当作原始 0.5 米格网。"
+    },
+    {
+      "id": "geography-reference",
+      "file": "examples/kamakura/evidence/geography.json",
+      "purpose": "既有参照长度、五节点坐标与高程表，仅作对照。"
+    }
+  ],
+  "dependencies": {
+    "python": "Python 3.13.17（仅标准库）",
+    "node": "Node.js v26.8.1",
+    "sharp": "sharp 0.35.6（examples/sakura/node_modules/sharp，本地已有，Apache-2.0；本次只用于 TIFF 解码与本地 WebP 编码）",
+    "libvips": "8.18.8（随 sharp 提供）"
+  }
+}

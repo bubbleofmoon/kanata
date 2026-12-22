@@ -1,0 +1,168 @@
+{
+  "ticket": "K10b",
+  "status": "automated-input-state-checks-passed-browser-touch-keyboard-and-sources-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.713Z",
+  "touchTwoFinger": {
+    "initial": {
+      "beforeA": {
+        "forward": true,
+        "backward": false,
+        "turnLeft": false,
+        "turnRight": false,
+        "lookUp": false,
+        "lookDown": false
+      },
+      "moveLookA1": {
+        "dx": 10,
+        "dy": 0
+      },
+      "moveLookB1": {
+        "dx": 10,
+        "dy": 0
+      }
+    },
+    "releaseMoveFirst": {
+      "afterRelease": {
+        "flags": {
+          "forward": false,
+          "backward": false,
+          "turnLeft": false,
+          "turnRight": false,
+          "lookUp": false,
+          "lookDown": false
+        },
+        "lookPointerId": 2,
+        "movePointers": []
+      },
+      "lookStillWorks": {
+        "dx": 15,
+        "dy": 0
+      },
+      "otherFingerMaintainsLook": true,
+      "afterReleaseLook": {
+        "flags": {
+          "forward": false,
+          "backward": false,
+          "turnLeft": false,
+          "turnRight": false,
+          "lookUp": false,
+          "lookDown": false
+        },
+        "lookPointerId": null
+      }
+    },
+    "releaseLookFirst": {
+      "afterRelease": {
+        "flags": {
+          "forward": true,
+          "backward": false,
+          "turnLeft": false,
+          "turnRight": false,
+          "lookUp": false,
+          "lookDown": false
+        },
+        "lookPointerId": null,
+        "movePointers": [
+          [
+            1,
+            "forward"
+          ]
+        ]
+      },
+      "moveStillWorks": true,
+      "otherFingerMaintainsMove": true,
+      "afterReleaseMove": {
+        "flags": {
+          "forward": false,
+          "backward": false,
+          "turnLeft": false,
+          "turnRight": false,
+          "lookUp": false,
+          "lookDown": false
+        },
+        "movePointers": []
+      }
+    },
+    "unrelatedPointerIgnored": true
+  },
+  "interruption": {
+    "beforeStop": {
+      "forward": true,
+      "lookPointerId": 2
+    },
+    "afterStop": {
+      "forward": false,
+      "backward": false,
+      "turnLeft": false,
+      "turnRight": false,
+      "lookUp": false,
+      "lookDown": false
+    },
+    "cleared": true,
+    "appPolicy": "window.blur、visibilitychange hidden、pointercancel、pointerup 均调用 stopAllInput 并更新按钮按下状态",
+    "browserRotationBackgroundStatus": "pending-browser-environment"
+  },
+  "keyboard": {
+    "codes": [
+      "KeyW",
+      "ArrowUp",
+      "KeyS",
+      "ArrowDown",
+      "KeyA",
+      "ArrowLeft",
+      "KeyD",
+      "ArrowRight",
+      "KeyQ",
+      "KeyE",
+      "KeyR",
+      "KeyB",
+      "KeyH",
+      "KeyO",
+      "Escape"
+    ],
+    "requiredCodes": [
+      "KeyW",
+      "KeyS",
+      "KeyA",
+      "KeyD",
+      "KeyQ",
+      "KeyE",
+      "KeyR",
+      "KeyB",
+      "KeyH",
+      "KeyO",
+      "Escape"
+    ],
+    "allRequiredPresent": true,
+    "helpText": "W / ↑ 沿路线前进 | S / ↓ 沿路线后退 | A / ← 向左转头 | D / → 向右转头 | Q / E 抬头 / 低头 | R 回正（固定朝向约 175°） | 1 – 5 跳到对应路线视点 | B 切换白模 / 夏日 | H 打开或关闭操作帮助 | O 打开来源与许可说明 | Esc 关闭面板；街景中返回地球；飞入中取消 | Tab / Enter 移动焦点并激活按钮或地图控件",
+    "helpMentionsTouch": true,
+    "helpMentionsFocus": true
+  },
+  "sourcesAndHelp": {
+    "helpBuiltFromKeymap": true,
+    "sourcesIncludeBoundary": true,
+    "sourcesLicenseEntryPoints": [
+      "https://www.openstreetmap.org/copyright",
+      "https://opendatacommons.org/licenses/odbl/1-0/",
+      "https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024",
+      "https://www.mlit.go.jp/plateau/site-policy/",
+      "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://www.naturalearthdata.com/about/terms-of-use/",
+      "https://polyformproject.org/licenses/noncommercial/1.0.0/"
+    ],
+    "licenseEntryPointsInArtifact": {
+      "https://www.openstreetmap.org/copyright": true,
+      "https://opendatacommons.org/licenses/odbl/1-0/": true,
+      "https://www.geospatial.jp/ckan/dataset/plateau-14204-kamakura-shi-2024": true,
+      "https://www.mlit.go.jp/plateau/site-policy/": true,
+      "https://www.geospatial.jp/ckan/dataset/kanagawa-2021-pointcloud": true,
+      "https://creativecommons.org/licenses/by/4.0/": true,
+      "https://www.naturalearthdata.com/about/terms-of-use/": true,
+      "https://polyformproject.org/licenses/noncommercial/1.0.0/": true
+    },
+    "browserViewportStatus": "pending-browser-environment",
+    "licenseEntryPointsAllPresent": true
+  },
+  "artifactCandidateId": "kanata-production-78ad36e41155"
+}

@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "tool": "raw-intake",
+  "rawDir": "production\\.scratch\\raw",
+  "status": "checked",
+  "checkedAtUtc": "2026-12-22T12:34:53.228Z",
+  "sources": [
+    {
+      "id": "osm-way-165632713",
+      "file": "production\\.scratch\\raw\\osm-way-165632713.json",
+      "sha256": "89409718b0f6da6f92869fc232070fd7a0f35599ebe8eae474aa3c6ee92a1b6d",
+      "status": "ok",
+      "nodeCount": 30,
+      "wayFound": true,
+      "nodeIdChecks": [
+        {
+          "id": 6282054869,
+          "indexFromHilltop": 0,
+          "presentInWay": true,
+          "wayIndex": 7,
+          "node": {
+            "lat": 35.3074913,
+            "lon": 139.5020223,
+            "version": 1,
+            "timestamp": "2019-02-16T01:41:13Z"
+          },
+          "ok": true
+        },
+        {
+          "id": 6717865188,
+          "indexFromHilltop": 1,
+          "presentInWay": true,
+          "wayIndex": 6,
+          "node": {
+            "lat": 35.3072315,
+            "lon": 139.5020422,
+            "version": 1,
+            "timestamp": "2019-08-17T07:24:09Z"
+          },
+          "ok": true
+        },
+        {
+          "id": 4347526780,
+          "indexFromHilltop": 2,
+          "presentInWay": true,
+          "wayIndex": 5,
+          "node": {
+            "lat": 35.3070168,
+            "lon": 139.5020798,
+            "version": 2,
+            "timestamp": "2019-08-17T07:24:09Z"
+          },
+          "ok": true
+        },
+        {
+          "id": 4347526786,
+          "indexFromHilltop": 3,
+          "presentInWay": true,
+          "wayIndex": 4,
+          "node": {
+            "lat": 35.3067529,
+            "lon": 139.5021094,
+            "version": 1,
+            "timestamp": "2016-08-12T15:37:01Z"
+          },
+          "ok": true
+        },
+        {
+          "id": 3937277730,
+          "indexFromHilltop": 4,
+          "presentInWay": true,
+          "wayIndex": 3,
+          "node": {
+            "lat": 35.3066614,
+            "lon": 139.5020987,
+            "version": 2,
+            "timestamp": "2019-07-14T10:06:51Z"
+          },
+          "ok": true
+        }
+      ],
+      "connectivity": {
+        "wayNodeCount": 30,
+        "walkableNodeIndicesDescending": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "contiguousNorthToSouth": true,
+        "originNodeId": 3937261506,
+        "originNodePresent": true,
+        "originWayIndex": 2,
+        "originNode": {
+          "lat": 35.3066013,
+          "lon": 139.5020923
+        },
+        "originOutsideWalkable": true,
+        "originAdjacentToWalkableEnd": true
+      },
+      "snapshotComparison": {
+        "snapshotHasNodeIds": false,
+        "expectedOrderMatchesSnapshot": true,
+        "diffs": [
+          {
+            "indexFromHilltop": 0,
+            "nodeId": 6282054869,
+            "lat": 35.3074913,
+            "lon": 139.5020223,
+            "snapshotLat": 35.3074913,
+            "snapshotLon": 139.5020223,
+            "planarDifferenceMetres": 0
+          },
+          {
+            "indexFromHilltop": 1,
+            "nodeId": 6717865188,
+            "lat": 35.3072315,
+            "lon": 139.5020422,
+            "snapshotLat": 35.3072315,
+            "snapshotLon": 139.5020422,
+            "planarDifferenceMetres": 0
+          },
+          {
+            "indexFromHilltop": 2,
+            "nodeId": 4347526780,
+            "lat": 35.3070168,
+            "lon": 139.5020798,
+            "snapshotLat": 35.3070168,
+            "snapshotLon": 139.5020798,
+            "planarDifferenceMetres": 0
+          },
+          {
+            "indexFromHilltop": 3,
+            "nodeId": 4347526786,
+            "lat": 35.3067529,
+            "lon": 139.5021094,
+            "snapshotLat": 35.3067529,
+            "snapshotLon": 139.5021094,
+            "planarDifferenceMetres": 0
+          },
+          {
+            "indexFromHilltop": 4,
+            "nodeId": 3937277730,
+            "lat": 35.3066614,
+            "lon": 139.5020987,
+            "snapshotLat": 35.3066614,
+            "snapshotLon": 139.5020987,
+            "planarDifferenceMetres": 0
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "id": "plateau-2024-bldg-gml",
+      "file": "production\\.scratch\\raw\\52397460_bldg_6697_op.gml",
+      "sha256": "109e4299a8ea1b27f99e63582b1a474e1ac811890b0791d622d619d6ed3a8cfd",
+      "expectedSha256": "109e4299a8ea1b27f99e63582b1a474e1ac811890b0791d622d619d6ed3a8cfd",
+      "hashMatch": true,
+      "status": "checked",
+      "buildingElementCount": 662,
+      "lod2TokenCount": 1,
+      "targetBuilding": {
+        "id": "bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc",
+        "foundInGml": true,
+        "measuredHeightMinus9999Found": true,
+        "presentInSnapshot": false,
+        "snapshotDisposition": "absent-from-snapshot-needs-documented-rejection-or-fallback"
+      },
+      "notes": [
+        "GML 摘要与 input-checks 记录比对；若公开包更新导致不一致，记录下载日期与差异再决定是否升级整组基线。",
+        "目标建筑 -9999 属性高度与 LOD1 上下差 3 米不得作为有效实测属性；正式导入应保留拒收或回退依据。"
+      ],
+      "errors": [],
+      "snapshotDifference": "snapshot-dropped-target-building-without-rejection-record"
+    },
+    {
+      "id": "kanagawa-grid-2021-09md5232",
+      "file": "production\\.scratch\\raw\\09MD5232.zip",
+      "sha256": "ed514bbb72e625770b5c092829063572209ea94280c5f4304077397d0bc30269",
+      "expectedSha256": "ed514bbb72e625770b5c092829063572209ea94280c5f4304077397d0bc30269",
+      "hashMatch": true,
+      "status": "checked",
+      "note": "ZIP 摘要核对通过后，可按 README 解压 0.5 米格网 CSV，重采样到 2 米分米格网并与快照逐格比较。",
+      "errors": []
+    }
+  ],
+  "missing": [],
+  "snapshotDir": "production\\inputs\\snapshot",
+  "notes": [
+    "本工具只读取本地原始文件，不下载、不登录、不上传。",
+    "公开链接与预期摘要来自 docs/research/input-checks.md；若原始文件更新，按摘要差异记录后决定是否升级整组基线。"
+  ],
+  "errors": []
+}

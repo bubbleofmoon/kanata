@@ -1,0 +1,31 @@
+{
+  "offlineFlow": {
+    "offlineContext": true,
+    "finalAppState": "globe",
+    "movedToMid": 5.0631,
+    "viewpointAfterJump": 52.945419,
+    "modeToggled": "white",
+    "shot": "images\\k12a-offline-flow.png",
+    "requests": [
+      {
+        "url": "file:///production/dist/Kanata-Production.html?still&t=10.2",
+        "type": "document",
+        "method": "GET"
+      }
+    ],
+    "externalRequests": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "localSubpathBrowser": {
+    "url": "/kanata/",
+    "appEnteredStreet": true,
+    "candidateSameAsOffline": true,
+    "offlineSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "responseSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "shot": "images\\k12b-local-subpath-flow.png",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "published": false
+  }
+}

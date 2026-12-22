@@ -1,0 +1,284 @@
+{
+  "ticket": "K10a",
+  "status": "automated-map-projection-and-viewpoint-checks-passed-browser-map-sync-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.713Z",
+  "mapTransform": {
+    "width": 320,
+    "height": 320,
+    "bounds": {
+      "minX": -48.034423000000004,
+      "maxX": 59.611541,
+      "minZ": -116.763948,
+      "maxZ": 11.334041
+    },
+    "scale": 2.2482788547133246,
+    "roundtripMaxErrorMetres": 1.5102706220200044e-14,
+    "roundtrip": [
+      {
+        "index": 0,
+        "errorMetres": 3.552713678800501e-15,
+        "canvas": {
+          "x": 133.41863956974373,
+          "y": 56.46901938483984
+        }
+      },
+      {
+        "index": 1,
+        "errorMetres": 1.0658141036401503e-14,
+        "canvas": {
+          "x": 137.26984682015575,
+          "y": 121.2869774559849
+        }
+      },
+      {
+        "index": 2,
+        "errorMetres": 5.995204332975845e-15,
+        "canvas": {
+          "x": 144.77778744832597,
+          "y": 174.86730712064497
+        }
+      },
+      {
+        "index": 3,
+        "errorMetres": 4.440892098500626e-15,
+        "canvas": {
+          "x": 150.60889875484307,
+          "y": 240.71458570672803
+        }
+      },
+      {
+        "index": 4,
+        "errorMetres": 1.5102706220200044e-14,
+        "canvas": {
+          "x": 148.34456943738593,
+          "y": 263.53098061516016
+        }
+      }
+    ]
+  },
+  "routePicking": {
+    "nodePicks": [
+      {
+        "nodeIndex": 0,
+        "expectedM": 0,
+        "pickedM": 0,
+        "error": 0,
+        "distance": 0
+      },
+      {
+        "nodeIndex": 1,
+        "expectedM": 28.880879,
+        "pickedM": 28.880879,
+        "error": 4.951658922891511e-7,
+        "distance": 0
+      },
+      {
+        "nodeIndex": 2,
+        "expectedM": 52.945419,
+        "pickedM": 52.945419,
+        "error": 3.7804383623551985e-8,
+        "distance": 0
+      },
+      {
+        "nodeIndex": 3,
+        "expectedM": 82.347894,
+        "pickedM": 82.347893,
+        "error": 5.52546467247339e-7,
+        "distance": 0
+      },
+      {
+        "nodeIndex": 4,
+        "expectedM": 92.546129,
+        "pickedM": 92.546129,
+        "error": 9.340894280285283e-8,
+        "distance": 0
+      }
+    ],
+    "nodePickMaxError": 5.52546467247339e-7,
+    "mid58Pick": {
+      "m": 58,
+      "distance": 1.1102230246251565e-16,
+      "expected": 58
+    },
+    "beyondEndClamped": {
+      "m": 92.54612890659105,
+      "clampedToEnd": true
+    },
+    "startBeyondClamped": {
+      "m": 0,
+      "clampedToStart": true
+    },
+    "farPointClamped": {
+      "m": 92.54612890659105,
+      "withinRange": true
+    },
+    "tieBreak": {
+      "description": "U 形邻近路段同距时取较小里程",
+      "chosen": {
+        "m": 5,
+        "distanceMetres": 0.5,
+        "projectedX": 5,
+        "projectedZ": 0,
+        "segment": 0,
+        "t": 0.5,
+        "tieBreak": "nearest-distance-then-smaller-mileage"
+      },
+      "smallerMileageWins": true
+    },
+    "neverEntersRailway": true
+  },
+  "viewpoints": {
+    "jumps": [
+      {
+        "viewIndex": 0,
+        "expectedM": 0,
+        "actualM": 0,
+        "expectedBearing": 174,
+        "actualBearing": 174,
+        "mMatches": true,
+        "bearingMatches": true,
+        "pose": {
+          "x": -6.034,
+          "y": 21.817,
+          "z": -98.764
+        }
+      },
+      {
+        "viewIndex": 1,
+        "expectedM": 28.880879,
+        "actualM": 28.880879,
+        "expectedBearing": 171,
+        "actualBearing": 171,
+        "mMatches": true,
+        "bearingMatches": true,
+        "pose": {
+          "x": -4.321,
+          "y": 19.133,
+          "z": -69.934
+        }
+      },
+      {
+        "viewIndex": 2,
+        "expectedM": 52.945419,
+        "actualM": 52.945419,
+        "expectedBearing": 175,
+        "actualBearing": 175,
+        "mMatches": true,
+        "bearingMatches": true,
+        "pose": {
+          "x": -0.982,
+          "y": 16.65,
+          "z": -46.102
+        }
+      },
+      {
+        "viewIndex": 3,
+        "expectedM": 82.347894,
+        "actualM": 82.347894,
+        "expectedBearing": 185,
+        "actualBearing": 185,
+        "mMatches": true,
+        "bearingMatches": true,
+        "pose": {
+          "x": 1.612,
+          "y": 13.468,
+          "z": -16.814
+        }
+      },
+      {
+        "viewIndex": 4,
+        "expectedM": 92.546129,
+        "actualM": 92.546129,
+        "expectedBearing": 184,
+        "actualBearing": 184,
+        "mMatches": true,
+        "bearingMatches": true,
+        "pose": {
+          "x": 0.604,
+          "y": 12.373,
+          "z": -6.666
+        }
+      }
+    ],
+    "allConsistent": true,
+    "betweenAfterJump": {
+      "m": 30.9809,
+      "view1M": 28.880879,
+      "view2M": 52.945419,
+      "strictlyBetween": true
+    },
+    "boundaryStates": {
+      "indexAtStart": 0,
+      "indexAtEnd": 4,
+      "prevDisabledAtStart": true,
+      "nextDisabledAtStart": false,
+      "prevDisabledAtEnd": false,
+      "nextDisabledAtEnd": true
+    }
+  },
+  "minimapSync": {
+    "sameRouteObject": true,
+    "initialPosition": {
+      "m": 0,
+      "bearing": 174,
+      "pitch": 0,
+      "routeLength": 92.546129,
+      "viewIndex": 0
+    },
+    "remainingFormula": "remaining = route.length - m",
+    "headingIndicatorOnlyChangesWithBearing": true,
+    "collapseReopenKeepsState": "app.js 收起仅隐藏 #map-body，不修改 app.street；展开时重绘同一状态",
+    "browserRecordingStatus": "pending-browser-environment"
+  },
+  "keyboard": {
+    "bindings": {
+      "forward": [
+        "KeyW",
+        "ArrowUp"
+      ],
+      "backward": [
+        "KeyS",
+        "ArrowDown"
+      ],
+      "turnLeft": [
+        "KeyA",
+        "ArrowLeft"
+      ],
+      "turnRight": [
+        "KeyD",
+        "ArrowRight"
+      ],
+      "lookUp": [
+        "KeyQ"
+      ],
+      "lookDown": [
+        "KeyE"
+      ],
+      "recenter": [
+        "KeyR"
+      ],
+      "toggleMode": [
+        "KeyB"
+      ],
+      "help": [
+        "KeyH"
+      ],
+      "sources": [
+        "KeyO"
+      ],
+      "exit": [
+        "Escape"
+      ]
+    },
+    "sliderStepMetres": 0.1,
+    "sliderMax": 92.546129,
+    "arrowKeysOnSliderNotCamera": "app.js 的 handleKeyDown 对 INPUT 上的 Arrow/Home/End/Page 键直接返回，交给 range 原生调整里程",
+    "helpIncludesAllActions": {
+      "recenter": true,
+      "viewpoints": true,
+      "exit": true,
+      "helpAndSources": true,
+      "mode": true
+    }
+  }
+}

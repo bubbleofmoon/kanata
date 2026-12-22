@@ -1,0 +1,750 @@
+{
+  "ticket": "K9b",
+  "status": "automated-rule-and-model-checks-passed-browser-closeup-screenshots-and-manual-review-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.100Z",
+  "testSegment": {
+    "mRange": [
+      53,
+      63
+    ],
+    "sampleMileage": 58,
+    "routePoint": {
+      "x": -0.536,
+      "z": -41.067
+    },
+    "facadeRules": {
+      "id": "facade-v1",
+      "floorHeight": 2.9,
+      "windowWidth": 1.25,
+      "windowHeight": 1.15,
+      "eaveOverhang": 0.35,
+      "insetDepth": 0.12
+    },
+    "nearEntities": [
+      {
+        "id": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "type": "building",
+        "subtype": null,
+        "source": "source-layer",
+        "rule": "facade-v1",
+        "slots": {
+          "wall": "summerWallWarm",
+          "roof": "summerRoofTileBrown",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainCream",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        },
+        "position": {
+          "x": 17.7975,
+          "z": -49.2741
+        }
+      },
+      {
+        "id": "building:bldg_1a1add04-5b76-4865-9152-59df9a8da13e",
+        "type": "building",
+        "subtype": null,
+        "source": "source-layer",
+        "rule": "facade-v1",
+        "slots": {
+          "wall": "summerWallBlueGray",
+          "roof": "summerRoofTileBrown",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainWarm",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        },
+        "position": {
+          "x": 12.8307,
+          "z": -61.3758
+        }
+      },
+      {
+        "id": "building:bldg_250e4ead-d9f5-4bdf-8d3b-dd21e2925f3e",
+        "type": "building",
+        "subtype": null,
+        "source": "source-layer",
+        "rule": "facade-v1",
+        "slots": {
+          "wall": "summerWallWarm",
+          "roof": "summerRoofSlate",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainBlue",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        },
+        "position": {
+          "x": 28.8994,
+          "z": -63.6378
+        }
+      },
+      {
+        "id": "building:bldg_683b292e-7413-4279-a68f-e8c2e4555b58",
+        "type": "building",
+        "subtype": null,
+        "source": "source-layer",
+        "rule": "facade-v1",
+        "slots": {
+          "wall": "summerWallBlueGray",
+          "roof": "summerRoofTileBrown",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainWarm",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        },
+        "position": {
+          "x": 29.1506,
+          "z": -41.776
+        }
+      },
+      {
+        "id": "building:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+        "type": "building",
+        "subtype": null,
+        "source": "source-layer",
+        "rule": "facade-v1",
+        "slots": {
+          "wall": "summerWallBlueGray",
+          "roof": "summerRoofGreen",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainCream",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        },
+        "position": {
+          "x": 37.539,
+          "z": -55.4715
+        }
+      },
+      {
+        "id": "building:bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "type": "building",
+        "subtype": null,
+        "source": "source-layer",
+        "rule": "facade-v1",
+        "slots": {
+          "wall": "summerWallSage",
+          "roof": "summerRoofSlate",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainCream",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        },
+        "position": {
+          "x": 17.3584,
+          "z": -9.1258
+        }
+      },
+      {
+        "id": "wall:east:03",
+        "type": "wall",
+        "subtype": null,
+        "source": "art-rule",
+        "rule": "retaining-wall-v1",
+        "slots": {
+          "body": "summerConcreteWall",
+          "cap": "summerConcreteDark"
+        },
+        "position": {
+          "mRange": [
+            59,
+            73
+          ]
+        }
+      },
+      {
+        "id": "wall:west:03",
+        "type": "wall",
+        "subtype": null,
+        "source": "art-rule",
+        "rule": "retaining-wall-v1",
+        "slots": {
+          "body": "summerConcreteWall",
+          "cap": "summerConcreteDark"
+        },
+        "position": {
+          "mRange": [
+            61,
+            75
+          ]
+        }
+      },
+      {
+        "id": "veg:hydrangea:13",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaWhite",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -6.3695,
+          "y": 16.72,
+          "z": -56.7026,
+          "m": 41.7
+        }
+      },
+      {
+        "id": "veg:hydrangea:14",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaWhite",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 1.4788,
+          "y": 15.9584,
+          "z": -54.672,
+          "m": 44.8
+        }
+      },
+      {
+        "id": "veg:hydrangea:15",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaWhite",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -5.374,
+          "y": 15.9213,
+          "z": -50.5815,
+          "m": 47.9
+        }
+      },
+      {
+        "id": "veg:hydrangea:16",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaWhite",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 2.5407,
+          "y": 15.2636,
+          "z": -48.5603,
+          "m": 51
+        }
+      },
+      {
+        "id": "veg:hydrangea:17",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPurple",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -3.8781,
+          "y": 14.3341,
+          "z": -38.4624,
+          "m": 60.3
+        }
+      },
+      {
+        "id": "veg:hydrangea:18",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaBlue",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 3.7445,
+          "y": 13.8025,
+          "z": -36.0253,
+          "m": 63.4
+        }
+      },
+      {
+        "id": "veg:hydrangea:19",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPink",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -3.4729,
+          "y": 13.491,
+          "z": -32.274,
+          "m": 66.5
+        }
+      },
+      {
+        "id": "veg:hydrangea:20",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPink",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 4.1195,
+          "y": 13.1133,
+          "z": -29.8342,
+          "m": 69.6
+        }
+      },
+      {
+        "id": "veg:hydrangea:21",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaBlue",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -3.0308,
+          "y": 12.8604,
+          "z": -26.0889,
+          "m": 72.7
+        }
+      },
+      {
+        "id": "veg:hydrangea:27",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPurple",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 2.9109,
+          "y": 14.6448,
+          "z": -43.1796,
+          "m": 56.2
+        }
+      },
+      {
+        "id": "veg:hydrangea:28",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPink",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 3.2353,
+          "y": 14.3197,
+          "z": -40.1966,
+          "m": 59.2
+        }
+      },
+      {
+        "id": "veg:hydrangea:29",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaWhite",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 3.3298,
+          "y": 13.9996,
+          "z": -37.9964,
+          "m": 61.4
+        }
+      },
+      {
+        "id": "veg:hydrangea:30",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPurple",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -4.4397,
+          "y": 15.1022,
+          "z": -44.3357,
+          "m": 54.4
+        }
+      },
+      {
+        "id": "veg:hydrangea:31",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaPink",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": -3.8092,
+          "y": 14.1011,
+          "z": -36.7618,
+          "m": 62
+        }
+      },
+      {
+        "id": "veg:hydrangea:pot-01",
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "source": "art-rule",
+        "rule": "hydrangea-v1",
+        "slots": {
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep",
+          "flower": "summerHydrangeaBlue",
+          "pot": "summerPot"
+        },
+        "position": {
+          "x": 2.8474,
+          "y": 14.4969,
+          "z": -41.9693,
+          "m": 57.4
+        }
+      },
+      {
+        "id": "veg:tree:04",
+        "type": "vegetation",
+        "subtype": "tree",
+        "source": "art-rule",
+        "rule": "street-tree-v1",
+        "slots": {
+          "trunk": "summerTrunk",
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep"
+        },
+        "position": {
+          "x": 3.8198,
+          "y": 14.7418,
+          "z": -43.6617,
+          "m": 55.8
+        }
+      },
+      {
+        "id": "veg:tree:05",
+        "type": "vegetation",
+        "subtype": "tree",
+        "source": "art-rule",
+        "rule": "street-tree-v1",
+        "slots": {
+          "trunk": "summerTrunk",
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep"
+        },
+        "position": {
+          "x": -5.4777,
+          "y": 14.485,
+          "z": -36.1121,
+          "m": 62.5
+        }
+      },
+      {
+        "id": "veg:tree:06",
+        "type": "vegetation",
+        "subtype": "tree",
+        "source": "art-rule",
+        "rule": "street-tree-v1",
+        "slots": {
+          "trunk": "summerTrunk",
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep"
+        },
+        "position": {
+          "x": 5.4274,
+          "y": 12.9221,
+          "z": -25.5328,
+          "m": 74
+        }
+      },
+      {
+        "id": "veg:tree:08",
+        "type": "vegetation",
+        "subtype": "tree",
+        "source": "art-rule",
+        "rule": "street-tree-v1",
+        "slots": {
+          "trunk": "summerTrunk",
+          "leaf": "summerLeafGreen",
+          "leafDeep": "summerLeafDeep"
+        },
+        "position": {
+          "x": -7.3616,
+          "y": 17.438,
+          "z": -53.2313,
+          "m": 45
+        }
+      },
+      {
+        "id": "prop:vending:01",
+        "type": "prop",
+        "subtype": "vending-machine",
+        "source": "art-interpretation",
+        "rule": "roadside-props-v1",
+        "slots": {
+          "body": "summerVendingRed",
+          "recess": "summerVendingDark",
+          "lightbox": "summerVendingLight",
+          "productA": "summerVendingProductA",
+          "productB": "summerVendingProductB",
+          "productC": "summerVendingProductC"
+        },
+        "position": {
+          "x": 2.6713,
+          "y": 14.4601,
+          "z": -41.3514,
+          "m": 58
+        }
+      },
+      {
+        "id": "prop:bicycle:01",
+        "type": "prop",
+        "subtype": "bicycle",
+        "source": "art-interpretation",
+        "rule": "roadside-props-v1",
+        "slots": {
+          "frame": "summerBikeFrame",
+          "tire": "summerBikeTire"
+        },
+        "position": {
+          "x": 2.8545,
+          "y": 14.2728,
+          "z": -39.9621,
+          "m": 59.4
+        }
+      },
+      {
+        "id": "prop:sign:01",
+        "type": "prop",
+        "subtype": "street-sign",
+        "source": "art-interpretation",
+        "rule": "roadside-props-v1",
+        "slots": {
+          "post": "summerPoleGray",
+          "board": "summerSignWhite",
+          "accent": "summerSignBlue"
+        },
+        "position": {
+          "x": 2.6209,
+          "y": 14.6761,
+          "z": -43.0536,
+          "m": 56.3
+        }
+      },
+      {
+        "id": "prop:pole:04",
+        "type": "utility-pole",
+        "subtype": null,
+        "source": "art-rule",
+        "rule": "utility-poles-v1",
+        "slots": {
+          "pole": "summerPoleGray",
+          "arm": "summerPoleGray",
+          "wire": "summerWireDark"
+        },
+        "position": {
+          "x": 2.7125,
+          "y": 14.2923,
+          "z": -42.3589,
+          "m": 57
+        }
+      },
+      {
+        "id": "prop:pole:05",
+        "type": "utility-pole",
+        "subtype": null,
+        "source": "art-rule",
+        "rule": "utility-poles-v1",
+        "slots": {
+          "pole": "summerPoleGray",
+          "arm": "summerPoleGray",
+          "wire": "summerWireDark"
+        },
+        "position": {
+          "x": -2.3736,
+          "y": 12.2697,
+          "z": -23.8381,
+          "m": 75
+        }
+      }
+    ],
+    "windowCountScene": 586,
+    "hydrangeaCountScene": 32,
+    "treeCountScene": 8,
+    "note": "窗框、窗帘、屋檐、墙脚排水沟与花丛均为固定几何；58 米回望可见售货机、自行车与盆栽绣球。"
+  },
+  "vegetationMetrics": {
+    "production": {
+      "count": 32,
+      "overlapPairsMinSpacing115": [],
+      "overlapsCount": 0,
+      "roadIntrusionsCount": 0,
+      "roadIntrusionsSample": [],
+      "minimumInnerExtentFromRouteMetres": 2.784,
+      "minimumInnerExtentEntity": "veg:hydrangea:pot-01",
+      "within20mOf58m": 17
+    },
+    "failureInstance": {
+      "count": 96,
+      "overlapPairsMinSpacing115": [
+        {
+          "a": "veg:hydrangea:91",
+          "b": "veg:hydrangea:pot-02",
+          "distanceMetres": 0.689
+        },
+        {
+          "a": "veg:hydrangea:pot-01",
+          "b": "veg:hydrangea:pot-02",
+          "distanceMetres": 1.15
+        }
+      ],
+      "overlapsCount": 2,
+      "roadIntrusionsCount": 89,
+      "roadIntrusionsSample": [
+        {
+          "id": "veg:hydrangea:01",
+          "distanceToCenterline": 2.05,
+          "radius": 0.5687,
+          "innerExtent": 1.482,
+          "roadHalf": 2.7
+        },
+        {
+          "id": "veg:hydrangea:02",
+          "distanceToCenterline": 2.165,
+          "radius": 0.5726,
+          "innerExtent": 1.593,
+          "roadHalf": 2.7
+        },
+        {
+          "id": "veg:hydrangea:03",
+          "distanceToCenterline": 2.116,
+          "radius": 0.6692,
+          "innerExtent": 1.447,
+          "roadHalf": 2.7
+        },
+        {
+          "id": "veg:hydrangea:04",
+          "distanceToCenterline": 2.139,
+          "radius": 0.7439,
+          "innerExtent": 1.395,
+          "roadHalf": 2.7
+        },
+        {
+          "id": "veg:hydrangea:05",
+          "distanceToCenterline": 2.149,
+          "radius": 0.6827,
+          "innerExtent": 1.467,
+          "roadHalf": 2.7
+        },
+        {
+          "id": "veg:hydrangea:06",
+          "distanceToCenterline": 2.137,
+          "radius": 0.7088,
+          "innerExtent": 1.428,
+          "roadHalf": 2.7
+        }
+      ],
+      "minimumInnerExtentFromRouteMetres": 1.293,
+      "minimumInnerExtentEntity": "veg:hydrangea:69",
+      "within20mOf58m": 45
+    },
+    "failureInstanceFile": "k9b-rule-failure-before.json"
+  },
+  "deterministicRegeneration": {
+    "twoRunsEqual": true,
+    "canonicalSha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899"
+  },
+  "ruleChangeWithOverrideRetention": {
+    "changedRules": {
+      "facade.eaveOverhang": 0.52,
+      "vegetation.stepMetres": 4.1
+    },
+    "overrideStillApplied": [
+      {
+        "target": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "slot": "wall",
+        "material": "summerWallWarm",
+        "previousMaterial": "summerWallCream",
+        "note": "58 米试段可见住宅改为暖米色外墙的人工校正样例，保留稳定 ID 与默认规则结果。",
+        "author": "kanata-production-ds",
+        "date": "2026-12-22",
+        "applied": true
+      }
+    ],
+    "targetWallStillOverridden": true,
+    "sourceGeometryUnchanged": true
+  },
+  "wireShadowContinuity": {
+    "wireShadowVertexCount": 600,
+    "wireShadowQuadCount": 100,
+    "billboardSprites": 0,
+    "note": "架空线使用连续管几何，并沿地面生成连续线影带；无相机朝向 Sprite。"
+  },
+  "manualReview": {
+    "status": "pending-human-review",
+    "note": "本次无人工美术评审结论；浏览器近景与四机位白模/夏日成对图受当前执行环境限制待补，不记为通过。"
+  }
+}

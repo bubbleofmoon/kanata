@@ -1,0 +1,104 @@
+{
+  "note": "刻意保留的失败规则实例：步距过密、取消最小间距、花丛侵入主路。仅用于说明修复规则与邻近视角影响，不进入交付包。",
+  "failureRules": {
+    "vegetation": {
+      "stepMetres": 0.9,
+      "minSpacingMetres": 0,
+      "roadClearanceMetres": 2.05,
+      "offsetJitter": 0.15
+    }
+  },
+  "failureMetrics": {
+    "count": 96,
+    "overlapPairsMinSpacing115": [
+      {
+        "a": "veg:hydrangea:91",
+        "b": "veg:hydrangea:pot-02",
+        "distanceMetres": 0.689
+      },
+      {
+        "a": "veg:hydrangea:pot-01",
+        "b": "veg:hydrangea:pot-02",
+        "distanceMetres": 1.15
+      }
+    ],
+    "overlapsCount": 2,
+    "roadIntrusionsCount": 89,
+    "roadIntrusionsSample": [
+      {
+        "id": "veg:hydrangea:01",
+        "distanceToCenterline": 2.05,
+        "radius": 0.5687,
+        "innerExtent": 1.482,
+        "roadHalf": 2.7
+      },
+      {
+        "id": "veg:hydrangea:02",
+        "distanceToCenterline": 2.165,
+        "radius": 0.5726,
+        "innerExtent": 1.593,
+        "roadHalf": 2.7
+      },
+      {
+        "id": "veg:hydrangea:03",
+        "distanceToCenterline": 2.116,
+        "radius": 0.6692,
+        "innerExtent": 1.447,
+        "roadHalf": 2.7
+      },
+      {
+        "id": "veg:hydrangea:04",
+        "distanceToCenterline": 2.139,
+        "radius": 0.7439,
+        "innerExtent": 1.395,
+        "roadHalf": 2.7
+      },
+      {
+        "id": "veg:hydrangea:05",
+        "distanceToCenterline": 2.149,
+        "radius": 0.6827,
+        "innerExtent": 1.467,
+        "roadHalf": 2.7
+      },
+      {
+        "id": "veg:hydrangea:06",
+        "distanceToCenterline": 2.137,
+        "radius": 0.7088,
+        "innerExtent": 1.428,
+        "roadHalf": 2.7
+      }
+    ],
+    "minimumInnerExtentFromRouteMetres": 1.293,
+    "minimumInnerExtentEntity": "veg:hydrangea:69",
+    "within20mOf58m": 45
+  },
+  "productionMetrics": {
+    "count": 32,
+    "overlapPairsMinSpacing115": [],
+    "overlapsCount": 0,
+    "roadIntrusionsCount": 0,
+    "roadIntrusionsSample": [],
+    "minimumInnerExtentFromRouteMetres": 2.784,
+    "minimumInnerExtentEntity": "veg:hydrangea:pot-01",
+    "within20mOf58m": 17
+  },
+  "ruleChange": {
+    "changed": [
+      "vegetation.stepMetres 3.1→0.9",
+      "vegetation.minSpacingMetres 1.15→0",
+      "vegetation.roadClearanceMetres 3.55→2.05",
+      "vegetation.offsetJitter 0.35→0.15"
+    ],
+    "fixed": [
+      "恢复步距 3.1 m",
+      "恢复最小间距 1.15 m",
+      "恢复道路净距 3.55 m 与偏移抖动 0.35 m",
+      "试段 56–62 m 指定花丛仍在最小间距检查下加入"
+    ],
+    "adjacentViewpointImpact": {
+      "hydrangeaCountAt58mWithin20mBefore": 45,
+      "hydrangeaCountAt58mWithin20mAfter": 17,
+      "note": "失败规则使 58 米试段花丛数量与重叠增加，修复后恢复稀疏层次并保留墙脚、门窗与回望遮挡。"
+    }
+  }
+}

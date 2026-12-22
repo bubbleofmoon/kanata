@@ -1,0 +1,103 @@
+{
+  "tool": "rollback-preview",
+  "note": "仅本地独立预览与恢复演练；未发布、未改动线上 Pages 或仓库设置。",
+  "generatedAtUtc": "2026-12-22T12:34:56.839Z",
+  "previewRoot": "production\\.scratch\\preview-rollback",
+  "identities": {
+    "experimentVersion": {
+      "label": "独立实验样片本地基线（examples/baselines/Kanata-Kamakura.html）",
+      "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35",
+      "bytes": 4444612
+    },
+    "documentedOnlineLastAvailable": {
+      "label": "docs/demo-validation.md 记录的线上 Pages 制品（3cc1b7b）",
+      "sha256": "c4988a06747f058a0f6db7ae8121602fe12109e41a7e7acd1ff1716bfc63f1ff",
+      "note": "仅文档记录；本次不访问线上、不下载或替换线上制品。"
+    },
+    "candidate": {
+      "label": "本次正式候选制品",
+      "sha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+      "bytes": 5048516
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "action": "打开 /kanata/ 预览候选版",
+      "status": 200,
+      "sha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+      "matchesCandidate": true,
+      "bytesMatch": true
+    },
+    {
+      "step": 2,
+      "action": "独立预览切换到上一可用版并重新请求 /kanata/",
+      "status": 200,
+      "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35",
+      "matchesPreviousAvailable": true,
+      "bytesMatch": true,
+      "html": {
+        "title": "彼方 · 镰仓日坂 | 海へ続く道",
+        "hasCanvas": true,
+        "hasScriptSrc": false,
+        "hasStylesheetLink": false,
+        "hasRootRelativeAsset": false,
+        "hasInlineScript": true
+      }
+    },
+    {
+      "step": 3,
+      "action": "独立预览恢复候选版并重新请求 /kanata/",
+      "status": 200,
+      "sha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+      "matchesCandidate": true,
+      "html": {
+        "title": "彼方 · 镰仓日坂",
+        "hasCanvas": true,
+        "hasScriptSrc": false,
+        "hasStylesheetLink": false,
+        "hasRootRelativeAsset": false,
+        "hasInlineScript": true
+      }
+    },
+    {
+      "step": 4,
+      "action": "直接请求 /kanata-prev/ 对照版本",
+      "status": 200,
+      "sha256": "51f92b2a0353aeaa37ca6d9880cdef50b47dfc8a263dd07ecd93a1268c984a35",
+      "matchesPreviousAvailable": true
+    }
+  ],
+  "localSubpathChecks": {
+    "subpath": "/kanata/",
+    "candidateStatus": 200,
+    "candidateSha256Matches": true,
+    "candidateHtml": {
+      "title": "彼方 · 镰仓日坂",
+      "hasCanvas": true,
+      "hasScriptSrc": false,
+      "hasStylesheetLink": false,
+      "hasRootRelativeAsset": false,
+      "hasInlineScript": true
+    },
+    "previousHtml": {
+      "title": "彼方 · 镰仓日坂 | 海へ続く道",
+      "hasCanvas": true,
+      "hasScriptSrc": false,
+      "hasStylesheetLink": false,
+      "hasRootRelativeAsset": false,
+      "hasInlineScript": true
+    },
+    "candidateNoRootRelativeAssetRefs": true,
+    "candidateNoExternalScriptOrStylesheet": true,
+    "candidateSingleFile": true,
+    "note": "候选版为单文件 HTML，全部脚本、模型、地球底图与许可文本内嵌；/kanata/ 子路径下无需根路径资源。"
+  },
+  "browserFlowStatus": "pending-browser-environment",
+  "previewServer": {
+    "host": "127.0.0.1",
+    "port": 55605,
+    "ephemeral": true
+  },
+  "ok": true
+}

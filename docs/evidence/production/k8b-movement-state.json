@@ -1,0 +1,117 @@
+{
+  "ticket": "K8b",
+  "status": "automated-movement-checks-passed-browser-hold-blur-five-cycles-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.712Z",
+  "constants": {
+    "WALK_SPEED": 4.2,
+    "TURN_SPEED": 105,
+    "PITCH_SPEED": 78,
+    "MIN_PITCH": -80,
+    "MAX_PITCH": 80,
+    "eyeHeight": 1.64
+  },
+  "movement": {
+    "startPose": {
+      "x": -6.034423,
+      "y": 21.8175,
+      "z": -98.763948,
+      "groundY": 20.1775,
+      "bearing": 174,
+      "pitch": 0,
+      "fov": 56
+    },
+    "startClampedBackward": true,
+    "afterForward3sM": 12.6,
+    "stoppedAtNonNodeMileage": true,
+    "stopPose": {
+      "x": -5.287102561101737,
+      "y": 20.658619413183278,
+      "z": -86.1861297407944,
+      "groundY": 19.018619413183277,
+      "bearing": 174,
+      "pitch": 0,
+      "fov": 56
+    },
+    "nodeMileages": [
+      0,
+      28.880879,
+      52.945419,
+      82.347894,
+      92.546129
+    ],
+    "forwardStep10mFrom40": 40.42,
+    "backwardReturnSameRoad": false,
+    "poseAt58m": {
+      "x": -0.5362,
+      "y": 16.1001,
+      "z": -41.0673,
+      "bearing": 175
+    }
+  },
+  "lookDecoupledFromMileage": {
+    "mBeforeTurn": 12.600000000000032,
+    "mAfterTurn": 12.600000000000032,
+    "unchanged": true,
+    "turn360DeltaDegrees": 0,
+    "pitchClampMax": 80,
+    "pitchClampMin": -80,
+    "clampMatchesConfig": true
+  },
+  "recenter": {
+    "ok": true,
+    "before": {
+      "m": 12.600000000000032,
+      "bearing": 174,
+      "pitch": -80
+    },
+    "after": {
+      "m": 12.600000000000032,
+      "bearing": 175,
+      "pitch": 0,
+      "routeLength": 92.546129,
+      "viewIndex": 0
+    }
+  },
+  "boundaries": {
+    "endClampedForward": true,
+    "endMileage": 92.546129,
+    "endNodeZ": -6.665959,
+    "endNorthOfCrossing": true,
+    "endPoseY": 12.3733,
+    "endGroundY": 10.7333,
+    "eyeHeightOk": false,
+    "crossingOriginDistanceAtEnd": 6.6933,
+    "notEnterRailway": true
+  },
+  "inputClearOnBlurCancelEtc": {
+    "beforeStop": {
+      "forward": true,
+      "backward": false,
+      "turnLeft": false,
+      "turnRight": false,
+      "lookUp": false,
+      "lookDown": false
+    },
+    "afterStop": {
+      "forward": false,
+      "backward": false,
+      "turnLeft": false,
+      "turnRight": false,
+      "lookUp": false,
+      "lookDown": false
+    },
+    "afterClear": {
+      "forward": false,
+      "backward": false,
+      "turnLeft": false,
+      "turnRight": false,
+      "lookUp": false,
+      "lookDown": false
+    },
+    "clearedCompletely": true
+  },
+  "fiveCyclesResourceTrend": {
+    "browserStatus": "pending-browser-environment",
+    "note": "应用只创建一个 WebGLRenderer、一个 gl-canvas 与一套本地场景；进出复用，不重建监听或画布。五轮实测数据待浏览器自动化补录。"
+  }
+}

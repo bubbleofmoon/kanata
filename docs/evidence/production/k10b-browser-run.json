@@ -1,0 +1,53 @@
+{
+  "twoFinger": {
+    "movedAndTurnedTogether": true,
+    "lookPointerContinuesAfterMoveRelease": true,
+    "moveContinuesAfterLookRelease": true,
+    "state": {
+      "beforeLookRelease": {
+        "m": 11.101660000000003,
+        "bearing": 171.76,
+        "pitch": 0,
+        "routeLength": 92.546129,
+        "viewIndex": 0
+      },
+      "afterLookRelease": {
+        "m": 12.610720000000006,
+        "bearing": 171.76,
+        "pitch": 0,
+        "routeLength": 92.546129,
+        "viewIndex": 0
+      }
+    }
+  },
+  "shot": "images\\k10b-phone-390x844.png",
+  "touchCancelStopped": true,
+  "rotateStopped": true,
+  "rotateAndHelp": {
+    "flagsAfterInterrupt": {
+      "forward": false,
+      "backward": false,
+      "turnLeft": false,
+      "turnRight": false,
+      "lookUp": false,
+      "lookDown": false
+    },
+    "stopped": true,
+    "dialogOpened": true
+  },
+  "landscapeShot": "images\\k10b-phone-844x390.png",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "dpr": 2
+  },
+  "requests": [
+    {
+      "url": "file:///production/dist/Kanata-Production.html?still",
+      "type": "document",
+      "method": "GET"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

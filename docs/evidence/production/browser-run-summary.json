@@ -1,0 +1,16 @@
+{
+  "startedAtUtc": "2026-12-22T12:46:33.102Z",
+  "browserMode": "launch",
+  "browserVersion": "159.0.8154.110",
+  "finishedAtUtc": "2026-12-22T12:48:51.256Z",
+  "htmlSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+  "evidenceKeys": [
+    "htmlSha256",
+    "k7b_k7c_k9",
+    "k8a",
+    "k8b",
+    "k10a_keyboard",
+    "k10b_touch",
+    "k11_k12a"
+  ]
+}

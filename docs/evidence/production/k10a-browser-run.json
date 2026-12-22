@@ -1,0 +1,90 @@
+{
+  "minimap": {
+    "jumps": [
+      {
+        "idx": 0,
+        "m": 0,
+        "bearing": 174,
+        "readout": "里程 0.0 m / 92.5 m"
+      },
+      {
+        "idx": 1,
+        "m": 28.880879,
+        "bearing": 171,
+        "readout": "里程 28.9 m / 92.5 m"
+      },
+      {
+        "idx": 2,
+        "m": 52.945419,
+        "bearing": 175,
+        "readout": "里程 52.9 m / 92.5 m"
+      },
+      {
+        "idx": 3,
+        "m": 82.347894,
+        "bearing": 185,
+        "readout": "里程 82.3 m / 92.5 m"
+      },
+      {
+        "idx": 4,
+        "m": 92.546129,
+        "bearing": 184,
+        "readout": "里程 92.5 m / 92.5 m"
+      }
+    ],
+    "prevDisabledAtFirst": true,
+    "nextDisabledAtLast": true,
+    "mapClickM": 47.900414692050234,
+    "mapShot": "images\\k10a-map-sync.png",
+    "collapsed": true,
+    "reopenedM": 47.900414692050234,
+    "preservesPosition": true,
+    "sliderArrowMovedMileage": true,
+    "sliderArrowDidNotTurnCamera": true,
+    "focusOutline": {
+      "outlineStyle": "solid",
+      "outlineWidth": "3px"
+    }
+  },
+  "keyboard": {
+    "helpOpen": true,
+    "helpShot": "images\\k10b-help-dialog.png",
+    "helpClosed": true,
+    "sourcesOpen": true,
+    "sourcesShot": "images\\k10b-sources-dialog.png",
+    "sourcesHasAttribution": [
+      [
+        "OpenStreetMap",
+        true
+      ],
+      [
+        "PLATEAU",
+        true
+      ],
+      [
+        "神奈川県",
+        true
+      ],
+      [
+        "艺术演绎",
+        true
+      ],
+      [
+        "PolyForm",
+        true
+      ]
+    ],
+    "sourcesClosed": true,
+    "focusAfterClose": "gl-canvas",
+    "keyboardStillMovesAfterClose": true
+  },
+  "requests": [
+    {
+      "url": "file:///production/dist/Kanata-Production.html?still",
+      "type": "document",
+      "method": "GET"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

@@ -1,0 +1,125 @@
+{
+  "lowQuality": {
+    "high": {
+      "mode": "summer",
+      "quality": "high",
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      },
+      "shadows": true,
+      "shot": "images\\k11a-high-quality.png"
+    },
+    "low": {
+      "mode": "summer",
+      "quality": "low",
+      "drawingBuffer": {
+        "width": 1080,
+        "height": 675
+      },
+      "shadows": false,
+      "shot": "images\\k11a-low-quality.png"
+    },
+    "lowControlsWork": true,
+    "lowRecenter": true,
+    "exitWorks": true
+  },
+  "fiveCycles": {
+    "cycles": [
+      {
+        "cycle": 1,
+        "canvasCount": 2,
+        "glCanvasCount": 1,
+        "geometries": 100,
+        "textures": 2,
+        "flagsStopped": true
+      },
+      {
+        "cycle": 2,
+        "canvasCount": 2,
+        "glCanvasCount": 1,
+        "geometries": 100,
+        "textures": 2,
+        "flagsStopped": true
+      },
+      {
+        "cycle": 3,
+        "canvasCount": 2,
+        "glCanvasCount": 1,
+        "geometries": 100,
+        "textures": 2,
+        "flagsStopped": true
+      },
+      {
+        "cycle": 4,
+        "canvasCount": 2,
+        "glCanvasCount": 1,
+        "geometries": 100,
+        "textures": 2,
+        "flagsStopped": true
+      },
+      {
+        "cycle": 5,
+        "canvasCount": 2,
+        "glCanvasCount": 1,
+        "geometries": 100,
+        "textures": 2,
+        "flagsStopped": true
+      }
+    ],
+    "stable": true
+  },
+  "requests": [
+    {
+      "url": "file:///production/dist/Kanata-Production.html",
+      "type": "document",
+      "method": "GET"
+    }
+  ],
+  "externalRequests": [],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "realPhoneStatus": "not-tested-no-physical-device",
+  "manualReviewStatus": "pending-human-visual-review",
+  "fiveCyclesFiveEnter": true,
+  "offlineFlow": {
+    "offlineContext": true,
+    "finalAppState": "globe",
+    "movedToMid": 5.0631,
+    "viewpointAfterJump": 52.945419,
+    "modeToggled": "white",
+    "shot": "images\\k12a-offline-flow.png",
+    "requests": [
+      {
+        "url": "file:///production/dist/Kanata-Production.html?still&t=10.2",
+        "type": "document",
+        "method": "GET"
+      }
+    ],
+    "externalRequests": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "localSubpathBrowser": {
+    "url": "/kanata/",
+    "appEnteredStreet": true,
+    "candidateSameAsOffline": true,
+    "offlineSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "responseSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "shot": "images\\k12b-local-subpath-flow.png",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "published": false
+  },
+  "noWebGl2": {
+    "status": "run",
+    "overlayVisible": true,
+    "title": "无法使用 WebGL 2",
+    "message": "当前浏览器或图形环境无法创建 WebGL 2 上下文。请开启浏览器硬件加速、更新显卡驱动，或改用最新版 Chrome / Edge / Firefox 后重试。",
+    "retryVisible": true,
+    "shot": "images\\k11a-no-webgl2.png",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "noRepeatedErrorLoop": true
+  }
+}

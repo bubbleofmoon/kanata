@@ -1,0 +1,421 @@
+{
+  "ticket": "K7c",
+  "status": "automated-data-checks-passed-browser-offline-pending",
+  "generatedAtUtc": "2026-12-22T12:49:03.467Z",
+  "device": {
+    "node": "v26.8.1",
+    "npm": "npm/11.19.0 node/v26.8.1 win32 x64 workspaces/false",
+    "os": "win32 node x64",
+    "platform": "win32"
+  },
+  "dependencyLock": {
+    "packageJsonSha256": "69ed393a95227bc41bee055509dd521ee0cedad816bef595f925f2042e68f17c",
+    "packageLockSha256": "ec4ae2aedfb3f7f7235d67dea246e21c47bc8f0ddb99a9f412ce09ea2c6d5822",
+    "threeVersion": "0.180.0",
+    "esbuildVersion": "0.28.2",
+    "playwrightVersion": "1.66.1",
+    "node": "v26.8.1",
+    "installCommand": "npm ci --offline --no-audit --no-fund --ignore-scripts",
+    "buildEntry": "node tools/build.mjs"
+  },
+  "inputManifest": {
+    "manifestSha256": "47ddabf3b9f6aa13797dd4311d9c334b85107a713eabca0241aa7fb78d019b65",
+    "hashChecks": [
+      {
+        "id": "osm-route-snapshot",
+        "file": "snapshot/kamakura.json",
+        "status": "match",
+        "expected": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193",
+        "actual": "6a2a5f1d406dcd4a27b259d6d8c0a95a539c1b1dbecfb334ebba8f5b8165a193"
+      },
+      {
+        "id": "plateau-buildings-snapshot",
+        "file": "snapshot/plateau.json",
+        "status": "match",
+        "expected": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0",
+        "actual": "91bbe32faf5d790055e77e79f57ad74341798d1da8624302a09c3c09a36424b0"
+      },
+      {
+        "id": "kanagawa-terrain-snapshot",
+        "file": "snapshot/terrain.json",
+        "status": "match",
+        "expected": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3",
+        "actual": "69ec5886f061d29e0d555863c87142eef28c6fb4cacc34ec94fd90589a9970a3"
+      },
+      {
+        "id": "earth-texture",
+        "file": "assets/earth.webp",
+        "status": "match",
+        "expected": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+        "actual": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec"
+      }
+    ]
+  },
+  "reproducibility": {
+    "rebuild1Sha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899",
+    "rebuild2Sha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899",
+    "equal": true,
+    "normalizedDiff": [],
+    "modelSha256": "b600d0127dd6fcd6eb6afc0e0317695d360c50eb8628ec415f1ed3024a36c44a",
+    "note": "比较前对键排序并排除生成时间等非确定字段（模型本身不含时间戳）。"
+  },
+  "anomalies": [
+    {
+      "id": "route-break",
+      "mutation": "route path 移除中间控制点",
+      "located": {
+        "routeValid": false,
+        "diagnostics": [
+          {
+            "code": "route-connection-broken",
+            "severity": "error",
+            "betweenPathIndex": 1,
+            "fromWayIndex": 6,
+            "toWayIndex": 4,
+            "expectedNextWayIndex": 5,
+            "message": "相邻控制点在源道路节点顺序中不连续，拒绝把断开路线视为连通。"
+          }
+        ]
+      },
+      "disposition": "拒绝为已连通路线，不生成可走视点"
+    },
+    {
+      "id": "bad-building-height",
+      "mutation": "新建筑 height=-9999, geometryHeight=3",
+      "located": [
+        {
+          "id": "bldg_bad_height_anomaly",
+          "inputIndex": 71,
+          "status": "rejected",
+          "reason": "invalid-measured-height",
+          "detail": {
+            "rawHeight": -9999,
+            "geometryHeight": 3,
+            "note": "几何高差仅作回退依据记录，不冒充实测属性高度"
+          },
+          "sourceHeight": -9999,
+          "sourceBase": 29.33
+        }
+      ],
+      "diagnostic": [
+        {
+          "code": "building-rejected",
+          "severity": "error",
+          "id": "bldg_bad_height_anomaly",
+          "reason": "invalid-measured-height",
+          "detail": {
+            "rawHeight": -9999,
+            "geometryHeight": 3,
+            "note": "几何高差仅作回退依据记录，不冒充实测属性高度"
+          }
+        }
+      ],
+      "disposition": "拒收并保留源高度与几何高差依据，不把 3 米写为实测高度",
+      "legalBuildingsStillAccepted": 71
+    },
+    {
+      "id": "missing-footprint",
+      "mutation": "新建筑无 footprint",
+      "located": [
+        {
+          "id": "bldg_missing_footprint_anomaly",
+          "inputIndex": 71,
+          "status": "rejected",
+          "reason": "missing-or-invalid-footprint",
+          "detail": {
+            "footprintType": "undefined"
+          },
+          "sourceHeight": 6.2,
+          "sourceBase": 12.4
+        }
+      ],
+      "diagnostic": [
+        {
+          "code": "building-rejected",
+          "severity": "error",
+          "id": "bldg_missing_footprint_anomaly",
+          "reason": "missing-or-invalid-footprint",
+          "detail": {
+            "footprintType": "undefined"
+          }
+        }
+      ],
+      "disposition": "拒收缺面对象，其余建筑保留",
+      "legalBuildingsStillAccepted": 71
+    },
+    {
+      "id": "unlicensed-object",
+      "mutation": "新建筑 license=null",
+      "located": {
+        "id": "bldg_unlicensed_anomaly",
+        "inputIndex": 71,
+        "status": "rejected",
+        "reason": "license-missing-or-unknown",
+        "detail": null,
+        "sourceHeight": 7.4,
+        "sourceBase": 29.33
+      },
+      "diagnostic": [
+        {
+          "code": "building-rejected",
+          "severity": "error",
+          "id": "bldg_unlicensed_anomaly",
+          "reason": "license-missing-or-unknown",
+          "detail": null
+        }
+      ],
+      "disposition": "拒收并排除在交付模型实体外",
+      "presenceInEntities": false,
+      "adjacentLegalObjectTraceable": true,
+      "adjacentLegalObjectId": "building:bldg_87c8d734-3be0-438f-9969-1bf2e0bbadf8",
+      "adjacentLegalSlots": {
+        "wall": "summerWallBlueGray",
+        "roof": "summerRoofGreen",
+        "eave": "summerEaveDarkWood",
+        "windowFrame": "summerWindowFrame",
+        "windowGlass": "summerWindowGlassDark",
+        "curtain": "summerCurtainCream",
+        "gutter": "summerGutter",
+        "foundation": "summerConcrete"
+      }
+    },
+    {
+      "id": "unknown-source-object",
+      "mutation": "新建筑 source=\"unknown\"",
+      "located": [
+        {
+          "id": "bldg_unknown_source_anomaly",
+          "inputIndex": 71,
+          "status": "rejected",
+          "reason": "source-unknown",
+          "detail": "unknown",
+          "sourceHeight": 7.4,
+          "sourceBase": 29.33
+        }
+      ],
+      "disposition": "拒收不可追溯来源对象",
+      "legalBuildingsStillAccepted": 71
+    },
+    {
+      "id": "abnormal-terrain-elevation",
+      "mutation": "terrain.decimetres[20][20]=-99990",
+      "terrainAbnormalCells": 1,
+      "diagnostic": {
+        "code": "terrain-abnormal-elevation",
+        "severity": "error",
+        "count": 1,
+        "message": "地形格网存在异常高程值；按缺失处理并定位。",
+        "samples": [
+          {
+            "row": 20,
+            "col": 20,
+            "raw": -99990
+          }
+        ]
+      },
+      "disposition": "按缺失值处理并定位格网行列，不当作海拔 0 或有效高程",
+      "routeValidStill": true
+    },
+    {
+      "id": "missing-texture",
+      "mutation": "新建筑 textureId=\"tex-missing-001\"",
+      "fallback": [
+        {
+          "id": "bldg_missing_texture_anomaly",
+          "type": "texture",
+          "field": "textureId",
+          "requested": "tex-missing-001",
+          "fallback": "rule-procedural-material",
+          "reason": "texture-not-in-asset-registry"
+        }
+      ],
+      "entityPresent": true,
+      "diagnosticNote": "缺纹理对象保留建筑几何并回退到规则材质，具体 ID 记录在 fallbacks"
+    }
+  ],
+  "restoreFromEmptyOutput": {
+    "targetDir": "production\\.scratch\\k7c-clean-restore",
+    "wasEmptyBefore": true,
+    "restoredSha256": "b600d0127dd6fcd6eb6afc0e0317695d360c50eb8628ec415f1ed3024a36c44a",
+    "restoredCanonicalSha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899",
+    "baselineCanonicalSha256": "7a62a6d9985f886ff749031afabd38fed50e34520f12bd2222ff65fed4ed5899",
+    "matchesBaseline": true
+  },
+  "rawSourceReport": {
+    "pendingStatus": "awaiting-raw-files",
+    "missing": [
+      {
+        "id": "osm-way-165632713",
+        "expectedFile": "osm-way-165632713.json",
+        "sourceUrl": "https://www.openstreetmap.org/way/165632713"
+      },
+      {
+        "id": "plateau-2024-bldg-gml",
+        "expectedFile": "52397460_bldg_6697_op.gml",
+        "sourceUrl": "https://assets.cms.plateau.reearth.io/assets/24/fdd285-69b7-4ded-acab-5182de9a966a/14204_kamakura-shi_city_2024_citygml_1_op.zip"
+      },
+      {
+        "id": "kanagawa-grid-2021-09md5232",
+        "expectedFile": "09MD5232.zip",
+        "sourceUrl": "https://kanagawa-pointcloud.s3.ap-northeast-1.amazonaws.com/2021/01/LP/Grid/CSV/09/MD/52/09MD5232.zip"
+      }
+    ],
+    "syntheticParserFixture": {
+      "note": "syntheticOsm.syntheticFixture=true；重复度仅用于验证解析器，不代表已核对真实原始 OSM。",
+      "osmSourceCheck": {
+        "id": "osm-way-165632713",
+        "file": "production\\.scratch\\synthetic-raw-intake\\osm-way-165632713.json",
+        "sha256": "9f19872a4b2058926c05bccc3efe7b5e44686155396766ec7ae02d9ad3c2c44d",
+        "status": "ok",
+        "nodeCount": 10,
+        "wayFound": true,
+        "nodeIdChecks": [
+          {
+            "id": 6282054869,
+            "indexFromHilltop": 0,
+            "presentInWay": true,
+            "wayIndex": 7,
+            "node": {
+              "lat": 35.3074913,
+              "lon": 139.5020223,
+              "version": null,
+              "timestamp": null
+            },
+            "ok": true
+          },
+          {
+            "id": 6717865188,
+            "indexFromHilltop": 1,
+            "presentInWay": true,
+            "wayIndex": 6,
+            "node": {
+              "lat": 35.3072315,
+              "lon": 139.5020422,
+              "version": null,
+              "timestamp": null
+            },
+            "ok": true
+          },
+          {
+            "id": 4347526780,
+            "indexFromHilltop": 2,
+            "presentInWay": true,
+            "wayIndex": 5,
+            "node": {
+              "lat": 35.3070168,
+              "lon": 139.5020798,
+              "version": null,
+              "timestamp": null
+            },
+            "ok": true
+          },
+          {
+            "id": 4347526786,
+            "indexFromHilltop": 3,
+            "presentInWay": true,
+            "wayIndex": 4,
+            "node": {
+              "lat": 35.3067529,
+              "lon": 139.5021094,
+              "version": null,
+              "timestamp": null
+            },
+            "ok": true
+          },
+          {
+            "id": 3937277730,
+            "indexFromHilltop": 4,
+            "presentInWay": true,
+            "wayIndex": 3,
+            "node": {
+              "lat": 35.3066614,
+              "lon": 139.5020987,
+              "version": null,
+              "timestamp": null
+            },
+            "ok": true
+          }
+        ],
+        "connectivity": {
+          "wayNodeCount": 10,
+          "walkableNodeIndicesDescending": [
+            7,
+            6,
+            5,
+            4,
+            3
+          ],
+          "contiguousNorthToSouth": true,
+          "originNodeId": 3937261506,
+          "originNodePresent": true,
+          "originWayIndex": 2,
+          "originNode": {
+            "lat": 35.3066013,
+            "lon": 139.5020923
+          },
+          "originOutsideWalkable": true,
+          "originAdjacentToWalkableEnd": true
+        },
+        "snapshotComparison": {
+          "snapshotHasNodeIds": false,
+          "expectedOrderMatchesSnapshot": true,
+          "diffs": [
+            {
+              "indexFromHilltop": 0,
+              "nodeId": 6282054869,
+              "lat": 35.3074913,
+              "lon": 139.5020223,
+              "snapshotLat": 35.3074913,
+              "snapshotLon": 139.5020223,
+              "planarDifferenceMetres": 0
+            },
+            {
+              "indexFromHilltop": 1,
+              "nodeId": 6717865188,
+              "lat": 35.3072315,
+              "lon": 139.5020422,
+              "snapshotLat": 35.3072315,
+              "snapshotLon": 139.5020422,
+              "planarDifferenceMetres": 0
+            },
+            {
+              "indexFromHilltop": 2,
+              "nodeId": 4347526780,
+              "lat": 35.3070168,
+              "lon": 139.5020798,
+              "snapshotLat": 35.3070168,
+              "snapshotLon": 139.5020798,
+              "planarDifferenceMetres": 0
+            },
+            {
+              "indexFromHilltop": 3,
+              "nodeId": 4347526786,
+              "lat": 35.3067529,
+              "lon": 139.5021094,
+              "snapshotLat": 35.3067529,
+              "snapshotLon": 139.5021094,
+              "planarDifferenceMetres": 0
+            },
+            {
+              "indexFromHilltop": 4,
+              "nodeId": 3937277730,
+              "lat": 35.3066614,
+              "lon": 139.5020987,
+              "snapshotLat": 35.3066614,
+              "snapshotLon": 139.5020987,
+              "planarDifferenceMetres": 0
+            }
+          ]
+        },
+        "errors": []
+      },
+      "errors": []
+    },
+    "snapshotVsRawDifferences": [
+      "快照没有原始 OSM 节点 ID、版本号和变更集；节点 ID 需从原始 OSM 文件核对。",
+      "快照已筛除高度 -9999 的 bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc 且未附拒收记录；原始 GML 需回查该记录。",
+      "快照对地形从 0.5 米重采样为 2 米并以分米保存；原始格网需核对重采样与垂直基准。",
+      "快照仅保留 71 栋较大矩形范围内的有效建筑；原始百米圆相交统计为 33 栋，不能互相替代口径。"
+    ]
+  }
+}

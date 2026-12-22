@@ -1,0 +1,159 @@
+{
+  "tool": "verify-artifact",
+  "generatedAtUtc": "2026-12-22T12:34:56.716Z",
+  "artifact": {
+    "htmlFile": "production\\dist\\Kanata-Production.html",
+    "bytes": 5048516,
+    "sha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "candidateId": "kanata-production-78ad36e41155"
+  },
+  "checks": {
+    "manifestShaMatches": true,
+    "candidateIdDerivedFromHash": true,
+    "modelShaMatches": true,
+    "licensesShaMatches": true,
+    "bytesMatchManifest": true,
+    "sha256SumsValid": true,
+    "sha256SumsEntries": 4,
+    "inputManifestHashMatches": true,
+    "lockHashMatches": true,
+    "dependencies": {
+      "three": "0.180.0",
+      "esbuild": "0.28.2",
+      "node": "v26.8.1",
+      "packageLockSha256": "ec4ae2aedfb3f7f7235d67dea246e21c47bc8f0ddb99a9f412ce09ea2c6d5822"
+    },
+    "lockOnlyThreeRuntime": true,
+    "embeddedModelPresent": true,
+    "embeddedModelMatchesFile": true,
+    "embeddedModelRouteValid": true,
+    "embeddedModelCounts": {
+      "buildingsAccepted": 71,
+      "buildingsRejected": 0,
+      "roads": 51,
+      "views": 5,
+      "entities": 137
+    },
+    "earthEmbeddedBase64Present": true,
+    "earthEmbedded": {
+      "bytes": 2793046,
+      "sha256": "d3fba2c77d2b8ea0bcd45d899e118f10e2de8e66acf2739ccdd3cd97394496ec",
+      "matchesManifestInput": true
+    },
+    "embeddedLegalPresent": true,
+    "embeddedLegal": {
+      "projectLicense": "PolyForm Noncommercial License 1.0.0",
+      "hasNotice": true,
+      "hasProjectLicenseText": true,
+      "hasThreeLicenseText": true
+    },
+    "externalResourceTags": {
+      "scriptSrcCount": 0,
+      "stylesheetLinkCount": 0,
+      "imgSrcCount": 0,
+      "iframeCount": 0,
+      "cssImportOrUrlHttp": 0,
+      "rootRelativeAssetRefs": 0,
+      "fileUrlRefs": 0
+    },
+    "singleFileNoExternalResources": true,
+    "appSourceNetworkApis": {
+      "fetch": false,
+      "xmlHttpRequest": false,
+      "webSocket": false,
+      "eventSource": false,
+      "sendBeacon": false,
+      "newImageElement": false,
+      "externalScriptImport": false,
+      "geolocation": false,
+      "credentials": false,
+      "localStorageOrCookie": false
+    },
+    "appSourceNoNetworkApis": true,
+    "attributionPresence": {
+      "OpenStreetMap": true,
+      "ODbL": true,
+      "鎌倉市": true,
+      "PLATEAU": true,
+      "神奈川県": true,
+      "CC BY 4.0": true,
+      "Natural Earth": true,
+      "PolyForm Noncommercial": true,
+      "MIT License": true,
+      "艺术演绎": true,
+      "不得重新套用项目许可": true
+    },
+    "allAttributionsPresent": true,
+    "licensesTextSections": {
+      "hasProjectLicense": true,
+      "hasNotice": true,
+      "hasThreeMit": true,
+      "hasDataSection": true,
+      "hasOsm": true,
+      "hasPlateau": true,
+      "hasKanagawa": true,
+      "hasNaturalEarth": true
+    },
+    "modelSourcesSeparateLicenses": true,
+    "noAnomalyUnlicensedObjectsInArtifact": true,
+    "abnormalRawBuildingNotFabricated": true,
+    "uiIdsPresent": {
+      "app": true,
+      "gl-canvas": true,
+      "globe-ui": true,
+      "btn-reset-globe": true,
+      "btn-enter": true,
+      "marker-label": true,
+      "street-ui": true,
+      "minimap-panel": true,
+      "minimap-canvas": true,
+      "btn-map-toggle": true,
+      "viewpoint-buttons": true,
+      "btn-prev-view": true,
+      "btn-next-view": true,
+      "mileage-slider": true,
+      "btn-forward": true,
+      "btn-back": true,
+      "btn-mode": true,
+      "btn-quality": true,
+      "btn-recenter": true,
+      "btn-exit": true,
+      "btn-help": true,
+      "btn-sources": true,
+      "btn-cancel-flight": true,
+      "overlay-error": true,
+      "btn-retry": true,
+      "help-dialog": true,
+      "sources-dialog": true
+    },
+    "allUiIdsPresent": true,
+    "responsiveCss": {
+      "hasViewportMeta": true,
+      "hasMobileMedia720": true,
+      "hasMobileMedia420": true,
+      "hasFocusVisible": true,
+      "hasDialogElements": true
+    },
+    "languageAndTitle": {
+      "langZhCn": true,
+      "title": "彼方 · 镰仓日坂",
+      "hasChineseUsage": true
+    },
+    "keymapInBundle": {
+      "hasForwardBack": true,
+      "hasLookKeys": true,
+      "hasRecenterMode": true,
+      "hasDialogs": true,
+      "hasEscape": true,
+      "hasDigitsJumpLogic": true
+    },
+    "reducedMotionSupport": true,
+    "webgl2UnavailableMessage": true,
+    "candidateIdenticalForAllDevices": {
+      "candidateId": "kanata-production-78ad36e41155",
+      "htmlSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+      "note": "候选制品为单文件同一字节，供桌面、触屏模拟、真机与人工评审共用。"
+    }
+  },
+  "ok": true
+}

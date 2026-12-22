@@ -1,0 +1,718 @@
+{
+  "schema": 1,
+  "sourceId": "kanagawa-grid-2021-09md5232",
+  "version": "Kanagawa FY2021 09MD5232 0.5m ground grid CSV（无表头）",
+  "license": "CC BY 4.0",
+  "attribution": "データ提供：（神奈川県環境農政局緑政部森林再生課）／ CC BY 4.0",
+  "verticalDatum": "东京湾平均海面（Tokyo Peil）",
+  "stats": {
+    "totalRecords": 1724752,
+    "totalFullCells": 2300000,
+    "absentRecords": 575248,
+    "boundsAbsolute": {
+      "minEasting": -30999.75,
+      "maxEasting": -30000.25,
+      "minNorthing": -77074.75,
+      "maxNorthing": -76500.25
+    },
+    "cols": 2000,
+    "rows": 1150,
+    "spacingMetres": 0.5,
+    "rowCount": 1150,
+    "fullRows": 757,
+    "partialRows": 393,
+    "flagCounts": {
+      "0": 860822,
+      "1": 841859,
+      "-9999": 22071
+    },
+    "otherFlags": {},
+    "indexGaps": 0,
+    "badLines": [],
+    "innerFile": "09md5232_0.5g.txt",
+    "valueResolutionMetres": 0.1,
+    "localOrigin": {
+      "easting": -30999.75,
+      "northing": -76500.25,
+      "x": -877.5437149583668,
+      "z": -376.1154113965167,
+      "step": 0.5
+    },
+    "windowCellCount": 315273
+  },
+  "flagInterpretation": {
+    "observedFlagValues": [
+      "0",
+      "1",
+      "-9999"
+    ],
+    "observedFlagCounts": {
+      "0": 860822,
+      "1": 841859,
+      "-9999": 22071
+    },
+    "policy": "CSV 无表头；保守地把第五列 -9999 视为不可用标记并返回缺值，不把其第四列数值当有效高程；缺记录直接视为缺值。",
+    "windowFlagCounts": {
+      "0": 127964,
+      "1": 180706,
+      "-9999": 0,
+      "absent": 76571
+    }
+  },
+  "samplingPolicy": "按原始 0.5 米格心双线性；四角任一缺记录/标记 -9999/超范围即 missing，不重加权、不填 0。",
+  "profileSummary": {
+    "startRawMetres": 20.227286746962925,
+    "endRawMetres": 10.79002377242141,
+    "dropRawMetres": 9.437262974541515,
+    "startSnapshotReferenceMetres": 20.177299013577997,
+    "endSnapshotReferenceMetres": 10.73329378187302,
+    "rawVsReferenceDiffMetres": [
+      0.04998773338492768,
+      -0.030535435113048237,
+      -0.01019281627837998,
+      0.01023625906726977,
+      0.056729990548390674
+    ],
+    "maxAbsDiffMetres": 0.056729990548390674,
+    "note": "起点/终点原始双线性约 20.23/10.79 米；参照约 20.18/10.73 米，差值如实分列，不声称与快照平滑后相等。"
+  },
+  "profileTable": [
+    {
+      "order": 0,
+      "osmNodeId": 6282054869,
+      "mGeodesic": 0.0,
+      "mGrid": 0.0,
+      "x": -6.035672347425134,
+      "z": -98.75407557541621,
+      "rawBilinearHeight": 20.227286746962925,
+      "snapshotReferenceHeight": 20.177299013577997,
+      "verticalDiffRawMinusSnapshot": 0.04998773338492768
+    },
+    {
+      "order": 1,
+      "osmNodeId": 6717865188,
+      "mGeodesic": 28.880588564969454,
+      "mGrid": 28.87802345589827,
+      "x": -4.322347539240582,
+      "z": -69.9269224585878,
+      "rawBilinearHeight": 17.462302212414215,
+      "snapshotReferenceHeight": 17.492837647527264,
+      "verticalDiffRawMinusSnapshot": -0.030535435113048237
+    },
+    {
+      "order": 2,
+      "osmNodeId": 4347526780,
+      "mGeodesic": 52.94493971092598,
+      "mGrid": 52.94023721855531,
+      "x": -0.9827013842113956,
+      "z": -46.0975940014323,
+      "rawBilinearHeight": 15.0,
+      "snapshotReferenceHeight": 15.01019281627838,
+      "verticalDiffRawMinusSnapshot": -0.01019281627837998
+    },
+    {
+      "order": 3,
+      "osmNodeId": 4347526786,
+      "mGeodesic": 82.3471395544718,
+      "mGrid": 82.33982550400512,
+      "x": 1.6112267732460168,
+      "z": -16.81266053611762,
+      "rawBilinearHeight": 11.83944982792018,
+      "snapshotReferenceHeight": 11.82921356885291,
+      "verticalDiffRawMinusSnapshot": 0.01023625906726977
+    },
+    {
+      "order": 4,
+      "osmNodeId": 3937277730,
+      "mGeodesic": 92.54525194860697,
+      "mGrid": 92.53703207801514,
+      "x": 0.6042786360776518,
+      "z": -6.665292534409673,
+      "rawBilinearHeight": 10.79002377242141,
+      "snapshotReferenceHeight": 10.73329378187302,
+      "verticalDiffRawMinusSnapshot": 0.056729990548390674
+    }
+  ],
+  "snapshotComparison": {
+    "snapshotGridShape": [
+      129,
+      111
+    ],
+    "snapshotValidCells": 13467,
+    "snapshotNullCells": 852,
+    "validComparedAgainstNearestRawCell": 13467,
+    "validMismatchCount": 0,
+    "maxAbsDiffMetres": 0.0,
+    "mismatchSamples": [],
+    "nullSnapshotMatchedAbsentRaw": 852,
+    "nullSnapshotMatchedSentinelRaw": 0,
+    "nullSnapshotMatchedOther": 0,
+    "note": "在 2 米快照的 13,467 个有效格点上，值全部等于最近原始 0.5 米格心（分米后无差）；852 个空值对应原始缺记录。该事实只描述重采样关系，不能把五点原始双线性说成与快照相等。"
+  },
+  "missingCellAnomalySamples": {
+    "blankCell": {
+      "nodeId": 4347526780,
+      "pointLocal": {
+        "x": -0.9827013842113956,
+        "z": -46.0975940014323
+      },
+      "removedCell": {
+        "i": 1753,
+        "j": 660,
+        "easting": -30123.25,
+        "northing": -76830.25,
+        "x": -1.0437149583667633,
+        "z": -46.11541139651672,
+        "rawValue": 15.0,
+        "weight": 0.8466864733453776
+      },
+      "originalHeight": 15.0,
+      "afterHeight": null,
+      "afterStatus": "missing",
+      "afterReason": "absent-cell",
+      "missingCells": [
+        {
+          "i": 1753,
+          "j": 660,
+          "easting": -30123.25,
+          "northing": -76830.25,
+          "x": -1.0437149583667633,
+          "z": -46.11541139651672,
+          "reason": "absent-cell"
+        }
+      ],
+      "zeroFillApplied": false
+    },
+    "sentinelFlag": {
+      "nodeId": 4347526780,
+      "pointLocal": {
+        "x": -0.9827013842113956,
+        "z": -46.0975940014323
+      },
+      "modifiedCell": {
+        "i": 1754,
+        "j": 660,
+        "easting": -30122.75,
+        "northing": -76830.25,
+        "x": -0.5437149583667633,
+        "z": -46.11541139651672,
+        "originalFlag": 1,
+        "newFlag": -9999
+      },
+      "afterHeight": null,
+      "afterStatus": "missing",
+      "afterReason": "sentinel-flag--9999",
+      "missingCells": [
+        {
+          "i": 1754,
+          "j": 660,
+          "easting": -30122.75,
+          "northing": -76830.25,
+          "x": -0.5437149583667633,
+          "z": -46.11541139651672,
+          "reason": "sentinel-flag--9999"
+        }
+      ]
+    }
+  },
+  "roadSurfaceCheck": {
+    "stepMetres": 0.5,
+    "samples": 186,
+    "missingCount": 0,
+    "missing": [],
+    "worstResidual": {
+      "m": 77.0,
+      "seg": 2,
+      "x": 1.1400935180363452,
+      "z": -22.13166136983245,
+      "terrainHeight": 12.238816936809062,
+      "linearProfileHeight": 12.413498221105064,
+      "residual": -0.1746812842960015
+    },
+    "crossSection": {
+      "atWorstM": 77.0,
+      "centerLocal": {
+        "x": 1.1400935180363452,
+        "z": -22.13166136983245
+      },
+      "normalUnit": {
+        "x": -0.9961001215723868,
+        "z": 0.08823008445805945
+      },
+      "samples": [
+        {
+          "offsetMetres": -20,
+          "x": 21.062095949484082,
+          "z": -23.89626305899364,
+          "status": "ok",
+          "height": 16.17733251406555,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -19,
+          "x": 20.065995827911696,
+          "z": -23.80803297453558,
+          "status": "ok",
+          "height": 15.921942157255694,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -18,
+          "x": 19.069895706339306,
+          "z": -23.71980289007752,
+          "status": "ok",
+          "height": 15.738856436864125,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -17,
+          "x": 18.07379558476692,
+          "z": -23.63157280561946,
+          "status": "ok",
+          "height": 15.523502108626735,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -16,
+          "x": 17.077695463194534,
+          "z": -23.5433427211614,
+          "status": "ok",
+          "height": 15.245064213322033,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -15,
+          "x": 16.081595341622148,
+          "z": -23.45511263670334,
+          "status": "ok",
+          "height": 15.001037142307124,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -14,
+          "x": 15.08549522004976,
+          "z": -23.366882552245283,
+          "status": "ok",
+          "height": 14.776136266829019,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -13,
+          "x": 14.089395098477373,
+          "z": -23.27865246778722,
+          "status": "ok",
+          "height": 14.535313622679258,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -12,
+          "x": 13.093294976904986,
+          "z": -23.190422383329164,
+          "status": "ok",
+          "height": 14.342404184416843,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -11,
+          "x": 12.0971948553326,
+          "z": -23.102192298871103,
+          "status": "ok",
+          "height": 14.05487376501055,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -10,
+          "x": 11.101094733760213,
+          "z": -23.013962214413045,
+          "status": "ok",
+          "height": 13.814548431935439,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -9,
+          "x": 10.104994612187825,
+          "z": -22.925732129954984,
+          "status": "ok",
+          "height": 13.66515305639564,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -8,
+          "x": 9.10889449061544,
+          "z": -22.837502045496926,
+          "status": "ok",
+          "height": 13.47153263504801,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -7,
+          "x": 8.112794369043053,
+          "z": -22.749271961038865,
+          "status": "ok",
+          "height": 13.189375843868355,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -6,
+          "x": 7.116694247470665,
+          "z": -22.661041876580807,
+          "status": "ok",
+          "height": 12.94120793718031,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -5,
+          "x": 6.120594125898279,
+          "z": -22.572811792122746,
+          "status": "ok",
+          "height": 12.56572363370601,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -4,
+          "x": 5.124494004325893,
+          "z": -22.484581707664688,
+          "status": "ok",
+          "height": 12.382636752730079,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -3,
+          "x": 4.128393882753505,
+          "z": -22.396351623206627,
+          "status": "ok",
+          "height": 12.284919150511815,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -2,
+          "x": 3.132293761181119,
+          "z": -22.30812153874857,
+          "status": "ok",
+          "height": 12.3,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": -1,
+          "x": 2.1361936396087318,
+          "z": -22.219891454290508,
+          "status": "ok",
+          "height": 12.3,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 0,
+          "x": 1.1400935180363452,
+          "z": -22.13166136983245,
+          "status": "ok",
+          "height": 12.238816936809062,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 1,
+          "x": 0.14399339646395837,
+          "z": -22.043431285374393,
+          "status": "ok",
+          "height": 12.3,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 2,
+          "x": -0.8521067251084284,
+          "z": -21.95520120091633,
+          "status": "ok",
+          "height": 12.280236997891508,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 3,
+          "x": -1.848206846680815,
+          "z": -21.866971116458274,
+          "status": "ok",
+          "height": 12.250311943988311,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 4,
+          "x": -2.844306968253202,
+          "z": -21.778741032000212,
+          "status": "ok",
+          "height": 12.3,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 5,
+          "x": -3.840407089825589,
+          "z": -21.690510947542155,
+          "status": "ok",
+          "height": 12.36544575815072,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 6,
+          "x": -4.836507211397976,
+          "z": -21.602280863084093,
+          "status": "ok",
+          "height": 12.497373893313478,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 7,
+          "x": -5.832607332970362,
+          "z": -21.514050778626036,
+          "status": "ok",
+          "height": 12.5,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 8,
+          "x": -6.82870745454275,
+          "z": -21.425820694167975,
+          "status": "ok",
+          "height": 12.562081859530245,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 9,
+          "x": -7.824807576115136,
+          "z": -21.337590609709917,
+          "status": "ok",
+          "height": 12.468762651108623,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 10,
+          "x": -8.820907697687524,
+          "z": -21.249360525251856,
+          "status": "ok",
+          "height": 12.488062064622461,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 11,
+          "x": -9.81700781925991,
+          "z": -21.161130440793798,
+          "status": "ok",
+          "height": 12.5,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 12,
+          "x": -10.813107940832296,
+          "z": -21.072900356335737,
+          "status": "ok",
+          "height": 12.49541912963917,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 13,
+          "x": -11.809208062404684,
+          "z": -20.98467027187768,
+          "status": "ok",
+          "height": 12.486115653197672,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 14,
+          "x": -12.80530818397707,
+          "z": -20.896440187419618,
+          "status": "ok",
+          "height": 12.400000000000002,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 15,
+          "x": -13.801408305549458,
+          "z": -20.80821010296156,
+          "status": "ok",
+          "height": 12.4,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 16,
+          "x": -14.797508427121844,
+          "z": -20.7199800185035,
+          "status": "ok",
+          "height": 12.361056884829598,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 17,
+          "x": -15.79360854869423,
+          "z": -20.63174993404544,
+          "status": "ok",
+          "height": 12.4,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 18,
+          "x": -16.789708670266617,
+          "z": -20.54351984958738,
+          "status": "ok",
+          "height": 12.4,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 19,
+          "x": -17.785808791839006,
+          "z": -20.455289765129322,
+          "status": "ok",
+          "height": 12.4,
+          "reason": null,
+          "missingCells": []
+        },
+        {
+          "offsetMetres": 20,
+          "x": -18.781908913411392,
+          "z": -20.36705968067126,
+          "status": "ok",
+          "height": 12.373992007806649,
+          "reason": null,
+          "missingCells": []
+        }
+      ]
+    },
+    "note": "此处只比较裸地格网与路线线性剖面的一致性；未构建三维路面/挡墙/轨道模型，不声称完整可走区验收。"
+  },
+  "overlay": {
+    "width": 601,
+    "height": 641,
+    "boundsLocal": {
+      "xmin": -180.29371495836676,
+      "xmax": 120.20628504163324,
+      "zmin": -210.36541139651672,
+      "zmax": 110.13458860348328
+    },
+    "cellCenterIndexBounds": {
+      "iMin": 1395,
+      "iMax": 1995,
+      "jMin": 332,
+      "jMax": 972
+    },
+    "resolutionMetres": 0.5,
+    "elevationMetres": {
+      "min": 0.4,
+      "max": 35.1,
+      "stops": [
+        [
+          0.0,
+          [
+            46,
+            134,
+            222
+          ]
+        ],
+        [
+          0.35,
+          [
+            88,
+            211,
+            180
+          ]
+        ],
+        [
+          0.65,
+          [
+            253,
+            231,
+            37
+          ]
+        ],
+        [
+          1.0,
+          [
+            240,
+            59,
+            32
+          ]
+        ]
+      ],
+      "alpha": 150
+    },
+    "slopePercent": {
+      "min": 0.0,
+      "max": 1025.5242561733974,
+      "p95": 100.0,
+      "displayMax": 100.0,
+      "validCellCount": 308069,
+      "stops": [
+        [
+          0.0,
+          [
+            34,
+            197,
+            94
+          ]
+        ],
+        [
+          0.5,
+          [
+            250,
+            204,
+            21
+          ]
+        ],
+        [
+          1.0,
+          [
+            239,
+            68,
+            68
+          ]
+        ]
+      ],
+      "alpha": 165,
+      "note": "由原始 0.5 米格网相邻格心中心差分派生；仅作坡面观察，不代替设计坡面。"
+    },
+    "windowFlags": {
+      "0": 127964,
+      "1": 180706,
+      "-9999": 0,
+      "absent": 76571
+    },
+    "missingPolicy": "四角任一缺记录或标记 -9999 即缺值，透明显示，绝不填 0。"
+  },
+  "overlayImages": {
+    "elevationRaw": ".scratch/source-audit/intermediate/terrain-elevation.rgba",
+    "slopeRaw": ".scratch/source-audit/intermediate/terrain-slope.rgba"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "kanata-production",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "KANATA 镰仓日坂正式实施独立构建（离线）",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "data": "node tools/build-model.mjs",
+    "test": "node tools/run-all.mjs",
+    "verify": "node tools/run-all.mjs",
+    "verify:data": "node tools/verify-data.mjs",
+    "verify:scene": "node tools/verify-scene.mjs",
+    "verify:controls": "node tools/verify-controls.mjs",
+    "verify:artifact": "node tools/verify-artifact.mjs",
+    "verify:dom": "node tools/verify-dom-stub.mjs",
+    "verify:preview": "node tools/rollback-preview.mjs",
+    "verify:gate": "node tools/release-gate.mjs",
+    "verify:browser": "node tools/verify-browser.mjs",
+    "perf": "node tools/perf.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

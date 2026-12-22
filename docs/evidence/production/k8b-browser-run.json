@@ -1,0 +1,103 @@
+{
+  "continuous": {
+    "mSamples": [
+      2.185680000000001,
+      4.3701,
+      6.428099999999999,
+      8.62386,
+      10.812899999999999,
+      12.864180000000006
+    ],
+    "monotonic": true,
+    "stoppedNonNode": true,
+    "stoppedAfterRelease": true,
+    "shot": "images\\k8b-non-node-stop.png"
+  },
+  "turnAndRecenter": {
+    "mUnchanged": true,
+    "bearingChanged": true,
+    "recenterMUnchanged": true,
+    "recenterBearing": 175,
+    "reverseShot": "images\\k8b-reverse-recenter.png"
+  },
+  "boundaries": {
+    "startM": 0,
+    "startClamped": true,
+    "endM": 92.546129,
+    "routeLength": 92.546129,
+    "endClamped": true,
+    "endShot": "images\\k8b-end-boundary.png"
+  },
+  "blurStop": {
+    "mAtBlur": 21.36794,
+    "mLater": 21.36794,
+    "stopped": true
+  },
+  "fiveCycles": [
+    {
+      "cycle": 1,
+      "startM": 0,
+      "endM": 2.609879999999998,
+      "deltaM": 2.61,
+      "canvasCount": 2,
+      "glCanvasCount": 1,
+      "geometries": 82,
+      "textures": 2
+    },
+    {
+      "cycle": 2,
+      "startM": 0,
+      "endM": 2.4658200000000097,
+      "deltaM": 2.466,
+      "canvasCount": 2,
+      "glCanvasCount": 1,
+      "geometries": 82,
+      "textures": 2
+    },
+    {
+      "cycle": 3,
+      "startM": 0,
+      "endM": 2.472120000000009,
+      "deltaM": 2.472,
+      "canvasCount": 2,
+      "glCanvasCount": 1,
+      "geometries": 82,
+      "textures": 2
+    },
+    {
+      "cycle": 4,
+      "startM": 0,
+      "endM": 2.6056800000000067,
+      "deltaM": 2.606,
+      "canvasCount": 2,
+      "glCanvasCount": 1,
+      "geometries": 82,
+      "textures": 2
+    },
+    {
+      "cycle": 5,
+      "startM": 0,
+      "endM": 2.476320000000009,
+      "deltaM": 2.476,
+      "canvasCount": 2,
+      "glCanvasCount": 1,
+      "geometries": 82,
+      "textures": 2
+    }
+  ],
+  "resourceTrendStable": true,
+  "repeatInputStable": true,
+  "heldKeyReenter": {
+    "m": 0,
+    "stoppedAtStart": true
+  },
+  "requests": [
+    {
+      "url": "file:///production/dist/Kanata-Production.html?still",
+      "type": "document",
+      "method": "GET"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

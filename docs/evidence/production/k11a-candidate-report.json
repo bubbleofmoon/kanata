@@ -1,0 +1,37 @@
+{
+  "ticket": "K11a",
+  "status": "automated-artifact-and-static-checks-passed-browser-low-quality-nowebgl-five-cycles-pending",
+  "generatedAtUtc": "2026-12-22T12:34:56.716Z",
+  "candidate": {
+    "candidateId": "kanata-production-78ad36e41155",
+    "htmlSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "htmlBytes": 5048516,
+    "threeVersion": "0.180.0",
+    "node": "v26.8.1",
+    "buildTool": "production/tools/build.mjs"
+  },
+  "singleFileOffline": true,
+  "appSourceNoNetworkApis": true,
+  "licensesPresent": true,
+  "lowQualityDesign": {
+    "highPixelRatio": "min(devicePixelRatio, 2)，阴影开启 2048",
+    "lowPixelRatio": "固定 0.75，阴影关闭",
+    "controlsRemainSame": true,
+    "routeViewpointsBoundsUnchanged": true,
+    "codePath": "app.js applyQuality + scene-builder setShadows"
+  },
+  "webGl2UnavailableUi": {
+    "messageImplemented": true,
+    "title": "无法使用 WebGL 2",
+    "recoveryAdvice": "开启硬件加速、更新驱动或改用新版浏览器后重试；不循环报错，显示错误层和重试按钮",
+    "browserRunStatus": "pending-browser-environment"
+  },
+  "fiveCycleResourceTrend": {
+    "design": "单 canvas、单 renderer、单场景复用；进出不重建几何、材质缓存与监听",
+    "browserRunStatus": "pending-browser-environment"
+  },
+  "knownDefects": [
+    "真实浏览器交互、低画质截图与无 WebGL2 浏览器条件受当前执行环境限制，尚未实跑。",
+    "真机与人工美术评审未进行。"
+  ]
+}

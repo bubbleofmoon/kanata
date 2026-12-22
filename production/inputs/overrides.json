@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "description": "人工材质覆盖示例。规则先按稳定地物标识生成默认材质，再叠加本文件；移除条目即可恢复规则结果。",
+  "overrides": [
+    {
+      "target": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+      "slot": "wall",
+      "material": "summerWallWarm",
+      "author": "kanata-production-ds",
+      "date": "2026-12-22",
+      "note": "58 米试段可见住宅改为暖米色外墙的人工校正样例，保留稳定 ID 与默认规则结果。"
+    }
+  ]
+}

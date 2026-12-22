@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>彼方 · 镰仓日坂</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="app" data-app-state="loading" data-mode="summer" data-quality="high" data-street-m="0" data-bearing="174" data-pitch="0" data-sim-time="0" data-reduced-motion="false" data-error="" data-at-start="true" data-at-end="false" data-crossing-state="open" data-train-occupied="false" data-gate-state="up" data-flight-phase="">
+  <canvas id="gl-canvas" tabindex="0" aria-label="镰仓日坂离线三维场景画布"></canvas>
+  <div id="fade-overlay" aria-hidden="true"></div>
+  <header id="top-bar">
+    <div class="brand">彼方 · 镰仓日坂</div>
+    <div id="hud-status" role="status" aria-live="polite">正在准备离线场景</div>
+  </header>
+
+  <section id="globe-ui" aria-label="地球定位入口" hidden>
+    <div class="globe-copy">
+      <h1>从地球飞入日坂</h1>
+      <p>拖动旋转地球、滚轮缩放。镰仓标记始终贴在真实经纬度上；转到背面会隐藏，随时可点「找回镰仓」。无需登录或密钥。</p>
+    </div>
+    <div class="globe-actions">
+      <button id="btn-reset-globe" type="button">找回镰仓</button>
+      <button id="btn-enter" type="button">进入日坂街区</button>
+    </div>
+    <button id="marker-label" type="button" hidden>镰仓 · 高校前 日坂</button>
+    <p id="globe-hint">也可将镰仓转到正面后连续放大直接进入</p>
+    <p id="globe-status" role="status">地球已就绪</p>
+  </section>
+
+  <section id="street-ui" aria-label="日坂街景漫游" hidden>
+    <div id="streetscape-toolbar-proxy"></div>
+    <div id="position-readout" role="status" aria-live="off">
+      <span id="readout-m">里程 0.0 m / 92.5 m</span>
+      <span id="readout-bearing">朝向 174°</span>
+      <span id="readout-mode">夏日</span>
+      <span id="readout-quality">高画质</span>
+      <span id="crossing-status">道口：开放</span>
+      <span id="readout-simtime">模拟时刻 0.0 s</span>
+    </div>
+    <aside id="minimap-panel" aria-label="路线小地图">
+      <div class="map-head">
+        <strong>路线小地图</strong>
+        <button id="btn-map-toggle" type="button" aria-expanded="true">收起地图</button>
+      </div>
+      <div id="map-body">
+        <canvas id="minimap-canvas" width="320" height="320" role="img" aria-label="日坂路线俯视图，可点选或拖动里程"></canvas>
+        <div id="map-readout">已走 0.0 m · 剩余 92.5 m · 朝向 174°</div>
+        <div id="viewpoint-buttons" role="group" aria-label="沿路视点"></div>
+        <div class="map-controls">
+          <button id="btn-prev-view" type="button">上一视点</button>
+          <button id="btn-next-view" type="button">下一视点</button>
+        </div>
+        <label for="mileage-slider">路线里程（米）</label>
+        <input id="mileage-slider" type="range" min="0" max="92.546" step="0.1" value="0" aria-label="沿路线里程（米）">
+        <div id="boundary-status" aria-live="polite">起点边界：0 m 停住；终点边界：尚未到达</div>
+      </div>
+    </aside>
+    <div id="move-controls" role="group" aria-label="按住移动">
+      <button id="btn-back" type="button" aria-label="按住后退">后退</button>
+      <button id="btn-forward" type="button" aria-label="按住前进">前进</button>
+    </div>
+    <div id="look-controls" role="group" aria-label="环视步进">
+      <button id="btn-look-left" type="button">左转</button>
+      <button id="btn-look-up" type="button">抬头</button>
+      <button id="btn-look-down" type="button">低头</button>
+      <button id="btn-look-right" type="button">右转</button>
+    </div>
+    <div id="street-toolbar" role="group" aria-label="街景功能">
+      <button id="btn-help" type="button">帮助 (H)</button>
+      <button id="btn-sources" type="button">来源与许可 (O)</button>
+      <button id="btn-mode" type="button">切换白模 (B)</button>
+      <button id="btn-quality" type="button">画质：高</button>
+      <button id="btn-recenter" type="button">回正 (R)</button>
+      <button id="btn-exit" type="button">返回地球 (Esc)</button>
+    </div>
+  </section>
+
+  <div id="flight-ui" role="status" aria-live="polite" hidden>
+    <p id="flight-status">正在进入日坂…</p>
+    <button id="btn-cancel-flight" type="button">取消进入</button>
+  </div>
+
+  <div id="overlay-loading" role="status"><p>正在载入离线数据并构建白模…</p></div>
+  <div id="overlay-error" role="alert" hidden>
+    <h2 id="error-title">载入失败</h2>
+    <p id="error-message"></p>
+    <button id="btn-retry" type="button">重试</button>
+  </div>
+
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <h2 id="help-title">操作帮助</h2>
+    <p>桌面与触屏共用同一场景与路线。焦点框始终可见；面板关闭后焦点回到原控件或画布，键盘可继续操作。</p>
+    <dl class="help-list" id="help-key-list"></dl>
+    <h3>触屏</h3>
+    <p>一手按住「前进 / 后退」移动，另一手在画面上拖动环视；先松开任意一指，另一指仍保持原功能。地图可点选或拖动里程；切到后台、设备旋转或打开面板时不会留下持续移动。</p>
+    <h3>画风与减少动态</h3>
+    <p>按 B 或点按钮在同一机位切换白模与夏日，几何、相机、里程和碰撞不变。系统开启「减少动态」时，进入日坂不播放完整飞行动画，直接抵达同一坡顶。</p>
+    <div class="dialog-actions"><button id="btn-close-help" type="button">关闭帮助</button></div>
+  </dialog>
+
+  <dialog id="sources-dialog" aria-labelledby="sources-title">
+    <h2 id="sources-title">来源、许可与艺术演绎边界</h2>
+    <div id="sources-content"></div>
+    <div class="dialog-actions"><button id="btn-close-sources" type="button">关闭来源说明</button></div>
+  </dialog>
+</div>
+<script id="kanata-model" type="application/json">/*__MODEL__*/</script>
+<script id="earth-texture-b64" type="text/plain">/*__EARTH__*/</script>
+<script id="legal-data" type="application/json">/*__LEGAL__*/</script>
+<script>/*__BUNDLE__*/</script>
+</body>
+</html>

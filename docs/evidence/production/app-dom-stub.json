@@ -1,0 +1,52 @@
+{
+  "tool": "verify-dom-stub",
+  "status": "stub-passed-real-browser-pending",
+  "note": "本脚本在不启动 Chrome 的 Node 环境用最小 DOM 桩执行应用启动路径；用于捕获初始化/绑定/提示层错误，不代替真实 WebGL 与浏览器交互测试。",
+  "generatedAtUtc": "2026-12-22T12:34:56.802Z",
+  "bootError": null,
+  "appState": "error",
+  "error": {
+    "code": "webgl2-unavailable",
+    "message": "当前浏览器或图形环境无法创建 WebGL 2 上下文。请开启浏览器硬件加速、更新显卡驱动，或改用最新版 Chrome / Edge / Firefox 后重试。"
+  },
+  "dom": {
+    "totalIds": 64,
+    "helpEntries": 24,
+    "sourcesChildren": 15,
+    "sourcesMentions": {
+      "osm": true,
+      "plateau": true,
+      "kanagawa": true,
+      "polyform": true,
+      "artBoundary": true,
+      "rawStatus": true
+    },
+    "viewpointButtons": 5,
+    "mapBuilt": true,
+    "mapBounds": {
+      "minX": -48.034423000000004,
+      "maxX": 59.611541,
+      "minZ": -116.763948,
+      "maxZ": 11.334041
+    },
+    "errorOverlayHidden": false,
+    "errorTitle": "无法使用 WebGL 2",
+    "errorMessage": "当前浏览器或图形环境无法创建 WebGL 2 上下文。请开启浏览器硬件加速、更新显卡驱动，或改用最新版 Chrome / Edge / Firefox 后重试。",
+    "hudStatus": "载入失败",
+    "appDatasetError": "webgl2-unavailable"
+  },
+  "webgl2UnavailableMessageWorks": true,
+  "bootErrorNull": true,
+  "simulatedLoadError": {
+    "appState": "error",
+    "code": "simulated-load-error",
+    "title": "载入失败",
+    "message": "模拟载入失败：已注入一次场景数据读取错误，用于验证恢复入口。",
+    "canRetry": true
+  },
+  "afterRetry": {
+    "appState": "error",
+    "code": "webgl2-unavailable",
+    "title": "无法使用 WebGL 2"
+  }
+}

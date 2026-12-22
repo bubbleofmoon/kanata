@@ -1,0 +1,78 @@
+{
+  "generatedAtUtc": "2026-12-22T12:48:51.339Z",
+  "htmlSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+  "htmlBytes": 5048516,
+  "browserAutomationStatus": "ran-in-chrome",
+  "browserVersion": "159.0.8154.110",
+  "rawSource": "see-source-audit",
+  "tickets": {
+    "K7a": {
+      "source": "see-source-audit",
+      "route": "k7a-data-check.json"
+    },
+    "K7b": {
+      "views": "ran-in-chrome",
+      "source": "see-source-audit"
+    },
+    "K7c": {
+      "clean": true,
+      "repeat": true
+    },
+    "K8a": {
+      "landing": true
+    },
+    "K8b": {
+      "repeatedInput": true,
+      "resources": true
+    },
+    "K9a": {
+      "fixedViews": "ran-in-chrome"
+    },
+    "K9b": {
+      "closeup": "ran-in-chrome",
+      "review": "pending-human"
+    },
+    "K9c": {
+      "train": "ran-in-chrome",
+      "review": "pending-human"
+    },
+    "K10a": {
+      "map": "ran-in-chrome"
+    },
+    "K10b": {
+      "touchEmulation": true
+    },
+    "K11a": {
+      "fallback": true,
+      "cycles": true
+    },
+    "K11b": {
+      "desktopHigh": {
+        "fps": 30.64,
+        "p95": 33.3,
+        "targetMet": true
+      },
+      "desktopLow": {
+        "fps": 30.64,
+        "p95": 33.2,
+        "targetMet": true
+      },
+      "realPhone": "not-tested",
+      "review": "pending-human"
+    },
+    "K12a": {
+      "artifact": true,
+      "rollback": true
+    },
+    "K12b": {
+      "previewHash": true,
+      "live": "not-published"
+    }
+  },
+  "pending": [
+    "真实手机上检查触控与帧间隔",
+    "人工复核美术与连续运动",
+    "候选版本及上线窗口待负责人确认"
+  ],
+  "publicSiteChanged": false
+}

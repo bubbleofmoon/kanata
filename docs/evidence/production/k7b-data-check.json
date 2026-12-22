@@ -1,0 +1,1692 @@
+{
+  "ticket": "K7b",
+  "status": "automated-data-checks-passed-browser-four-view-screenshots-pending",
+  "generatedAtUtc": "2026-12-22T12:49:03.405Z",
+  "layerReadout": {
+    "route": {
+      "wayId": 165632713,
+      "lengthMetres": 92.546129,
+      "valid": true,
+      "bounds": {
+        "minX": -6.034423,
+        "maxX": 1.611541,
+        "minZ": -98.763948,
+        "maxZ": -6.665959
+      },
+      "units": "metre, local X east / Y vertical datum / Z south",
+      "sourceLayer": "osm-route-snapshot"
+    },
+    "terrain": {
+      "source": "Kanagawa FY2021 09md5232 0.5g",
+      "rows": 129,
+      "cols": 111,
+      "stepMetres": 2,
+      "bounds": {
+        "minX": -110,
+        "maxX": 110,
+        "minZ": -192,
+        "maxZ": 64
+      },
+      "validCells": 13467,
+      "nullCells": 852,
+      "heightRange": {
+        "min": 0.8,
+        "max": 33.1
+      }
+    },
+    "buildings": {
+      "accepted": 71,
+      "rejected": 0,
+      "requiredFieldsPresent": true,
+      "sourceTraceSample": {
+        "entityId": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "sourceId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "sourceLayer": "plateau-buildings-snapshot",
+        "sourceRecordMatches": {
+          "footprint": false,
+          "base": true,
+          "height": true
+        },
+        "footprintClosed": true,
+        "materialSlots": {
+          "wall": "summerWallWarm",
+          "roof": "summerRoofTileBrown",
+          "eave": "summerEaveDarkWood",
+          "windowFrame": "summerWindowFrame",
+          "windowGlass": "summerWindowGlassDark",
+          "curtain": "summerCurtainCream",
+          "gutter": "summerGutter",
+          "foundation": "summerConcrete"
+        }
+      },
+      "footprintClosedCount": 71,
+      "foundationsAdjustedForTerrain": [
+        {
+          "id": "building:bldg_0f2a41bc-acf8-40b3-aa9d-97b50124f125",
+          "base": 26.99,
+          "foundationY": 26.447,
+          "terrainMin": 26.7969
+        },
+        {
+          "id": "building:bldg_1850fe63-486c-41d7-8a79-c092e5ed9d32",
+          "base": 13.1,
+          "foundationY": 11.798,
+          "terrainMin": 12.1482
+        },
+        {
+          "id": "building:bldg_4aea890c-6681-4c1d-90a9-4efdc9c388e0",
+          "base": 30.34,
+          "foundationY": 29.86,
+          "terrainMin": 30.2104
+        },
+        {
+          "id": "building:bldg_573cd105-0ced-46ae-b66b-51dee6d30959",
+          "base": 23.37,
+          "foundationY": 21.911,
+          "terrainMin": 22.2608
+        },
+        {
+          "id": "building:bldg_77078b70-6127-4802-9407-d0909a172302",
+          "base": 27.38,
+          "foundationY": 26.921,
+          "terrainMin": 27.271
+        },
+        {
+          "id": "building:bldg_afa10758-fc77-4695-9c6a-fd1468d91aa9",
+          "base": 16.95,
+          "foundationY": 16.475,
+          "terrainMin": 16.8246
+        },
+        {
+          "id": "building:bldg_ba0aee24-a136-4761-868b-cc719dd4ca5e",
+          "base": 30.37,
+          "foundationY": 29.848,
+          "terrainMin": 30.1978
+        }
+      ]
+    },
+    "roads": {
+      "count": 51,
+      "kinds": [
+        "footway",
+        "path",
+        "pedestrian",
+        "residential",
+        "service",
+        "steps",
+        "tertiary",
+        "trunk",
+        "unclassified"
+      ],
+      "routeWayId": 165632713,
+      "branchWayId": 436897489,
+      "trunkWayId": 379988026
+    },
+    "rail": {
+      "primaryWayId": 1080901865,
+      "connectedWayIds": [
+        243590741,
+        1080901865,
+        631842930
+      ],
+      "baselineY": 10.3,
+      "crossing": {
+        "x": 0,
+        "z": 0,
+        "s": 923.899,
+        "distanceToAnchor": 0,
+        "index": 58
+      },
+      "gaugeMetres": 1.067,
+      "excluded": [
+        {
+          "id": 1080901866,
+          "type": "rail",
+          "reason": "parallel-unresolved-without-ortho",
+          "note": "与 631842930 共享端点但中段分离，缺少正射影像/权威核对，未纳入主轨道基准；保留记录供原始资料复核。"
+        }
+      ]
+    },
+    "coast": {
+      "wayId": 130990598,
+      "points": 13,
+      "bounds": {
+        "minX": -481.5601,
+        "maxX": 513.1418,
+        "minZ": 11.359,
+        "maxZ": 154.3422
+      }
+    },
+    "entityCount": 137,
+    "viewpoints": [
+      {
+        "index": 0,
+        "m": 0,
+        "nodeIndex": 0,
+        "bearing": 174,
+        "x": -6.034423,
+        "z": -98.763948,
+        "groundY": 20.177459,
+        "eyeY": 21.8175,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 1,
+        "m": 28.880879,
+        "nodeIndex": 1,
+        "bearing": 171,
+        "x": -4.321465,
+        "z": -69.933913,
+        "groundY": 17.49286,
+        "eyeY": 19.1329,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 2,
+        "m": 52.945419,
+        "nodeIndex": 2,
+        "bearing": 175,
+        "x": -0.982048,
+        "z": -46.102203,
+        "groundY": 15.01022,
+        "eyeY": 16.6502,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 3,
+        "m": 82.347894,
+        "nodeIndex": 3,
+        "bearing": 185,
+        "x": 1.611541,
+        "z": -16.814342,
+        "groundY": 11.829203,
+        "eyeY": 13.4692,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      },
+      {
+        "index": 4,
+        "m": 92.546129,
+        "nodeIndex": 4,
+        "bearing": 184,
+        "x": 0.604402,
+        "z": -6.665959,
+        "groundY": 10.733298,
+        "eyeY": 12.3733,
+        "source": "snapshot-candidate-bearing",
+        "note": "实验视点方向为候选值；回正固定朝向见 meta.camera.recenterBearing。"
+      }
+    ],
+    "camera": {
+      "eyeHeight": 1.64,
+      "fov": 56,
+      "near": 0.08,
+      "far": 1200,
+      "initialViewIndex": 0,
+      "recenterBearing": 175,
+      "recenterPitch": 0,
+      "maxPitchDeg": 80
+    }
+  },
+  "buildingScope": {
+    "sourceFile": "snapshot/plateau.json",
+    "sourceRecordCount": 71,
+    "acceptedCount": 71,
+    "rejectedCount": 0,
+    "snapshotScope": {
+      "description": "实验快照较大矩形范围（非原始百米圆口径）",
+      "loadedValidBuildings": 71,
+      "boundingBoxLocalMetres": {
+        "minX": -172,
+        "maxX": 141.9,
+        "minZ": -188.97,
+        "maxZ": 8.9
+      }
+    },
+    "circle100mScope": {
+      "acceptedWithinCircleCount": 32,
+      "documentedOriginalIntersectCount": 33,
+      "documentedOriginalRejectedMissingHeightCount": 1,
+      "note": "原始资料核对记录：百米圆与屋檐相交为 33 栋，其中 bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc 高度 -9999 被快照筛除。快照有效建筑中百米圆相交为 32 栋，不能以 71（快照矩形）或 33（原始圆）互作验收真值。原始文件未提供时该 33 仅作研究记录引用。",
+      "missingOriginalAbnormalBuilding": {
+        "id": "bldg_ea7d50d5-b497-4e98-8293-910d56b90cfc",
+        "documentedMeasuredHeight": -9999,
+        "documentedLod1VerticalDifference": 3,
+        "expectedDisposition": "保留缺失状态并拒收或明确标注回退依据，不把 3 米当作有效实测属性",
+        "presentInSnapshot": false,
+        "rawVerification": "pending-without-raw-gml"
+      }
+    },
+    "circlePlusRejectedReconcile": 32
+  },
+  "alignmentChecks": {
+    "maxRouteProfileVsTerrainMetres": 0.000053572249996136634,
+    "maxRouteProfileVsTerrainAt": {
+      "m": 5.9707,
+      "x": -5.6803,
+      "z": -92.8037,
+      "y": 19.674
+    },
+    "routeEndToCrossingOriginMetres": 6.693,
+    "routeEndGroundY": 10.733297949999999,
+    "railCrossingDistanceToAnchor": 0,
+    "railBaselineMatchesCrossingTerrain": true,
+    "trunkRoadNearCrossingDistanceMetres": 11.241136807725455,
+    "walkableRouteNeverOnCrossing": true
+  },
+  "crossSections": [
+    {
+      "m": 0,
+      "x": -6.034,
+      "z": -98.764,
+      "roadY": 20.177,
+      "terrainLeft5m": 22.22049657752558,
+      "terrainLeft3m": 20.831708408405987,
+      "terrainRight3m": 20.29021770709771,
+      "terrainRight5m": 20.645244053448895,
+      "buildingsWithin30m": 4
+    },
+    {
+      "m": 10,
+      "x": -5.441,
+      "z": -88.782,
+      "roadY": 19.278,
+      "terrainLeft5m": 22.21861098069428,
+      "terrainLeft3m": 19.920883487922353,
+      "terrainRight3m": 20.03224359977484,
+      "terrainRight5m": 22.961911164950983,
+      "buildingsWithin30m": 2
+    },
+    {
+      "m": 28.881,
+      "x": -4.321,
+      "z": -69.934,
+      "roadY": 17.493,
+      "terrainLeft5m": 21.350572075943113,
+      "terrainLeft3m": 18.68663127324898,
+      "terrainRight3m": 18.349959980837134,
+      "terrainRight5m": 20.976659293055373,
+      "buildingsWithin30m": 2
+    },
+    {
+      "m": 40,
+      "x": -2.778,
+      "z": -58.922,
+      "roadY": 16.392,
+      "terrainLeft5m": 18.231847959554187,
+      "terrainLeft3m": 16.328473098827583,
+      "terrainRight3m": 16.443492980246106,
+      "terrainRight5m": 16.67889615077508,
+      "buildingsWithin30m": 2
+    },
+    {
+      "m": 52.945,
+      "x": -0.982,
+      "z": -46.102,
+      "roadY": 15.01,
+      "terrainLeft5m": 16.07902143133901,
+      "terrainLeft3m": 15.082275016009634,
+      "terrainRight3m": 14.955280392412844,
+      "terrainRight5m": 15.05426921238119,
+      "buildingsWithin30m": 2
+    },
+    {
+      "m": 58,
+      "x": -0.536,
+      "z": -41.067,
+      "roadY": 14.46,
+      "terrainLeft5m": 15.572225069928578,
+      "terrainLeft3m": 14.542260770246381,
+      "terrainRight3m": 14.433195483878576,
+      "terrainRight5m": 14.473053740683934,
+      "buildingsWithin30m": 3
+    },
+    {
+      "m": 70,
+      "x": 0.522,
+      "z": -29.114,
+      "roadY": 13.067,
+      "terrainLeft5m": 13.141362037192184,
+      "terrainLeft3m": 13.098350069742912,
+      "terrainRight3m": 13.054740583234082,
+      "terrainRight5m": 13.431226230641375,
+      "buildingsWithin30m": 2
+    },
+    {
+      "m": 82.348,
+      "x": 1.612,
+      "z": -16.814,
+      "roadY": 11.828,
+      "terrainLeft5m": 11.967213980596584,
+      "terrainLeft3m": 11.811061005584682,
+      "terrainRight3m": 11.985591234271787,
+      "terrainRight5m": 12.204092907611788,
+      "buildingsWithin30m": 1
+    },
+    {
+      "m": 92.546,
+      "x": 0.604,
+      "z": -6.666,
+      "roadY": 10.733,
+      "terrainLeft5m": 10.826735120981791,
+      "terrainLeft3m": 10.715269409321929,
+      "terrainRight3m": 10.733177281944222,
+      "terrainRight5m": 11.809588283874811,
+      "buildingsWithin30m": 1
+    }
+  ],
+  "independentReadout": {
+    "tool": "read-model",
+    "modelFile": "production\\dist\\model.json",
+    "modelSha256": "b600d0127dd6fcd6eb6afc0e0317695d360c50eb8628ec415f1ed3024a36c44a",
+    "schema": "kanata-production-model/1",
+    "units": {
+      "horizontal": "metre",
+      "vertical": "Kanagawa FY2021 ground grid, Tokyo Bay mean sea level (Tokyo Peil)",
+      "axes": "X=east(+), Y=up(elevation), Z=south(+)",
+      "lonLatOrder": "input arrays are [longitude, latitude]"
+    },
+    "layers": {
+      "route": {
+        "sourceLayer": "osm-route-snapshot",
+        "wayId": 165632713,
+        "valid": true,
+        "lengthMetres": 92.546129,
+        "bounds": {
+          "minX": -6.034423,
+          "maxX": 1.611541,
+          "minZ": -98.763948,
+          "maxZ": -6.665959
+        },
+        "start": {
+          "index": 0,
+          "m": 0,
+          "lon": 139.5020223,
+          "lat": 35.3074913,
+          "x": -6.034423,
+          "z": -98.763948,
+          "wayPointIndex": 7,
+          "nodeId": null,
+          "nodeIdProvenance": "unavailable-in-snapshot",
+          "terrainHeight": 20.177459,
+          "y": 20.177459
+        },
+        "end": {
+          "index": 4,
+          "m": 92.546129,
+          "lon": 139.5020987,
+          "lat": 35.3066614,
+          "x": 0.604402,
+          "z": -6.665959,
+          "wayPointIndex": 3,
+          "nodeId": null,
+          "nodeIdProvenance": "unavailable-in-snapshot",
+          "terrainHeight": 10.733298,
+          "y": 10.733298
+        },
+        "elevations": {
+          "start": 20.177459,
+          "end": 10.733298
+        },
+        "nodeIdProvenance": "snapshot-lacks-original-osm-node-ids"
+      },
+      "terrain": {
+        "sourceLayer": "kanagawa-terrain-snapshot",
+        "stepMetres": 2,
+        "rows": 129,
+        "cols": 111,
+        "bounds": {
+          "minX": -110,
+          "maxX": 110,
+          "minZ": -192,
+          "maxZ": 64
+        },
+        "heightRangeMetres": {
+          "min": 0.8,
+          "max": 33.1
+        },
+        "validCells": 13467,
+        "nullCells": 852,
+        "nullRanges": [
+          {
+            "row": 114,
+            "colMin": 0,
+            "colMax": 13,
+            "count": 14
+          },
+          {
+            "row": 115,
+            "colMin": 0,
+            "colMax": 18,
+            "count": 19
+          },
+          {
+            "row": 116,
+            "colMin": 0,
+            "colMax": 24,
+            "count": 25
+          },
+          {
+            "row": 117,
+            "colMin": 0,
+            "colMax": 34,
+            "count": 35
+          },
+          {
+            "row": 118,
+            "colMin": 0,
+            "colMax": 40,
+            "count": 41
+          },
+          {
+            "row": 119,
+            "colMin": 0,
+            "colMax": 47,
+            "count": 48
+          },
+          {
+            "row": 120,
+            "colMin": 0,
+            "colMax": 50,
+            "count": 51
+          },
+          {
+            "row": 121,
+            "colMin": 0,
+            "colMax": 54,
+            "count": 55
+          },
+          {
+            "row": 122,
+            "colMin": 0,
+            "colMax": 57,
+            "count": 58
+          },
+          {
+            "row": 123,
+            "colMin": 0,
+            "colMax": 65,
+            "count": 66
+          },
+          {
+            "row": 124,
+            "colMin": 0,
+            "colMax": 72,
+            "count": 73
+          },
+          {
+            "row": 125,
+            "colMin": 0,
+            "colMax": 78,
+            "count": 79
+          },
+          {
+            "row": 126,
+            "colMin": 0,
+            "colMax": 86,
+            "count": 87
+          },
+          {
+            "row": 127,
+            "colMin": 0,
+            "colMax": 95,
+            "count": 96
+          },
+          {
+            "row": 128,
+            "colMin": 0,
+            "colMax": 104,
+            "count": 105
+          }
+        ]
+      },
+      "buildings": {
+        "sourceLayer": "plateau-buildings-snapshot",
+        "acceptedCount": 71,
+        "rejectedCount": 0,
+        "heights": {
+          "min": 3,
+          "max": 16.4
+        },
+        "bases": {
+          "min": 9.48,
+          "max": 31.88
+        },
+        "footprintsClosed": true,
+        "origin": "snapshot/plateau.json"
+      },
+      "roads": {
+        "count": 51,
+        "kinds": [
+          "footway",
+          "path",
+          "pedestrian",
+          "residential",
+          "service",
+          "steps",
+          "tertiary",
+          "trunk",
+          "unclassified"
+        ],
+        "bounds": {
+          "minX": -642.2454,
+          "maxX": 752.6368,
+          "minZ": -541.9253,
+          "maxZ": 139.2933
+        }
+      },
+      "rail": {
+        "primaryWayId": 1080901865,
+        "connectedWayIds": [
+          243590741,
+          1080901865,
+          631842930
+        ],
+        "baselineY": 10.3,
+        "crossing": {
+          "x": 0,
+          "z": 0,
+          "s": 923.899,
+          "distanceToAnchor": 0,
+          "index": 58
+        },
+        "gaugeMetres": 1.067,
+        "bounds": {
+          "minX": -837.4545729438287,
+          "maxX": 342.9302956001811,
+          "minZ": -212.68449560861336,
+          "maxZ": 42.278841541556176
+        },
+        "excluded": [
+          {
+            "id": 1080901866,
+            "type": "rail",
+            "reason": "parallel-unresolved-without-ortho",
+            "note": "与 631842930 共享端点但中段分离，缺少正射影像/权威核对，未纳入主轨道基准；保留记录供原始资料复核。"
+          }
+        ]
+      },
+      "coast": {
+        "wayId": 130990598,
+        "points": 13,
+        "bounds": {
+          "minX": -481.5601,
+          "maxX": 513.1418,
+          "minZ": 11.359,
+          "maxZ": 154.3422
+        }
+      }
+    },
+    "viewpoints": [
+      {
+        "index": 0,
+        "m": 0,
+        "x": -6.034423,
+        "z": -98.763948,
+        "groundY": 20.177459,
+        "eyeY": 21.8175,
+        "bearing": 174,
+        "source": "snapshot-candidate-bearing"
+      },
+      {
+        "index": 1,
+        "m": 28.880879,
+        "x": -4.321465,
+        "z": -69.933913,
+        "groundY": 17.49286,
+        "eyeY": 19.1329,
+        "bearing": 171,
+        "source": "snapshot-candidate-bearing"
+      },
+      {
+        "index": 2,
+        "m": 52.945419,
+        "x": -0.982048,
+        "z": -46.102203,
+        "groundY": 15.01022,
+        "eyeY": 16.6502,
+        "bearing": 175,
+        "source": "snapshot-candidate-bearing"
+      },
+      {
+        "index": 3,
+        "m": 82.347894,
+        "x": 1.611541,
+        "z": -16.814342,
+        "groundY": 11.829203,
+        "eyeY": 13.4692,
+        "bearing": 185,
+        "source": "snapshot-candidate-bearing"
+      },
+      {
+        "index": 4,
+        "m": 92.546129,
+        "x": 0.604402,
+        "z": -6.665959,
+        "groundY": 10.733298,
+        "eyeY": 12.3733,
+        "bearing": 184,
+        "source": "snapshot-candidate-bearing"
+      }
+    ],
+    "camera": {
+      "eyeHeight": 1.64,
+      "fov": 56,
+      "near": 0.08,
+      "far": 1200,
+      "initialViewIndex": 0,
+      "recenterBearing": 175,
+      "recenterPitch": 0,
+      "maxPitchDeg": 80
+    },
+    "materialCategories": [
+      "building-interior",
+      "building-roof",
+      "building-trim",
+      "building-wall",
+      "building-window",
+      "crossing",
+      "distant",
+      "rail",
+      "retaining-wall",
+      "roadside",
+      "roadside-prop",
+      "train",
+      "utility",
+      "vegetation",
+      "water"
+    ],
+    "sampleCount": 11,
+    "samples": [
+      {
+        "id": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "sourceId": "bldg_02c68924-9429-4939-ab7f-676971c24e81",
+        "type": "building",
+        "subtype": null,
+        "geometryClass": "source-footprint-extrusion",
+        "source": "source-layer",
+        "sourceLayer": "plateau-buildings-snapshot",
+        "rule": "facade-v1",
+        "seed": 1918154945,
+        "slots": {
+          "wall": {
+            "key": "summerWallWarm",
+            "category": "building-wall",
+            "source": "procedural-rule",
+            "label": "暖米色外壁",
+            "whiteColor": "#e3e0d8",
+            "summerColor": "#f0d6b1"
+          },
+          "roof": {
+            "key": "summerRoofTileBrown",
+            "category": "building-roof",
+            "source": "procedural-rule",
+            "label": "棕灰瓦屋面",
+            "whiteColor": "#d6d3cb",
+            "summerColor": "#a67d61"
+          },
+          "eave": {
+            "key": "summerEaveDarkWood",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "深色檐口",
+            "whiteColor": "#d2d0ca",
+            "summerColor": "#8a6850"
+          },
+          "windowFrame": {
+            "key": "summerWindowFrame",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "窗框",
+            "whiteColor": "#d2d0cb",
+            "summerColor": "#f5f1e6"
+          },
+          "windowGlass": {
+            "key": "summerWindowGlassDark",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "深色窗玻璃",
+            "whiteColor": "#dad9d4",
+            "summerColor": "#4f88a6"
+          },
+          "curtain": {
+            "key": "summerCurtainCream",
+            "category": "building-interior",
+            "source": "art-interpretation",
+            "label": "米色窗帘",
+            "whiteColor": "#d8d6d0",
+            "summerColor": "#f3ead4"
+          },
+          "gutter": {
+            "key": "summerGutter",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "檐沟与落水管",
+            "whiteColor": "#cfcdc8",
+            "summerColor": "#707a80"
+          },
+          "foundation": {
+            "key": "summerConcrete",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "路缘与排水盖",
+            "whiteColor": "#d8d6cf",
+            "summerColor": "#c8c5ba"
+          }
+        },
+        "defaultSlots": {
+          "wall": {
+            "key": "summerWallCream",
+            "category": "building-wall",
+            "source": "procedural-rule",
+            "label": "灰白住宅外壁",
+            "whiteColor": "#e4e1da",
+            "summerColor": "#f4ead7"
+          },
+          "roof": {
+            "key": "summerRoofTileBrown",
+            "category": "building-roof",
+            "source": "procedural-rule",
+            "label": "棕灰瓦屋面",
+            "whiteColor": "#d6d3cb",
+            "summerColor": "#a67d61"
+          },
+          "eave": {
+            "key": "summerEaveDarkWood",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "深色檐口",
+            "whiteColor": "#d2d0ca",
+            "summerColor": "#8a6850"
+          },
+          "windowFrame": {
+            "key": "summerWindowFrame",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "窗框",
+            "whiteColor": "#d2d0cb",
+            "summerColor": "#f5f1e6"
+          },
+          "windowGlass": {
+            "key": "summerWindowGlassDark",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "深色窗玻璃",
+            "whiteColor": "#dad9d4",
+            "summerColor": "#4f88a6"
+          },
+          "curtain": {
+            "key": "summerCurtainCream",
+            "category": "building-interior",
+            "source": "art-interpretation",
+            "label": "米色窗帘",
+            "whiteColor": "#d8d6d0",
+            "summerColor": "#f3ead4"
+          },
+          "gutter": {
+            "key": "summerGutter",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "檐沟与落水管",
+            "whiteColor": "#cfcdc8",
+            "summerColor": "#707a80"
+          },
+          "foundation": {
+            "key": "summerConcrete",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "路缘与排水盖",
+            "whiteColor": "#d8d6cf",
+            "summerColor": "#c8c5ba"
+          }
+        },
+        "overrides": [
+          {
+            "target": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+            "slot": "wall",
+            "material": "summerWallWarm",
+            "previousMaterial": "summerWallCream",
+            "note": "58 米试段可见住宅改为暖米色外墙的人工校正样例，保留稳定 ID 与默认规则结果。",
+            "author": "kanata-production-ds",
+            "date": "2026-12-22",
+            "applied": true
+          }
+        ]
+      },
+      {
+        "id": "building:bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "sourceId": "bldg_aa9db5fa-2164-46f1-95cb-c2a50ee34499",
+        "type": "building",
+        "subtype": null,
+        "geometryClass": "source-footprint-extrusion",
+        "source": "source-layer",
+        "sourceLayer": "plateau-buildings-snapshot",
+        "rule": "facade-v1",
+        "seed": 4081481043,
+        "slots": {
+          "wall": {
+            "key": "summerWallSage",
+            "category": "building-wall",
+            "source": "procedural-rule",
+            "label": "浅灰绿外壁",
+            "whiteColor": "#e2e0da",
+            "summerColor": "#c9d7c3"
+          },
+          "roof": {
+            "key": "summerRoofSlate",
+            "category": "building-roof",
+            "source": "procedural-rule",
+            "label": "深灰瓦屋面",
+            "whiteColor": "#d7d4cd",
+            "summerColor": "#7a8d9c"
+          },
+          "eave": {
+            "key": "summerEaveDarkWood",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "深色檐口",
+            "whiteColor": "#d2d0ca",
+            "summerColor": "#8a6850"
+          },
+          "windowFrame": {
+            "key": "summerWindowFrame",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "窗框",
+            "whiteColor": "#d2d0cb",
+            "summerColor": "#f5f1e6"
+          },
+          "windowGlass": {
+            "key": "summerWindowGlassDark",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "深色窗玻璃",
+            "whiteColor": "#dad9d4",
+            "summerColor": "#4f88a6"
+          },
+          "curtain": {
+            "key": "summerCurtainCream",
+            "category": "building-interior",
+            "source": "art-interpretation",
+            "label": "米色窗帘",
+            "whiteColor": "#d8d6d0",
+            "summerColor": "#f3ead4"
+          },
+          "gutter": {
+            "key": "summerGutter",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "檐沟与落水管",
+            "whiteColor": "#cfcdc8",
+            "summerColor": "#707a80"
+          },
+          "foundation": {
+            "key": "summerConcrete",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "路缘与排水盖",
+            "whiteColor": "#d8d6cf",
+            "summerColor": "#c8c5ba"
+          }
+        },
+        "defaultSlots": {
+          "wall": {
+            "key": "summerWallSage",
+            "category": "building-wall",
+            "source": "procedural-rule",
+            "label": "浅灰绿外壁",
+            "whiteColor": "#e2e0da",
+            "summerColor": "#c9d7c3"
+          },
+          "roof": {
+            "key": "summerRoofSlate",
+            "category": "building-roof",
+            "source": "procedural-rule",
+            "label": "深灰瓦屋面",
+            "whiteColor": "#d7d4cd",
+            "summerColor": "#7a8d9c"
+          },
+          "eave": {
+            "key": "summerEaveDarkWood",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "深色檐口",
+            "whiteColor": "#d2d0ca",
+            "summerColor": "#8a6850"
+          },
+          "windowFrame": {
+            "key": "summerWindowFrame",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "窗框",
+            "whiteColor": "#d2d0cb",
+            "summerColor": "#f5f1e6"
+          },
+          "windowGlass": {
+            "key": "summerWindowGlassDark",
+            "category": "building-window",
+            "source": "procedural-rule",
+            "label": "深色窗玻璃",
+            "whiteColor": "#dad9d4",
+            "summerColor": "#4f88a6"
+          },
+          "curtain": {
+            "key": "summerCurtainCream",
+            "category": "building-interior",
+            "source": "art-interpretation",
+            "label": "米色窗帘",
+            "whiteColor": "#d8d6d0",
+            "summerColor": "#f3ead4"
+          },
+          "gutter": {
+            "key": "summerGutter",
+            "category": "building-trim",
+            "source": "procedural-rule",
+            "label": "檐沟与落水管",
+            "whiteColor": "#cfcdc8",
+            "summerColor": "#707a80"
+          },
+          "foundation": {
+            "key": "summerConcrete",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "路缘与排水盖",
+            "whiteColor": "#d8d6cf",
+            "summerColor": "#c8c5ba"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "wall:east:01",
+        "sourceId": null,
+        "type": "wall",
+        "subtype": null,
+        "geometryClass": "rule-generated-retaining-wall",
+        "source": "art-rule",
+        "sourceLayer": null,
+        "rule": "retaining-wall-v1",
+        "seed": 2135728411,
+        "slots": {
+          "body": {
+            "key": "summerConcreteWall",
+            "category": "retaining-wall",
+            "source": "procedural-rule",
+            "label": "混凝土挡墙",
+            "whiteColor": "#d9d7d0",
+            "summerColor": "#c9c6bb"
+          },
+          "cap": {
+            "key": "summerConcreteDark",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "深色路缘",
+            "whiteColor": "#cfcdc7",
+            "summerColor": "#8c8a82"
+          }
+        },
+        "defaultSlots": {
+          "body": {
+            "key": "summerConcreteWall",
+            "category": "retaining-wall",
+            "source": "procedural-rule",
+            "label": "混凝土挡墙",
+            "whiteColor": "#d9d7d0",
+            "summerColor": "#c9c6bb"
+          },
+          "cap": {
+            "key": "summerConcreteDark",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "深色路缘",
+            "whiteColor": "#cfcdc7",
+            "summerColor": "#8c8a82"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "wall:west:01",
+        "sourceId": null,
+        "type": "wall",
+        "subtype": null,
+        "geometryClass": "rule-generated-retaining-wall",
+        "source": "art-rule",
+        "sourceLayer": null,
+        "rule": "retaining-wall-v1",
+        "seed": 182730353,
+        "slots": {
+          "body": {
+            "key": "summerStoneWall",
+            "category": "retaining-wall",
+            "source": "procedural-rule",
+            "label": "块石挡墙",
+            "whiteColor": "#d6d4cd",
+            "summerColor": "#a09a8b"
+          },
+          "cap": {
+            "key": "summerConcreteDark",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "深色路缘",
+            "whiteColor": "#cfcdc7",
+            "summerColor": "#8c8a82"
+          }
+        },
+        "defaultSlots": {
+          "body": {
+            "key": "summerStoneWall",
+            "category": "retaining-wall",
+            "source": "procedural-rule",
+            "label": "块石挡墙",
+            "whiteColor": "#d6d4cd",
+            "summerColor": "#a09a8b"
+          },
+          "cap": {
+            "key": "summerConcreteDark",
+            "category": "roadside",
+            "source": "art-interpretation",
+            "label": "深色路缘",
+            "whiteColor": "#cfcdc7",
+            "summerColor": "#8c8a82"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "veg:hydrangea:01",
+        "sourceId": null,
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "geometryClass": "rule-generated-cluster",
+        "source": "art-rule",
+        "sourceLayer": null,
+        "rule": "hydrangea-v1",
+        "seed": 1516100154,
+        "slots": {
+          "leaf": {
+            "key": "summerLeafGreen",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "绣球与树叶",
+            "whiteColor": "#dddcd7",
+            "summerColor": "#5d9e4d"
+          },
+          "leafDeep": {
+            "key": "summerLeafDeep",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "深绿叶",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#3f7a45"
+          },
+          "flower": {
+            "key": "summerHydrangeaPink",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "粉色绣球",
+            "whiteColor": "#ddddd8",
+            "summerColor": "#e39bb8"
+          },
+          "pot": {
+            "key": "summerPot",
+            "category": "roadside-prop",
+            "source": "art-rule",
+            "label": "陶盆",
+            "whiteColor": "#d1cfc9",
+            "summerColor": "#b77e5f"
+          }
+        },
+        "defaultSlots": {
+          "leaf": {
+            "key": "summerLeafGreen",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "绣球与树叶",
+            "whiteColor": "#dddcd7",
+            "summerColor": "#5d9e4d"
+          },
+          "leafDeep": {
+            "key": "summerLeafDeep",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "深绿叶",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#3f7a45"
+          },
+          "flower": {
+            "key": "summerHydrangeaPink",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "粉色绣球",
+            "whiteColor": "#ddddd8",
+            "summerColor": "#e39bb8"
+          },
+          "pot": {
+            "key": "summerPot",
+            "category": "roadside-prop",
+            "source": "art-rule",
+            "label": "陶盆",
+            "whiteColor": "#d1cfc9",
+            "summerColor": "#b77e5f"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "veg:hydrangea:pot-01",
+        "sourceId": null,
+        "type": "vegetation",
+        "subtype": "hydrangea",
+        "geometryClass": "rule-generated-cluster",
+        "source": "art-rule",
+        "sourceLayer": null,
+        "rule": "hydrangea-v1",
+        "seed": 1875024964,
+        "slots": {
+          "leaf": {
+            "key": "summerLeafGreen",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "绣球与树叶",
+            "whiteColor": "#dddcd7",
+            "summerColor": "#5d9e4d"
+          },
+          "leafDeep": {
+            "key": "summerLeafDeep",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "深绿叶",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#3f7a45"
+          },
+          "flower": {
+            "key": "summerHydrangeaBlue",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "蓝色绣球",
+            "whiteColor": "#ddddd8",
+            "summerColor": "#7d9fe0"
+          },
+          "pot": {
+            "key": "summerPot",
+            "category": "roadside-prop",
+            "source": "art-rule",
+            "label": "陶盆",
+            "whiteColor": "#d1cfc9",
+            "summerColor": "#b77e5f"
+          }
+        },
+        "defaultSlots": {
+          "leaf": {
+            "key": "summerLeafGreen",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "绣球与树叶",
+            "whiteColor": "#dddcd7",
+            "summerColor": "#5d9e4d"
+          },
+          "leafDeep": {
+            "key": "summerLeafDeep",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "深绿叶",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#3f7a45"
+          },
+          "flower": {
+            "key": "summerHydrangeaBlue",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "蓝色绣球",
+            "whiteColor": "#ddddd8",
+            "summerColor": "#7d9fe0"
+          },
+          "pot": {
+            "key": "summerPot",
+            "category": "roadside-prop",
+            "source": "art-rule",
+            "label": "陶盆",
+            "whiteColor": "#d1cfc9",
+            "summerColor": "#b77e5f"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "veg:tree:04",
+        "sourceId": null,
+        "type": "vegetation",
+        "subtype": "tree",
+        "geometryClass": "rule-generated-tree",
+        "source": "art-rule",
+        "sourceLayer": null,
+        "rule": "street-tree-v1",
+        "seed": 479148237,
+        "slots": {
+          "trunk": {
+            "key": "summerTrunk",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "树干",
+            "whiteColor": "#d2d0ca",
+            "summerColor": "#7a604c"
+          },
+          "leaf": {
+            "key": "summerLeafGreen",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "绣球与树叶",
+            "whiteColor": "#dddcd7",
+            "summerColor": "#5d9e4d"
+          },
+          "leafDeep": {
+            "key": "summerLeafDeep",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "深绿叶",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#3f7a45"
+          }
+        },
+        "defaultSlots": {
+          "trunk": {
+            "key": "summerTrunk",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "树干",
+            "whiteColor": "#d2d0ca",
+            "summerColor": "#7a604c"
+          },
+          "leaf": {
+            "key": "summerLeafGreen",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "绣球与树叶",
+            "whiteColor": "#dddcd7",
+            "summerColor": "#5d9e4d"
+          },
+          "leafDeep": {
+            "key": "summerLeafDeep",
+            "category": "vegetation",
+            "source": "art-rule",
+            "label": "深绿叶",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#3f7a45"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "prop:vending:01",
+        "sourceId": null,
+        "type": "prop",
+        "subtype": "vending-machine",
+        "geometryClass": "art-procedural-prop",
+        "source": "art-interpretation",
+        "sourceLayer": null,
+        "rule": "roadside-props-v1",
+        "seed": 3803667290,
+        "slots": {
+          "body": {
+            "key": "summerVendingRed",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "红色售货机机身",
+            "whiteColor": "#d5d3cd",
+            "summerColor": "#d8483d"
+          },
+          "recess": {
+            "key": "summerVendingDark",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "售货机取货口",
+            "whiteColor": "#cac8c3",
+            "summerColor": "#333b40"
+          },
+          "lightbox": {
+            "key": "summerVendingLight",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "售货机灯箱与商品",
+            "whiteColor": "#dedcd6",
+            "summerColor": "#fff4d6"
+          },
+          "productA": {
+            "key": "summerVendingProductA",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "商品色块 A",
+            "whiteColor": "#d7d5cf",
+            "summerColor": "#e4695a"
+          },
+          "productB": {
+            "key": "summerVendingProductB",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "商品色块 B",
+            "whiteColor": "#d7d5cf",
+            "summerColor": "#5a9bcf"
+          },
+          "productC": {
+            "key": "summerVendingProductC",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "商品色块 C",
+            "whiteColor": "#d7d5cf",
+            "summerColor": "#f0cb55"
+          }
+        },
+        "defaultSlots": {
+          "body": {
+            "key": "summerVendingRed",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "红色售货机机身",
+            "whiteColor": "#d5d3cd",
+            "summerColor": "#d8483d"
+          },
+          "recess": {
+            "key": "summerVendingDark",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "售货机取货口",
+            "whiteColor": "#cac8c3",
+            "summerColor": "#333b40"
+          },
+          "lightbox": {
+            "key": "summerVendingLight",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "售货机灯箱与商品",
+            "whiteColor": "#dedcd6",
+            "summerColor": "#fff4d6"
+          },
+          "productA": {
+            "key": "summerVendingProductA",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "商品色块 A",
+            "whiteColor": "#d7d5cf",
+            "summerColor": "#e4695a"
+          },
+          "productB": {
+            "key": "summerVendingProductB",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "商品色块 B",
+            "whiteColor": "#d7d5cf",
+            "summerColor": "#5a9bcf"
+          },
+          "productC": {
+            "key": "summerVendingProductC",
+            "category": "roadside-prop",
+            "source": "art-interpretation",
+            "label": "商品色块 C",
+            "whiteColor": "#d7d5cf",
+            "summerColor": "#f0cb55"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "prop:crossing:01",
+        "sourceId": null,
+        "type": "crossing",
+        "subtype": null,
+        "geometryClass": "crossing-assembly-on-rail-benchmark",
+        "source": "art-interpretation",
+        "sourceLayer": "osm-route-snapshot",
+        "rule": "crossing-timeline-v1",
+        "seed": 3487516218,
+        "slots": {
+          "post": {
+            "key": "summerPoleGray",
+            "category": "utility",
+            "source": "art-rule",
+            "label": "电线杆",
+            "whiteColor": "#d3d1cb",
+            "summerColor": "#a5a199"
+          },
+          "yellow": {
+            "key": "summerCrossingYellow",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "道口黄黑涂装",
+            "whiteColor": "#d6d4ce",
+            "summerColor": "#f2c63f"
+          },
+          "black": {
+            "key": "summerCrossingBlack",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "道口黑色涂装",
+            "whiteColor": "#c9c7c2",
+            "summerColor": "#3a3d3e"
+          },
+          "lamp": {
+            "key": "summerSignalRed",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "警示红灯",
+            "whiteColor": "#d9d7d1",
+            "summerColor": "#ff5a48"
+          },
+          "dark": {
+            "key": "summerSignalDark",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "信号暗面",
+            "whiteColor": "#cdcbc6",
+            "summerColor": "#3f4547"
+          }
+        },
+        "defaultSlots": {
+          "post": {
+            "key": "summerPoleGray",
+            "category": "utility",
+            "source": "art-rule",
+            "label": "电线杆",
+            "whiteColor": "#d3d1cb",
+            "summerColor": "#a5a199"
+          },
+          "yellow": {
+            "key": "summerCrossingYellow",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "道口黄黑涂装",
+            "whiteColor": "#d6d4ce",
+            "summerColor": "#f2c63f"
+          },
+          "black": {
+            "key": "summerCrossingBlack",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "道口黑色涂装",
+            "whiteColor": "#c9c7c2",
+            "summerColor": "#3a3d3e"
+          },
+          "lamp": {
+            "key": "summerSignalRed",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "警示红灯",
+            "whiteColor": "#d9d7d1",
+            "summerColor": "#ff5a48"
+          },
+          "dark": {
+            "key": "summerSignalDark",
+            "category": "crossing",
+            "source": "art-interpretation",
+            "label": "信号暗面",
+            "whiteColor": "#cdcbc6",
+            "summerColor": "#3f4547"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "prop:train:01",
+        "sourceId": null,
+        "type": "train",
+        "subtype": null,
+        "geometryClass": "two-car-train-on-rail",
+        "source": "art-interpretation",
+        "sourceLayer": "osm-route-snapshot",
+        "rule": "enoden-two-car-v1",
+        "seed": 388970078,
+        "slots": {
+          "green": {
+            "key": "summerTrainGreen",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车绿色车身",
+            "whiteColor": "#d8d6d0",
+            "summerColor": "#3f9a68"
+          },
+          "cream": {
+            "key": "summerTrainCream",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车米色腰线",
+            "whiteColor": "#dfddd7",
+            "summerColor": "#f4ecd5"
+          },
+          "roof": {
+            "key": "summerTrainRoof",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车车顶",
+            "whiteColor": "#cfcdc8",
+            "summerColor": "#aab4b7"
+          },
+          "glass": {
+            "key": "summerTrainGlass",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车车窗",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#4f829d"
+          },
+          "interior": {
+            "key": "summerTrainInterior",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "车厢内色块",
+            "whiteColor": "#d5d3cd",
+            "summerColor": "#d8c39c"
+          },
+          "wheel": {
+            "key": "summerRailSteel",
+            "category": "rail",
+            "source": "procedural-rule",
+            "label": "钢轨",
+            "whiteColor": "#c8c7c2",
+            "summerColor": "#8a9298"
+          }
+        },
+        "defaultSlots": {
+          "green": {
+            "key": "summerTrainGreen",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车绿色车身",
+            "whiteColor": "#d8d6d0",
+            "summerColor": "#3f9a68"
+          },
+          "cream": {
+            "key": "summerTrainCream",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车米色腰线",
+            "whiteColor": "#dfddd7",
+            "summerColor": "#f4ecd5"
+          },
+          "roof": {
+            "key": "summerTrainRoof",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车车顶",
+            "whiteColor": "#cfcdc8",
+            "summerColor": "#aab4b7"
+          },
+          "glass": {
+            "key": "summerTrainGlass",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "电车车窗",
+            "whiteColor": "#d8d7d2",
+            "summerColor": "#4f829d"
+          },
+          "interior": {
+            "key": "summerTrainInterior",
+            "category": "train",
+            "source": "art-interpretation",
+            "label": "车厢内色块",
+            "whiteColor": "#d5d3cd",
+            "summerColor": "#d8c39c"
+          },
+          "wheel": {
+            "key": "summerRailSteel",
+            "category": "rail",
+            "source": "procedural-rule",
+            "label": "钢轨",
+            "whiteColor": "#c8c7c2",
+            "summerColor": "#8a9298"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "water:sea",
+        "sourceId": null,
+        "type": "water",
+        "subtype": null,
+        "geometryClass": "procedural-sea-plane",
+        "source": "art-interpretation",
+        "sourceLayer": null,
+        "rule": "summer-sea-sky-v1",
+        "seed": 3106337420,
+        "slots": {
+          "surface": {
+            "key": "summerSea",
+            "category": "water",
+            "source": "art-interpretation",
+            "label": "相模湾海面",
+            "whiteColor": "#d2d5d6",
+            "summerColor": "#2f8fc4"
+          }
+        },
+        "defaultSlots": {
+          "surface": {
+            "key": "summerSea",
+            "category": "water",
+            "source": "art-interpretation",
+            "label": "相模湾海面",
+            "whiteColor": "#d2d5d6",
+            "summerColor": "#2f8fc4"
+          }
+        },
+        "overrides": []
+      }
+    ],
+    "overrides": {
+      "applied": [
+        {
+          "target": "building:bldg_02c68924-9429-4939-ab7f-676971c24e81",
+          "slot": "wall",
+          "material": "summerWallWarm",
+          "previousMaterial": "summerWallCream",
+          "note": "58 米试段可见住宅改为暖米色外墙的人工校正样例，保留稳定 ID 与默认规则结果。",
+          "author": "kanata-production-ds",
+          "date": "2026-12-22",
+          "applied": true
+        }
+      ],
+      "stale": []
+    }
+  }
+}

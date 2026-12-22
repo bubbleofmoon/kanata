@@ -1,0 +1,839 @@
+{
+  "schema": 1,
+  "reconstruction": {
+    "status": "ok",
+    "usable": true,
+    "way": {
+      "id": 165632713,
+      "version": 17,
+      "timestamp": "2024-02-25T00:26:57Z",
+      "changeset": 147874973,
+      "user": "nao000",
+      "uid": 9715628,
+      "tags": {
+        "highway": "tertiary",
+        "source": "Bing"
+      },
+      "nodeCount": 30,
+      "nodeIds": [
+        3833365708,
+        3937309158,
+        3937261506,
+        3937277730,
+        4347526786,
+        4347526780,
+        6717865188,
+        6282054869,
+        1771721435,
+        1771721503,
+        1771721512,
+        1771721571,
+        1771721578,
+        1771721589,
+        3045347812,
+        1771721619,
+        6718284636,
+        3045347830,
+        1771721661,
+        6718284637,
+        1771721694,
+        6738057342,
+        1771721724,
+        6738057344,
+        6741508576,
+        1771721729,
+        1771721760,
+        1771721769,
+        3045347929,
+        9896186211
+      ]
+    },
+    "crossing": {
+      "osmNodeId": 3937261506,
+      "lat": 35.3066013,
+      "lon": 139.5020923,
+      "version": 10,
+      "timestamp": "2025-01-28T00:47:31Z",
+      "tags": {
+        "crossing:barrier": "full",
+        "crossing:bell": "yes",
+        "crossing:light": "yes",
+        "name": "スラムダンク登場する場所",
+        "name:en": "Level crossing from Slam Dunk's opening theme",
+        "name:it": "Passaggio a livello della sigla di Slam Dunk",
+        "name:zh": "灌籃高手場景",
+        "official_name": "鎌倉高校前1号踏切",
+        "railway": "level_crossing",
+        "source": "KSJ2",
+        "tourism": "attraction",
+        "wheelchair": "yes",
+        "wikidata": "Q119693119"
+      },
+      "x": 0.0,
+      "z": -0.0,
+      "role": "道口原点，在可走终点之外"
+    },
+    "crossingInExpectedRoute": false,
+    "observedSequence": [
+      6282054869,
+      6717865188,
+      4347526780,
+      4347526786,
+      3937277730
+    ],
+    "points": [
+      {
+        "order": 0,
+        "osmNodeId": 6282054869,
+        "lat": 35.3074913,
+        "lon": 139.5020223,
+        "version": 1,
+        "timestamp": "2019-02-16T01:41:13Z",
+        "x": -6.035672347425134,
+        "z": -98.75407557541621,
+        "mGrid": 0.0,
+        "mGeodesic": 0.0,
+        "downhillBearingDeg": 176.59866046111574,
+        "snapshotViewBearingCandidate": 174,
+        "viewBearingDeltaDeg": 2.598660461115742,
+        "rawBilinearHeight": 20.227286746962925,
+        "rawBilinearSample": {
+          "status": "ok",
+          "height": 20.227286746962925,
+          "reason": null,
+          "missingCells": [],
+          "corners": [
+            {
+              "i": 1743,
+              "j": 554,
+              "weight": 0.27286746962926234,
+              "easting": -30128.25,
+              "northing": -76777.25,
+              "x": -6.043714958366763,
+              "z": -99.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 20.3,
+              "flag": 1
+            },
+            {
+              "i": 1744,
+              "j": 554,
+              "weight": 0.0044608881697163535,
+              "easting": -30127.75,
+              "northing": -76777.25,
+              "x": -5.543714958366763,
+              "z": -99.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 20.2,
+              "flag": 1
+            },
+            {
+              "i": 1743,
+              "j": 555,
+              "weight": 0.7110473084874789,
+              "easting": -30128.25,
+              "northing": -76777.75,
+              "x": -6.043714958366763,
+              "z": -98.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 20.2,
+              "flag": 1
+            },
+            {
+              "i": 1744,
+              "j": 555,
+              "weight": 0.011624333713542429,
+              "easting": -30127.75,
+              "northing": -76777.75,
+              "x": -5.543714958366763,
+              "z": -98.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 20.2,
+              "flag": 1
+            }
+          ],
+          "x": -6.035672347425134,
+          "z": -98.75407557541621
+        },
+        "snapshotReferenceHeight": 20.177299013577997,
+        "snapshotReferenceStreetHeight": 20.187299445227545,
+        "verticalDiffRawMinusSnapshot": 0.04998773338492768,
+        "snapshotReproducedAtSimpleCoords": 20.177299013577997,
+        "snapshotAtPrimaryCoords": 20.176518683765103,
+        "planarDeltaVsReference": {
+          "dx": -0.005244943991275619,
+          "dz": 0.009509335179487266,
+          "distance": 0.0108598753688729
+        },
+        "sourceTrace": {
+          "layer": "road",
+          "sourceId": "osm-way-165632713",
+          "sourceFile": "production/.scratch/raw/osm-way-165632713.json",
+          "sourceRecord": "way/165632713 node/6282054869",
+          "license": "ODbL 1.0",
+          "attribution": "© OpenStreetMap contributors",
+          "terrainVersion": "Kanagawa FY2021 09MD5232 0.5g"
+        }
+      },
+      {
+        "order": 1,
+        "osmNodeId": 6717865188,
+        "lat": 35.3072315,
+        "lon": 139.5020422,
+        "version": 1,
+        "timestamp": "2019-08-17T07:24:09Z",
+        "x": -4.322347539240582,
+        "z": -69.9269224585878,
+        "mGrid": 28.87802345589827,
+        "mGeodesic": 28.880588564969454,
+        "downhillBearingDeg": 172.0220413376617,
+        "snapshotViewBearingCandidate": 171,
+        "viewBearingDeltaDeg": 1.0220413376617046,
+        "rawBilinearHeight": 17.462302212414215,
+        "rawBilinearSample": {
+          "status": "ok",
+          "height": 17.462302212414215,
+          "reason": null,
+          "missingCells": [],
+          "corners": [
+            {
+              "i": 1746,
+              "j": 612,
+              "weight": 0.3471885247824332,
+              "easting": -30126.75,
+              "northing": -76806.25,
+              "x": -4.543714958366763,
+              "z": -70.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 17.5,
+              "flag": 1
+            },
+            {
+              "i": 1747,
+              "j": 612,
+              "weight": 0.27583359935971996,
+              "easting": -30126.25,
+              "northing": -76806.25,
+              "x": -4.043714958366763,
+              "z": -70.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 17.5,
+              "flag": 1
+            },
+            {
+              "i": 1746,
+              "j": 613,
+              "weight": 0.21007663696520354,
+              "easting": -30126.75,
+              "northing": -76806.75,
+              "x": -4.543714958366763,
+              "z": -69.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 17.4,
+              "flag": 1
+            },
+            {
+              "i": 1747,
+              "j": 613,
+              "weight": 0.16690123889264327,
+              "easting": -30126.25,
+              "northing": -76806.75,
+              "x": -4.043714958366763,
+              "z": -69.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 17.4,
+              "flag": 1
+            }
+          ],
+          "x": -4.322347539240582,
+          "z": -69.9269224585878
+        },
+        "snapshotReferenceHeight": 17.492837647527264,
+        "snapshotReferenceStreetHeight": 17.502837963621857,
+        "verticalDiffRawMinusSnapshot": -0.030535435113048237,
+        "snapshotReproducedAtSimpleCoords": 17.492837647527264,
+        "snapshotAtPrimaryCoords": 17.49210333671758,
+        "planarDeltaVsReference": {
+          "dx": -0.0037248162032241794,
+          "dz": 0.006738313078798797,
+          "distance": 0.00769929340236572
+        },
+        "sourceTrace": {
+          "layer": "road",
+          "sourceId": "osm-way-165632713",
+          "sourceFile": "production/.scratch/raw/osm-way-165632713.json",
+          "sourceRecord": "way/165632713 node/6717865188",
+          "license": "ODbL 1.0",
+          "attribution": "© OpenStreetMap contributors",
+          "terrainVersion": "Kanagawa FY2021 09MD5232 0.5g"
+        }
+      },
+      {
+        "order": 2,
+        "osmNodeId": 4347526780,
+        "lat": 35.3070168,
+        "lon": 139.5020798,
+        "version": 2,
+        "timestamp": "2019-08-17T07:24:09Z",
+        "x": -0.9827013842113956,
+        "z": -46.0975940014323,
+        "mGrid": 52.94023721855531,
+        "mGeodesic": 52.94493971092598,
+        "downhillBearingDeg": 174.93820669592995,
+        "snapshotViewBearingCandidate": 175,
+        "viewBearingDeltaDeg": -0.06179330407005068,
+        "rawBilinearHeight": 15.0,
+        "rawBilinearSample": {
+          "status": "ok",
+          "height": 15.0,
+          "reason": null,
+          "missingCells": [],
+          "corners": [
+            {
+              "i": 1753,
+              "j": 660,
+              "weight": 0.8466864733453776,
+              "easting": -30123.25,
+              "northing": -76830.25,
+              "x": -1.0437149583667633,
+              "z": -46.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 15.0,
+              "flag": 0
+            },
+            {
+              "i": 1754,
+              "j": 660,
+              "weight": 0.1176787364857801,
+              "easting": -30122.75,
+              "northing": -76830.25,
+              "x": -0.5437149583667633,
+              "z": -46.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 15.0,
+              "flag": 1
+            },
+            {
+              "i": 1753,
+              "j": 661,
+              "weight": 0.03128637834388705,
+              "easting": -30123.25,
+              "northing": -76830.75,
+              "x": -1.0437149583667633,
+              "z": -45.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 15.0,
+              "flag": 1
+            },
+            {
+              "i": 1754,
+              "j": 661,
+              "weight": 0.004348411824955253,
+              "easting": -30122.75,
+              "northing": -76830.75,
+              "x": -0.5437149583667633,
+              "z": -45.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 15.0,
+              "flag": 1
+            }
+          ],
+          "x": -0.9827013842113956,
+          "z": -46.0975940014323
+        },
+        "snapshotReferenceHeight": 15.01019281627838,
+        "snapshotReferenceStreetHeight": 15.0201930404397,
+        "verticalDiffRawMinusSnapshot": -0.01019281627837998,
+        "snapshotReproducedAtSimpleCoords": 15.01019281627838,
+        "snapshotAtPrimaryCoords": 15.00975940014323,
+        "planarDeltaVsReference": {
+          "dx": -0.002622298697727121,
+          "dz": 0.004334161351486898,
+          "distance": 0.005065708744176287
+        },
+        "sourceTrace": {
+          "layer": "road",
+          "sourceId": "osm-way-165632713",
+          "sourceFile": "production/.scratch/raw/osm-way-165632713.json",
+          "sourceRecord": "way/165632713 node/4347526780",
+          "license": "ODbL 1.0",
+          "attribution": "© OpenStreetMap contributors",
+          "terrainVersion": "Kanagawa FY2021 09MD5232 0.5g"
+        }
+      },
+      {
+        "order": 3,
+        "osmNodeId": 4347526786,
+        "lat": 35.3067529,
+        "lon": 139.5021094,
+        "version": 1,
+        "timestamp": "2016-08-12T15:37:01Z",
+        "x": 1.6112267732460168,
+        "z": -16.81266053611762,
+        "mGrid": 82.33982550400512,
+        "mGeodesic": 82.3471395544718,
+        "downhillBearingDeg": 185.6670475972152,
+        "snapshotViewBearingCandidate": 185,
+        "viewBearingDeltaDeg": 0.6670475972152019,
+        "rawBilinearHeight": 11.83944982792018,
+        "rawBilinearSample": {
+          "status": "ok",
+          "height": 11.83944982792018,
+          "reason": null,
+          "missingCells": [],
+          "corners": [
+            {
+              "i": 1758,
+              "j": 718,
+              "weight": 0.2722497862062209,
+              "easting": -30120.75,
+              "northing": -76859.25,
+              "x": 1.4562850416332367,
+              "z": -17.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 11.9,
+              "flag": 1
+            },
+            {
+              "i": 1759,
+              "j": 718,
+              "weight": 0.12224849299557722,
+              "easting": -30120.25,
+              "northing": -76859.25,
+              "x": 1.9562850416332367,
+              "z": -17.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 11.9,
+              "flag": 0
+            },
+            {
+              "i": 1758,
+              "j": 719,
+              "weight": 0.4178667505682188,
+              "easting": -30120.75,
+              "northing": -76859.75,
+              "x": 1.4562850416332367,
+              "z": -16.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 11.8,
+              "flag": 1
+            },
+            {
+              "i": 1759,
+              "j": 719,
+              "weight": 0.18763497022998304,
+              "easting": -30120.25,
+              "northing": -76859.75,
+              "x": 1.9562850416332367,
+              "z": -16.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 11.8,
+              "flag": 1
+            }
+          ],
+          "x": 1.6112267732460168,
+          "z": -16.81266053611762
+        },
+        "snapshotReferenceHeight": 11.82921356885291,
+        "snapshotReferenceStreetHeight": 11.839213272959064,
+        "verticalDiffRawMinusSnapshot": 0.01023625906726977,
+        "snapshotReproducedAtSimpleCoords": 11.82921356885291,
+        "snapshotAtPrimaryCoords": 11.829092881940234,
+        "planarDeltaVsReference": {
+          "dx": -0.0011187337211358006,
+          "dz": 0.001465521841851114,
+          "distance": 0.0018437243307363052
+        },
+        "sourceTrace": {
+          "layer": "road",
+          "sourceId": "osm-way-165632713",
+          "sourceFile": "production/.scratch/raw/osm-way-165632713.json",
+          "sourceRecord": "way/165632713 node/4347526786",
+          "license": "ODbL 1.0",
+          "attribution": "© OpenStreetMap contributors",
+          "terrainVersion": "Kanagawa FY2021 09MD5232 0.5g"
+        }
+      },
+      {
+        "order": 4,
+        "osmNodeId": 3937277730,
+        "lat": 35.3066614,
+        "lon": 139.5020987,
+        "version": 2,
+        "timestamp": "2019-07-14T10:06:51Z",
+        "x": 0.6042786360776518,
+        "z": -6.665292534409673,
+        "mGrid": 92.53703207801514,
+        "mGeodesic": 92.54525194860697,
+        "downhillBearingDeg": 185.6670475972152,
+        "snapshotViewBearingCandidate": 184,
+        "viewBearingDeltaDeg": 1.667047597215202,
+        "rawBilinearHeight": 10.79002377242141,
+        "rawBilinearSample": {
+          "status": "ok",
+          "height": 10.79002377242141,
+          "reason": null,
+          "missingCells": [],
+          "corners": [
+            {
+              "i": 1756,
+              "j": 738,
+              "weight": 0.07023392021888364,
+              "easting": -30121.75,
+              "northing": -76869.25,
+              "x": 0.4562850416332367,
+              "z": -7.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 10.7,
+              "flag": 1
+            },
+            {
+              "i": 1757,
+              "j": 738,
+              "weight": 0.029528355567022595,
+              "easting": -30121.25,
+              "northing": -76869.25,
+              "x": 0.9562850416332367,
+              "z": -7.11541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 10.7,
+              "flag": 1
+            },
+            {
+              "i": 1756,
+              "j": 739,
+              "weight": 0.6337788908922862,
+              "easting": -30121.75,
+              "northing": -76869.75,
+              "x": 0.4562850416332367,
+              "z": -6.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 10.8,
+              "flag": 1
+            },
+            {
+              "i": 1757,
+              "j": 739,
+              "weight": 0.26645883332180753,
+              "easting": -30121.25,
+              "northing": -76869.75,
+              "x": 0.9562850416332367,
+              "z": -6.61541139651672,
+              "valid": true,
+              "reason": null,
+              "rawValue": 10.8,
+              "flag": 1
+            }
+          ],
+          "x": 0.6042786360776518,
+          "z": -6.665292534409673
+        },
+        "snapshotReferenceHeight": 10.73329378187302,
+        "snapshotReferenceStreetHeight": 10.743293784084457,
+        "verticalDiffRawMinusSnapshot": 0.056729990548390674,
+        "snapshotReproducedAtSimpleCoords": 10.73329378187302,
+        "snapshotAtPrimaryCoords": 10.733264626720484,
+        "planarDeltaVsReference": {
+          "dx": -0.0004400711968574056,
+          "dz": 0.0005831030507392754,
+          "distance": 0.0007305284567249652
+        },
+        "sourceTrace": {
+          "layer": "road",
+          "sourceId": "osm-way-165632713",
+          "sourceFile": "production/.scratch/raw/osm-way-165632713.json",
+          "sourceRecord": "way/165632713 node/3937277730",
+          "license": "ODbL 1.0",
+          "attribution": "© OpenStreetMap contributors",
+          "terrainVersion": "Kanagawa FY2021 09MD5232 0.5g"
+        }
+      }
+    ],
+    "lengthGridMetres": 92.53703207801514,
+    "lengthGeodesicMetres": 92.54525194860697,
+    "lengthSnapshotSimpleLocalMetres": 92.54560596748617,
+    "lengthProductionGeoLocalMetres": 92.54612902322344,
+    "referenceLengthMetres": 92.54560596748617,
+    "differenceGridVsReferenceMetres": -0.008573889471023222,
+    "differenceGeodesicVsReferenceMetres": -0.0003540188791930632,
+    "differenceSnapshotSimpleVsReferenceMetres": 0.0,
+    "differenceProductionGeoLocalVsReferenceMetres": 0.0005230557372755129,
+    "note": "EPSG:6677 网格坐标长度含 k0=0.9999 比例；GRS80 测地线长度与既有参照约 92.546 米独立吻合到亚毫米。"
+  },
+  "projectionComparison": {
+    "primary": "EPSG:6677 局部米制（X 东、Z 南）",
+    "snapshotSimpleLocal": {
+      "formula": "examples/kamakura/src/geo.js 简化公式",
+      "pathMatchesRawLonLat": true,
+      "lengthMetres": 92.54560596748617,
+      "differenceVsReferenceMetres": 0.0
+    },
+    "productionGeoReplica": {
+      "lengthMetres": 92.54612902322344,
+      "differenceVsReferenceMetres": 0.0005230557372755129,
+      "note": "局部长度接近参照，但绝对坐标与 EPSG:6677 存在偏差，见 sources.json 投影检查。"
+    },
+    "planarDeltaVsSnapshotReference": {
+      "maxDistanceMetres": 0.0108598753688729,
+      "worstNode": {
+        "order": 0,
+        "nodeId": 6282054869,
+        "dx": -0.005244943991275619,
+        "dz": 0.009509335179487266,
+        "distance": 0.0108598753688729
+      },
+      "perNode": [
+        {
+          "order": 0,
+          "nodeId": 6282054869,
+          "dx": -0.005244943991275619,
+          "dz": 0.009509335179487266,
+          "distance": 0.0108598753688729
+        },
+        {
+          "order": 1,
+          "nodeId": 6717865188,
+          "dx": -0.0037248162032241794,
+          "dz": 0.006738313078798797,
+          "distance": 0.00769929340236572
+        },
+        {
+          "order": 2,
+          "nodeId": 4347526780,
+          "dx": -0.002622298697727121,
+          "dz": 0.004334161351486898,
+          "distance": 0.005065708744176287
+        },
+        {
+          "order": 3,
+          "nodeId": 4347526786,
+          "dx": -0.0011187337211358006,
+          "dz": 0.001465521841851114,
+          "distance": 0.0018437243307363052
+        },
+        {
+          "order": 4,
+          "nodeId": 3937277730,
+          "dx": -0.0004400711968574056,
+          "dz": 0.0005831030507392754,
+          "distance": 0.0007305284567249652
+        }
+      ]
+    },
+    "verticalDeltaVsSnapshotReference": {
+      "maxAbsDiffMetres": 0.056729990548390674,
+      "worst": {
+        "order": 4,
+        "nodeId": 3937277730,
+        "rawBilinear": 10.79002377242141,
+        "snapshotReference": 10.73329378187302,
+        "diff": 0.056729990548390674
+      },
+      "perNode": [
+        {
+          "order": 0,
+          "nodeId": 6282054869,
+          "rawBilinear": 20.227286746962925,
+          "snapshotReference": 20.177299013577997,
+          "diff": 0.04998773338492768
+        },
+        {
+          "order": 1,
+          "nodeId": 6717865188,
+          "rawBilinear": 17.462302212414215,
+          "snapshotReference": 17.492837647527264,
+          "diff": -0.030535435113048237
+        },
+        {
+          "order": 2,
+          "nodeId": 4347526780,
+          "rawBilinear": 15.0,
+          "snapshotReference": 15.01019281627838,
+          "diff": -0.01019281627837998
+        },
+        {
+          "order": 3,
+          "nodeId": 4347526786,
+          "rawBilinear": 11.83944982792018,
+          "snapshotReference": 11.82921356885291,
+          "diff": 0.01023625906726977
+        },
+        {
+          "order": 4,
+          "nodeId": 3937277730,
+          "rawBilinear": 10.79002377242141,
+          "snapshotReference": 10.73329378187302,
+          "diff": 0.056729990548390674
+        }
+      ],
+      "note": "原始 0.5 米格网严格双线性与参照 2 米快照采样（简化局部坐标）分列；不声称相等。"
+    }
+  },
+  "snapshotReproduction": {
+    "snapshotTerrainReferenceMatchesGeographyJson": true,
+    "snapshotViewBearings": [
+      {
+        "index": 0,
+        "bearing": 174
+      },
+      {
+        "index": 1,
+        "bearing": 171
+      },
+      {
+        "index": 2,
+        "bearing": 175
+      },
+      {
+        "index": 3,
+        "bearing": 185
+      },
+      {
+        "index": 4,
+        "bearing": 184
+      }
+    ],
+    "viewBearingsNote": "既有视点方向为候选值，运行时回正约 175°；下表保留原值与下坡切向差值。"
+  },
+  "reorderTest": {
+    "description": "打乱 OSM elements 数组与节点存储顺序，保留 way.nodes 连接顺序",
+    "canonicalEqual": true,
+    "canonicalHashBefore": "394144cbd4c54d1cac7e975618fdfdd9beb61bf533375e46a4060ac2e3009764",
+    "canonicalHashAfter": "394144cbd4c54d1cac7e975618fdfdd9beb61bf533375e46a4060ac2e3009764",
+    "lengthGridMetresAfter": 92.53703207801514
+  },
+  "brokenTests": {
+    "brokenLink": {
+      "mutation": "副本 way.nodes 删除节点 4347526780",
+      "status": "broken",
+      "usable": false,
+      "errors": [
+        {
+          "code": "route-node-missing-from-way",
+          "routeIndex": 2,
+          "nodeId": 4347526780
+        },
+        {
+          "code": "broken-route-link",
+          "firstBrokenSegment": 1,
+          "fromNodeId": 6717865188,
+          "toNodeId": 4347526780,
+          "reason": "node-missing-from-way"
+        },
+        {
+          "code": "route-sequence-mismatch",
+          "observed": [
+            6282054869,
+            6717865188,
+            4347526786,
+            3937277730
+          ],
+          "expected": [
+            6282054869,
+            6717865188,
+            4347526780,
+            4347526786,
+            3937277730
+          ]
+        }
+      ],
+      "brokenLinks": [
+        {
+          "routeSegment": 1,
+          "fromNodeId": 6717865188,
+          "toNodeId": 4347526780,
+          "reason": "node-missing-from-way",
+          "fromWayIndex": 5,
+          "toWayIndex": null
+        },
+        {
+          "routeSegment": 2,
+          "fromNodeId": 4347526780,
+          "toNodeId": 4347526786,
+          "reason": "node-missing-from-way",
+          "fromWayIndex": null,
+          "toWayIndex": 4
+        }
+      ]
+    },
+    "missingNodeRecord": {
+      "mutation": "副本 elements 删除节点 4347526780 记录，保留 way 引用",
+      "status": "broken",
+      "usable": false,
+      "errors": [
+        {
+          "code": "missing-node-record",
+          "routeIndex": 2,
+          "nodeId": 4347526780
+        }
+      ],
+      "brokenLinks": []
+    }
+  },
+  "profileTable": [
+    {
+      "order": 0,
+      "osmNodeId": 6282054869,
+      "mGeodesic": 0.0,
+      "mGrid": 0.0,
+      "rawBilinearHeight": 20.227286746962925,
+      "snapshotReferenceHeight": 20.177299013577997,
+      "verticalDiffRawMinusSnapshot": 0.04998773338492768
+    },
+    {
+      "order": 1,
+      "osmNodeId": 6717865188,
+      "mGeodesic": 28.880588564969454,
+      "mGrid": 28.87802345589827,
+      "rawBilinearHeight": 17.462302212414215,
+      "snapshotReferenceHeight": 17.492837647527264,
+      "verticalDiffRawMinusSnapshot": -0.030535435113048237
+    },
+    {
+      "order": 2,
+      "osmNodeId": 4347526780,
+      "mGeodesic": 52.94493971092598,
+      "mGrid": 52.94023721855531,
+      "rawBilinearHeight": 15.0,
+      "snapshotReferenceHeight": 15.01019281627838,
+      "verticalDiffRawMinusSnapshot": -0.01019281627837998
+    },
+    {
+      "order": 3,
+      "osmNodeId": 4347526786,
+      "mGeodesic": 82.3471395544718,
+      "mGrid": 82.33982550400512,
+      "rawBilinearHeight": 11.83944982792018,
+      "snapshotReferenceHeight": 11.82921356885291,
+      "verticalDiffRawMinusSnapshot": 0.01023625906726977
+    },
+    {
+      "order": 4,
+      "osmNodeId": 3937277730,
+      "mGeodesic": 92.54525194860697,
+      "mGrid": 92.53703207801514,
+      "rawBilinearHeight": 10.79002377242141,
+      "snapshotReferenceHeight": 10.73329378187302,
+      "verticalDiffRawMinusSnapshot": 0.056729990548390674
+    }
+  ]
+}
