@@ -2,11 +2,13 @@
 
 2026-12-20 核对。按眼下要解决的问题选一行，再进相应笔记查版本、来源、授权与验证范围。这里只收录候选，未安装第三方技能、导入 Unity 包或购买资产。
 
-2026-12-22 已将后续方向单列为 [18 张待评估工单](../tickets/README.md#candidates)。优先看[已有授权角色的动作](../tickets/candidates/C02.md)、[原创角色建模](../tickets/candidates/C01.md)、[正射影像与高程](../tickets/candidates/C09.md)、[街景覆盖](../tickets/candidates/C11.md)。这些试验均未启动。首轮双地图转换与套用风格已列在[执行工单](../tickets/README.md#maps)。
+2026-12-22 已将后续方向单列为 [18 张待评估工单](../tickets/README.md#candidates)。优先看[已有授权角色的动作](../tickets/candidates/C02.md)、[原创角色建模](../tickets/candidates/C01.md)、[正射影像与高程](../tickets/candidates/C09.md)、[街景覆盖](../tickets/candidates/C11.md)。首轮结果包含自制输入与覆盖不足的停止记录，详见[试制核对表](../evidence/README.md)。首轮双地图转换与套用风格已列在[执行工单](../tickets/README.md#maps)。
 
 **当前分工**　[桜沢駅](../../examples/sakura/README.md)承载首次取物、选择和交付试验。[日坂](../../examples/kamakura/README.md)用来检查换地图后能否保留地形和街道。两者共用美术方法，地点、人物和任务各自指定。[决策记录](../adr/0004-map-and-style.md)解释为什么把地图转换和风格化分开。
 
 ## 先知道哪些部分已验证
+
+- **独立人物风格。** [开源着色器调研](character-shaders.md)对照了 Three.js、Unity 与 Blender 路线。[角色着色室](../../examples/character-style/README.md)已复用 ToonLab 脸影与 pixiv MToon，风格参数和各模型的部位映射分开导入导出。
 
 - **角色与展示工具。** [复用清单与三个 GLB 的结构检查](showcase-reuse.md)记录 Orbit 的实际动作回读、DeepFish 可分发的片段范围、VRoid 与 VRMA 试验路径，以及 B 站工作室的格式与尺度限制。尚未接入街区。
 - **地图。** 把日坂主路旋转 90° 后，沿单一坐标轴求街心的算法有 624 / 2,001 个样点偏差超过一米。下次换地图先做[旋转对照](map-to-scene.md#从白模到大地图)。

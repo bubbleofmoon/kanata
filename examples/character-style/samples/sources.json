@@ -1,0 +1,30 @@
+[
+  {
+    "file": "idle.vrma",
+    "url": "https://raw.githubusercontent.com/ekza-space/ekza-studio/0dc9309967654fc28bf8a351edc00450797f30cf/apps/web/public/library/animations/idle.vrma",
+    "bytes": 76084,
+    "sha256": "6bbf67e1cdc90a2d73ec8d589791ed5a6a3b1fa10bf70a91576ee69e22e46b74",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "walk.vrma",
+    "url": "https://raw.githubusercontent.com/ekza-space/ekza-studio/0dc9309967654fc28bf8a351edc00450797f30cf/apps/web/public/library/animations/walk.vrma",
+    "bytes": 33760,
+    "sha256": "fe13b79059636797a30bf1be82bc3e13e9f9af1baa135b0a4cde456d8d7e98c0",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "run.vrma",
+    "url": "https://raw.githubusercontent.com/ekza-space/ekza-studio/0dc9309967654fc28bf8a351edc00450797f30cf/apps/web/public/library/animations/run.vrma",
+    "bytes": 30884,
+    "sha256": "29f57b2e80c5dc14101e292c038efc75b379b01320aa4ba1ad2a2ef4bab46f7a",
+    "license": "CC0-1.0"
+  },
+  {
+    "file": "orbit.glb",
+    "url": "https://raw.githubusercontent.com/founden-bot/almighty-orbit-threejs/5551c78635c0f3703109cfeb42fc88346da70e80/public/models/orbit.glb",
+    "bytes": 112728,
+    "sha256": "4b8e774c2a8d9c415b08be881a484f3fb62b9dd3109198a1e816807470434c55",
+    "license": "MIT"
+  }
+]

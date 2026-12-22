@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "sunset",
+  "name": "暮色",
+  "shadow": "#87719e",
+  "sun": "#ffd6ac",
+  "edge": "#ffac60",
+  "ink": "#382038",
+  "skinShade": "#d2787b",
+  "hairShine": "#ffb787",
+  "threshold": 0.33,
+  "softness": 0.095,
+  "depth": 0.83,
+  "saturation": 1.08,
+  "highlight": 0.76,
+  "outline": 1.02,
+  "rim": 0.82,
+  "exposure": 1.31
+}

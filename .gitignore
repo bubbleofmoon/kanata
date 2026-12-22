@@ -6,3 +6,10 @@ dist/
 Thumbs.db
 *.log
 test-results/
+__pycache__/
+*.pyc
+/generation/unity/KanataGenerator/Library/
+/generation/unity/KanataGenerator/Logs/
+/generation/unity/KanataGenerator/UserSettings/
+/generation/unity/KanataGenerator/Temp/
+/generation/unity/KanataGenerator/Obj/

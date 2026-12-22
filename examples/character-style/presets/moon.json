@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "moon",
+  "name": "月白",
+  "shadow": "#53639a",
+  "sun": "#b5d7ff",
+  "edge": "#7fefff",
+  "ink": "#131d3c",
+  "skinShade": "#ca9db6",
+  "hairShine": "#9fbcff",
+  "threshold": 0.13,
+  "softness": 0.018,
+  "depth": 0.86,
+  "saturation": 0.78,
+  "highlight": 0.74,
+  "outline": 1.7,
+  "rim": 0.96,
+  "exposure": 1.09
+}

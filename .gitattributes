@@ -4,3 +4,16 @@
 /examples/kamakura/src/index.html text eol=lf
 /examples/sakura/src/index.html text eol=crlf
 /examples/baselines/*.html binary
+/examples/character-style/** text=auto eol=lf
+/examples/character-style/samples/*.glb binary
+/examples/character-style/samples/*.vrma binary
+/production/** text=auto eol=lf
+/production/inputs/assets/*.webp binary
+/generation/** text=auto eol=lf
+/lab/** text=auto eol=lf
+/docs/evidence/**/*.png binary
+/docs/evidence/**/*.webp binary
+/docs/evidence/**/*.mp4 binary
+/docs/evidence/**/*.json text eol=lf
+/docs/evidence/**/*.csv text eol=lf
+/tools/preview/** text eol=lf

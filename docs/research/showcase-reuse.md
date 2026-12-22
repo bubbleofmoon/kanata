@@ -80,7 +80,7 @@
 
 ## 角色受光参考 · KKS Chara Studio
 
-**检索名待确认。** 暂未核实 `endfieldkatsu` 是哪一个项目的正式名称。最接近的公开资料是塔罗斯菌的[前瞻演示](https://www.bilibili.com/video/BV11tat6zEfb/)与[后续测试](https://www.bilibili.com/video/BV1oxaB6QEt7/)。作者说明在 KKS Chara Studio 录制，项目不附游戏角色或贴图。[MuelDash 的英文演示说明](https://www.youtube.com/watch?v=K5HFi11HgLI)列出当时的 EndFieldStudio 0.9.43 和 EndField.Shader.CharacterNPR 0.71.0，描述了面部受光、头发高光、分材质表现和轮廓。这些是演示说明中的版本与效果，尚未核实两位发布者是否指同一发行包。
+**已确认参考方向为 EndfieldKatsu 的人物光影。** [开源替代与网页实测](character-shaders.md)分开记录了直接复用部分和独立实现部分。对应的公开资料有塔罗斯菌的[前瞻演示](https://www.bilibili.com/video/BV11tat6zEfb/)与[后续测试](https://www.bilibili.com/video/BV1oxaB6QEt7/)。作者说明在 KKS Chara Studio 录制，项目不附游戏角色或贴图。[MuelDash 的英文演示说明](https://www.youtube.com/watch?v=K5HFi11HgLI)列出当时的 EndFieldStudio 0.9.43 和 EndField.Shader.CharacterNPR 0.71.0，描述了面部受光、头发高光、分材质表现和轮廓。这些是演示说明中的版本与效果，尚未核实两位发布者是否指同一发行包。
 
 **可借鉴的部分**　把面部、头发、服装拆开观察。下表供 [#52 原创角色](../tickets/candidates/C01.md) 回读时选用，复拍可借用 [#67](../tickets/candidates/C16.md) 的机位记录。使用自己的模型和贴图，固定姿势、曝光与镜头，每次只改变一项。
 

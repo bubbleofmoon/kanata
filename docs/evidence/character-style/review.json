@@ -1,0 +1,90 @@
+{
+  "browser": "159.0.8154.110",
+  "network": [],
+  "errors": [],
+  "checks": [
+    "Desktop controls and face-bake coverage",
+    "Three distinct palettes; paused pose and camera remain fixed; source image restored",
+    "Left and right face illumination switches; split comparison",
+    "Image and JSON export; valid template round trip; malformed template rejected",
+    "Independent material map import, assignment and mismatch rejection on GLB",
+    "VRM native MToon and outline, VRMA, external resource rejection, switch back",
+    "390x844 emulated touch, palette, framing, light sweep and role dialog",
+    "No console errors or external HTTP requests"
+  ],
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "sample": {
+    "frames": 9,
+    "azimuth": -58,
+    "turn": -0.15,
+    "mode": "styled",
+    "view": "half",
+    "action": 0,
+    "t": 0.2804999999999995,
+    "id": "daylight",
+    "slots": 267,
+    "unrecognized": 0,
+    "nativeMToon": 0,
+    "face": true,
+    "covered": 11653,
+    "actor": "sample",
+    "programs": 12,
+    "calls": 249,
+    "materials": {
+      "geometries": 269,
+      "textures": 7
+    },
+    "angle": [
+      0,
+      1.420144674137929,
+      2.3393614224137376
+    ],
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "rgbDelta": {
+    "daylight": 7.1038,
+    "warm": 3.6014,
+    "moon": 8.9157,
+    "restore": 0.0076
+  },
+  "cheekGreenDifference": [
+    54,
+    -65
+  ],
+  "vrm": {
+    "frames": 225,
+    "azimuth": -58,
+    "turn": 0,
+    "mode": "styled",
+    "view": "full",
+    "action": 0,
+    "t": 0.14720000000000072,
+    "id": "sunset",
+    "slots": 3,
+    "unrecognized": 0,
+    "nativeMToon": 2,
+    "face": true,
+    "covered": 12372,
+    "actor": "vrm",
+    "programs": 16,
+    "calls": 5,
+    "materials": {
+      "geometries": 271,
+      "textures": 8
+    },
+    "angle": [
+      0,
+      1.06347324241949,
+      4.311385100812093
+    ],
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "shortSample": {
+    "sampleFrames": 72,
+    "meanFps": 30.8,
+    "p50Ms": 32.3,
+    "p95Ms": 34.5,
+    "calls": 249
+  },
+  "pass": true
+}

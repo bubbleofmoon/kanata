@@ -1,0 +1,118 @@
+{
+  "browser": "159.0.8154.110",
+  "runs": [
+    {
+      "joints": 24,
+      "finite": true,
+      "moving": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes",
+        "hairTailA",
+        "hairTailB",
+        "hairTailC"
+      ],
+      "frames": 30,
+      "clip": "idle"
+    },
+    {
+      "joints": 24,
+      "finite": true,
+      "moving": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes",
+        "hairTailA",
+        "hairTailB",
+        "hairTailC"
+      ],
+      "frames": 30,
+      "clip": "walk"
+    },
+    {
+      "joints": 24,
+      "finite": true,
+      "moving": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes",
+        "hairTailA",
+        "hairTailB",
+        "hairTailC"
+      ],
+      "frames": 30,
+      "clip": "run"
+    },
+    {
+      "clip": "Idle",
+      "samples": 60,
+      "changedJoints": 6
+    },
+    {
+      "clip": "Wave",
+      "samples": 60,
+      "changedJoints": 3
+    },
+    {
+      "clip": "Idle",
+      "samples": 60,
+      "changedJoints": 6
+    }
+  ],
+  "errors": [],
+  "network": []
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "daylight",
+  "name": "晴空",
+  "shadow": "#9ea8d3",
+  "sun": "#fff1cf",
+  "edge": "#93e5ec",
+  "ink": "#1b2438",
+  "skinShade": "#f69d87",
+  "hairShine": "#91d5ec",
+  "threshold": 0.21,
+  "softness": 0.052,
+  "depth": 0.76,
+  "saturation": 1.1,
+  "highlight": 0.65,
+  "outline": 1.18,
+  "rim": 0.42,
+  "exposure": 1.13
+}
