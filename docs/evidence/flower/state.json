@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "name": "train-cycle",
+      "ok": true,
+      "detail": {
+        "moving": 3162,
+        "open": 890,
+        "across": 743
+      }
+    },
+    {
+      "name": "blocks-and-tour",
+      "ok": true,
+      "detail": {
+        "blocks": 106,
+        "tourFrames": 3258
+      }
+    },
+    {
+      "name": "routes-and-zones",
+      "ok": true,
+      "detail": {
+        "STREET_TO_COUNTER": 4,
+        "COUNTER_TO_BENCH": 10,
+        "COUNTER_TO_PLATFORM": 12,
+        "BENCH_TO_PLATFORM": 10,
+        "PLATFORM_TO_BENCH": 10
+      }
+    },
+    {
+      "name": "flower-model",
+      "ok": true,
+      "detail": "single bouquet, locked recipient, single delivery, distinct letters"
+    },
+    {
+      "name": "flower-ui-state-machine",
+      "ok": true,
+      "detail": {
+        "toasts": 1,
+        "clears": 13,
+        "panels": [
+          "pick",
+          "letter",
+          "confirm"
+        ]
+      }
+    },
+    {
+      "name": "artifact-and-wiring",
+      "ok": true,
+      "detail": {
+        "htmlBytes": 615964,
+        "ids": 32
+      }
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "ok": true,
+  "browser": "not run in Node check"
+}

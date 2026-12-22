@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "model": "deepseek-flash",
+  "startedAt": "2026-12-22T11:58:51.172Z",
+  "offline": true,
+  "standalone": "examples\\sakura\\.scratch\\flower-standalone\\Sakurazawa.html",
+  "steps": [
+    {
+      "name": "desktop-keyboard-two-rounds",
+      "ok": true,
+      "ms": 146195,
+      "detail": {
+        "letters": [
+          "bench",
+          "platform"
+        ],
+        "rounds": 2
+      }
+    },
+    {
+      "name": "touch-simulator-two-rounds",
+      "ok": true,
+      "ms": 155438,
+      "detail": {
+        "letters": [
+          "platform",
+          "bench"
+        ],
+        "rounds": 2
+      }
+    },
+    {
+      "name": "rejections-tour-and-hidden",
+      "ok": true,
+      "ms": 6432,
+      "detail": {
+        "window": true,
+        "earlyStation": true,
+        "tour": true,
+        "hidden": true,
+        "refresh": true
+      }
+    },
+    {
+      "name": "repeat-double-and-wrong-person",
+      "ok": true,
+      "ms": 7452,
+      "detail": {
+        "doublePick": true,
+        "longPress": true,
+        "wrongPerson": true,
+        "doubleDeliver": true
+      }
+    },
+    {
+      "name": "tour-held-jump-and-paused-deliver",
+      "ok": true,
+      "ms": 4917,
+      "detail": {
+        "tour": true,
+        "jump": true,
+        "replayTrain": true,
+        "pausedDeliver": true
+      }
+    },
+    {
+      "name": "cross-train-cycle-deliver",
+      "ok": true,
+      "ms": 45715,
+      "detail": {
+        "elapsedGameSeconds": 42.05
+      }
+    },
+    {
+      "name": "touch-multitouch-cancel-and-focus",
+      "ok": true,
+      "ms": 5857,
+      "detail": {
+        "simultaneous": true,
+        "touchCancel": true,
+        "focusTrap": true
+      }
+    }
+  ],
+  "screenshots": [
+    "test-results/flower/desktop-r1-guide.png",
+    "test-results/flower/desktop-r1-counter-before-pick.png",
+    "test-results/flower/desktop-r1-pick-panel.png",
+    "test-results/flower/desktop-r1-bench-selected.png",
+    "test-results/flower/desktop-r1-wrong-platform.png",
+    "test-results/flower/desktop-r1-bench-before-deliver.png",
+    "test-results/flower/desktop-r1-letter-bench.png",
+    "test-results/flower/desktop-r1-replay-confirm.png",
+    "test-results/flower/desktop-r1-after-replay.png",
+    "test-results/flower/desktop-r2-wrong-bench.png",
+    "test-results/flower/desktop-r2-platform-before-deliver.png",
+    "test-results/flower/desktop-r2-letter-platform.png",
+    "test-results/flower/mobile-r1-guide.png",
+    "test-results/flower/mobile-r1-counter-before-pick.png",
+    "test-results/flower/mobile-r1-pick-panel.png",
+    "test-results/flower/mobile-r1-wrong-bench.png",
+    "test-results/flower/mobile-r1-platform-before-deliver.png",
+    "test-results/flower/mobile-r1-letter-platform.png",
+    "test-results/flower/mobile-r1-replay-confirm.png",
+    "test-results/flower/mobile-r1-after-replay.png",
+    "test-results/flower/mobile-r2-wrong-platform.png",
+    "test-results/flower/mobile-r2-bench-before-deliver.png",
+    "test-results/flower/mobile-r2-letter-bench.png",
+    "test-results/flower/edge-window-outside.png",
+    "test-results/flower/edge-tour-hidden-quest.png",
+    "test-results/flower/edge-double-pick.png",
+    "test-results/flower/edge-wrong-platform.png",
+    "test-results/flower/edge-double-deliver-letter.png",
+    "test-results/flower/edge-after-delivered-platform.png",
+    "test-results/flower/edge-tour-held.png",
+    "test-results/flower/edge-paused-deliver.png",
+    "test-results/flower/edge-after-train-cycle.png"
+  ],
+  "errors": [],
+  "network": [],
+  "device": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "dpr": 1,
+      "coarse": false,
+      "gpu": {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "coarse": true,
+      "gpu": {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    }
+  },
+  "realPhoneTested": false,
+  "artifact": {
+    "path": "dist/Sakurazawa.html",
+    "bytes": 615964,
+    "sha256": "e27ccea45e20cbe8223b9e5089af84a76ce1c693d6f7a4da4959790bb8bd0abd",
+    "standaloneCopy": "examples\\sakura\\.scratch\\flower-standalone\\Sakurazawa.html"
+  },
+  "browser": "159.0.8154.110",
+  "finishedAt": "2026-12-22T12:05:03.609Z"
+}

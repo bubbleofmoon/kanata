@@ -5,6 +5,8 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "test": "node tools/build.mjs && node tools/verify.mjs",
+    "test:flower": "node tools/build.mjs && node tools/flower-check.mjs && node tools/flower.mjs",
+    "test:flower:logic": "node tools/build.mjs && node tools/flower-check.mjs",
     "film": "node tools/build.mjs && node tools/film.mjs",
     "perf": "node tools/perf.mjs",
     "preview": "node tools/build.mjs && node tools/film.mjs --draft",

@@ -14,6 +14,7 @@ import * as T from 'three';
 import { Atlas, Painter, V } from './mesh.js';
 import { engine } from './paint.js';
 import { foot, move, road } from './world.js';
+import { createFlowerQuest } from './flower.js';
 
 const el = (x) => document.getElementById(x);
 const qs = new URLSearchParams(location.search);
@@ -91,12 +92,44 @@ function begin() {
     t = Number.isFinite(Number(qs.get('t') ?? 6)) ? Number(qs.get('t') ?? 6) : 6,
     paused = fixed,
     view = -1,
-    tour = -1;
+    tour = -1,
+    look = null,
+    joyPointer = null;
   const eye = 1.58;
-  function clearInput() {
+  function clearMove() {
     keys.clear();
     joy.x = joy.z = 0;
     el('joy').firstElementChild.style.transform = '';
+  }
+  function stopJoy() {
+    joyPointer = null;
+    joy.x = joy.z = 0;
+    el('joy').firstElementChild.style.transform = '';
+  }
+  function releaseJoy() {
+    if (joyPointer != null) {
+      const stick = el('joy');
+      try {
+        if (stick.hasPointerCapture(joyPointer)) stick.releasePointerCapture(joyPointer);
+      } catch {}
+      joyPointer = null;
+    }
+    joy.x = joy.z = 0;
+    el('joy').firstElementChild.style.transform = '';
+  }
+  function releaseLook() {
+    if (look) {
+      try {
+        if (canvas.hasPointerCapture(look.pointerId))
+          canvas.releasePointerCapture(look.pointerId);
+      } catch {}
+      look = null;
+    }
+  }
+  function clearInput() {
+    clearMove();
+    releaseJoy();
+    releaseLook();
   }
   function jump(i) {
     if (tour >= 0) stopTour();
@@ -106,6 +139,7 @@ function begin() {
     yaw = Math.atan2(x - tx, z - tz);
     pitch = p;
     clearInput();
+    clearToast();
     placeButtons.forEach((btn, k) => btn.classList.toggle('selected', i === k));
   }
   const placeButtons = views.map(([name], i) =>
@@ -119,12 +153,30 @@ function begin() {
     ).join('') +
     '</svg>';
   let timer;
+  function clearToast() {
+    clearTimeout(timer);
+    el('toast').style.opacity = 0;
+    el('toast').textContent = '';
+  }
   function toast(txt) {
     el('toast').textContent = txt;
     el('toast').style.opacity = 1;
     clearTimeout(timer);
     timer = setTimeout(() => (el('toast').style.opacity = 0), 3300);
   }
+  const flower = createFlowerQuest({
+    canvas,
+    getPos: () => pos,
+    getFlags: () => ({
+      tour: tour >= 0,
+      hidden: document.body.classList.contains('off'),
+      output: qs.has('still') || qs.has('clean'),
+    }),
+    jump,
+    clearInput,
+    toast,
+    clearToast,
+  });
   function tourFrame(time) {
     const f = frame(time);
     pos.set(f.x, foot(f.x, f.z) + eye, f.z);
@@ -143,6 +195,7 @@ function begin() {
     tourButton.setAttribute('aria-pressed', 'false');
     tourButton.classList.remove('active');
     document.body.classList.remove('tour');
+    flower.update();
   }
   const tourButton = button(
     'actions',
@@ -155,12 +208,14 @@ function begin() {
       }
       if (paused) pauseBtn.click();
       clearInput();
+      clearToast();
       tour = 0;
       tourFrame(0);
       tourButton.innerHTML = '<span>结束导览</span>';
       tourButton.classList.add('active');
       tourButton.setAttribute('aria-pressed', 'true');
       document.body.classList.add('tour');
+      flower.update();
       toast('拖动或移动即可接管镜头');
     },
     true
@@ -237,6 +292,7 @@ function begin() {
   const toggle = () => {
     document.body.classList.toggle('off');
     el('hud').inert = document.body.classList.contains('off');
+    flower.update();
   };
   canvas.addEventListener('dblclick', toggle);
   window.addEventListener('keydown', (e) => {
@@ -244,11 +300,16 @@ function begin() {
       if (e.code === 'Escape') help(false);
       return;
     }
+    if (flower.handleModalKey(e)) return;
     if (e.altKey || e.metaKey || e.ctrlKey) return;
     if (e.code === 'Space' && e.target.tagName === 'BUTTON') return;
     if (e.code === 'Space' || e.code.startsWith('Arrow')) e.preventDefault();
     keys.add(e.code);
     if (e.repeat) return;
+    if (e.code === 'KeyE') {
+      flower.interact();
+      return;
+    }
     if (e.code.startsWith('Arrow') || ['KeyW', 'KeyA', 'KeyS', 'KeyD', 'Escape'].includes(e.code)) stopTour();
     if (e.code === 'KeyG') tourButton.click();
     if (e.key >= '1' && e.key <= '5' && e.key.length === 1) jump(+e.key - 1);
@@ -261,7 +322,6 @@ function begin() {
     if (e.code === 'Escape' && document.body.classList.contains('off')) toggle();
   });
   window.addEventListener('keyup', (e) => keys.delete(e.code));
-  let look = null;
   canvas.addEventListener('pointerdown', (e) => {
     if (look) return;
     stopTour();
@@ -274,7 +334,16 @@ function begin() {
     pitch = clamp(pitch - (e.clientY - look.clientY) * 0.0037, -1.42, 1.42);
     look = e;
   });
-  canvas.addEventListener('lostpointercapture', () => (look = null));
+  canvas.addEventListener('lostpointercapture', (e) => {
+    if (look?.pointerId === e.pointerId) look = null;
+  });
+  canvas.addEventListener('pointercancel', (e) => {
+    if (look?.pointerId !== e.pointerId) return;
+    try {
+      if (canvas.hasPointerCapture(e.pointerId)) canvas.releasePointerCapture(e.pointerId);
+    } catch {}
+    look = null;
+  });
   const stick = el('joy');
   function drag(e) {
     if (!stick.hasPointerCapture(e.pointerId)) return;
@@ -288,11 +357,21 @@ function begin() {
   }
   stick.onpointerdown = (e) => {
     stopTour();
+    joyPointer = e.pointerId;
     stick.setPointerCapture(e.pointerId);
     drag(e);
   };
   stick.onpointermove = drag;
-  stick.onlostpointercapture = clearInput;
+  stick.onpointercancel = (e) => {
+    if (joyPointer !== e.pointerId) return;
+    try {
+      if (stick.hasPointerCapture(e.pointerId)) stick.releasePointerCapture(e.pointerId);
+    } catch {}
+    stopJoy();
+  };
+  stick.onlostpointercapture = (e) => {
+    if (joyPointer === e.pointerId) stopJoy();
+  };
 
   function walk(dt) {
     const k = (code) => +keys.has(code);
@@ -316,6 +395,7 @@ function begin() {
     camera.rotation.set(pitch, yaw, 0, 'YXZ');
     storefronts(pos);
     updateWorld(t);
+    flower.update();
     renderer.info.reset();
     render(low || qs.has('plain'));
   }
@@ -334,6 +414,7 @@ function begin() {
     draw();
     requestAnimationFrame(run);
   }
+  if (qs.has('clean') || qs.has('still')) document.body.classList.add('noquest');
   if (qs.has('clean')) toggle();
   jump(clamp((Math.trunc(Number(qs.get('v'))) || 1) - 1, 0, 4));
   u.white.value = qs.has('white') ? 1 : 0;
@@ -404,6 +485,7 @@ function begin() {
           calls: renderer.info.render.calls,
           atlas: [atlas.x, atlas.y + atlas.row],
           blocks: b.blocks.length,
+          flower: flower.status(),
         };
       },
     };

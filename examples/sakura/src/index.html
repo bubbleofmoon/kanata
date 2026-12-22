@@ -163,7 +163,11 @@
     }
     .tour #places,
     .tour #mark,
-    .tour #joy {
+    .tour #joy,
+    .tour #quest,
+    .tour #act,
+    .noquest #quest,
+    .noquest #act {
       display: none;
     }
     .tour #actions {
@@ -208,7 +212,7 @@
     }
     #toast {
       position: fixed;
-      bottom: 86px;
+      bottom: 150px;
       left: 50%;
       transform: translateX(-50%);
       border-radius: 30px;
@@ -216,10 +220,277 @@
       color: white;
       backdrop-filter: blur(9px);
       padding: 8px 17px;
-      white-space: nowrap;
+      max-width: min(440px, calc(100vw - 32px));
+      text-align: center;
+      line-height: 1.5;
       opacity: 0;
       font-size: 13px;
       transition: opacity 0.38s;
+      pointer-events: none;
+    }
+    #quest {
+      position: fixed;
+      left: 22px;
+      top: 88px;
+      width: 246px;
+      padding: 11px 13px 10px;
+      border-radius: 16px;
+      display: grid;
+      gap: 4px;
+      font-size: 12px;
+      line-height: 1.52;
+      z-index: 2;
+      transition: opacity 0.25s;
+    }
+    #quest .q-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    #quest .q-kicker {
+      font-size: 10px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: #a14a63;
+    }
+    #quest .q-bag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: #edf3ef;
+      color: #537067;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    #quest .q-bag svg {
+      width: 13px;
+      height: 13px;
+    }
+    #quest .q-bag.has {
+      background: #fff0f4;
+      color: #b13d61;
+    }
+    #quest .q-bag.used {
+      background: #edf2f8;
+      color: #536a83;
+    }
+    #quest b.q-title {
+      display: block;
+      font:
+        700 14px/1.38 'Noto Serif SC',
+        'Yu Mincho',
+        serif;
+      letter-spacing: 0.02em;
+      color: #22384a;
+    }
+    #quest p {
+      margin: 0;
+      color: #4a5b69;
+    }
+    #quest .q-warn {
+      color: #a23d48;
+      font-weight: 600;
+    }
+    #quest .q-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 3px;
+    }
+    #quest .q-btns button {
+      padding: 4px 9px;
+      border-radius: 99px;
+      background: #f6e9ec;
+      color: #9b3857;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    #quest .q-btns button:hover {
+      background: #fbe0e8;
+      color: #8a2849;
+    }
+    #quest .q-btns button.ghost {
+      border: 1px solid #cfd8dd;
+      background: transparent;
+      color: #495d6c;
+      font-weight: 500;
+    }
+    #quest button[hidden] {
+      display: none;
+    }
+    #act {
+      position: fixed;
+      right: 22px;
+      bottom: 92px;
+      min-height: 44px;
+      max-width: calc(100vw - 32px);
+      padding: 0 15px 0 16px;
+      gap: 8px;
+      border-radius: 24px;
+      background: #b94768;
+      color: #fff;
+      box-shadow: 0 5px 18px #7c304a4d;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.25;
+      text-align: left;
+      z-index: 2;
+    }
+    #act:hover {
+      background: #a43a5a;
+      color: #fff;
+    }
+    #act kbd {
+      padding: 2px 5px;
+      border: 1px solid #ffffff88;
+      border-radius: 6px;
+      background: #ffffff22;
+      font: 700 10px system-ui;
+    }
+    #act[hidden] {
+      display: none;
+    }
+    .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 5;
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      background: #15263866;
+      backdrop-filter: blur(2px);
+    }
+    .overlay.confirm {
+      z-index: 6;
+    }
+    .overlay[hidden] {
+      display: none;
+    }
+    .card {
+      width: min(430px, 100%);
+      max-height: min(86dvh, 720px);
+      overflow: auto;
+      padding: 20px 20px 16px;
+      border: 1px solid #fff;
+      border-radius: 22px;
+      background: rgba(255, 252, 246, 0.97);
+      box-shadow: 0 18px 48px #2934503d;
+      color: #2d4150;
+      line-height: 1.7;
+      user-select: text;
+    }
+    .card header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .card h2 {
+      margin: 0;
+      font:
+        700 19px/1.35 'Noto Serif SC',
+        'Yu Mincho',
+        serif;
+      letter-spacing: 0.06em;
+      color: #22384a;
+    }
+    .card .close {
+      flex: none;
+      padding: 6px 11px;
+      border-radius: 10px;
+      background: #eef1f1;
+      color: #314a56;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .card p {
+      margin: 6px 0;
+      font-size: 13px;
+      color: #3f5260;
+    }
+    .card p.lead {
+      font-size: 14px;
+      color: #283d4b;
+    }
+    .choices {
+      display: grid;
+      gap: 10px;
+      margin: 12px 0 4px;
+    }
+    .choice {
+      display: block;
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #e5d2d7;
+      border-radius: 16px;
+      background: #fff8f8;
+      color: #2c3e4c;
+      line-height: 1.55;
+      text-align: left;
+    }
+    .choice:hover {
+      border-color: #da8aa1;
+      background: #fff1f4;
+      color: #2c3e4c;
+    }
+    .choice strong {
+      display: block;
+      margin-bottom: 2px;
+      color: #8e3152;
+      font-size: 14px;
+    }
+    .choice span {
+      display: block;
+      color: #51616e;
+      font-size: 12px;
+    }
+    .choice em {
+      display: block;
+      margin-top: 4px;
+      color: #7d6a70;
+      font-size: 11px;
+      font-style: normal;
+    }
+    .letter-body {
+      margin: 10px 0 12px;
+      padding: 14px 16px;
+      border: 1px solid #f1e1d7;
+      border-radius: 14px;
+      background: #fff8f3;
+      color: #2d4150;
+      font-size: 14px;
+      line-height: 1.95;
+      white-space: pre-wrap;
+      user-select: text;
+    }
+    .card .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .card .row button {
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: #263f4a;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .card .row button.soft {
+      background: #f3e7eb;
+      color: #8d3451;
+    }
+    .card .row button.cancel {
+      background: #edf1f2;
+      color: #324854;
     }
     #hint {
       position: fixed;
@@ -333,7 +604,33 @@
       }
       #toast {
         font-size: 11px;
-        bottom: 66px;
+        bottom: 124px;
+      }
+      #quest {
+        left: 12px;
+        top: 62px;
+        width: min(238px, calc(100vw - 24px));
+        padding: 8px 10px;
+        font-size: 11px;
+      }
+      #quest b.q-title {
+        font-size: 12.5px;
+      }
+      #quest .q-btns button {
+        padding: 4px 8px;
+      }
+      #act {
+        right: 14px;
+        bottom: 74px;
+        min-height: 40px;
+        padding: 0 12px;
+        font-size: 12.5px;
+      }
+      .card {
+        padding: 16px 16px 13px;
+      }
+      .card h2 {
+        font-size: 17px;
       }
     }
     @media (max-width: 420px) {
@@ -366,6 +663,21 @@
       <div><b>桜沢駅</b><small>SAKURAZAWA</small></div>
     </div>
     <div id="actions"></div>
+    <div id="quest" class="pane" aria-label="送花委托">
+      <div class="q-top">
+        <span class="q-kicker">送花委托</span>
+        <span id="q-bag" class="q-bag"></span>
+      </div>
+      <b id="q-title" class="q-title" aria-live="polite"></b>
+      <p id="q-next"></p>
+      <p id="q-warn" class="q-warn" hidden></p>
+      <div class="q-btns">
+        <button id="q-choose" hidden>选择收花人</button>
+        <button id="q-read" hidden>重读回信</button>
+        <button id="q-replay" class="ghost" hidden>重新送花</button>
+      </div>
+    </div>
+    <button id="act" class="pane" hidden><span id="act-label"></span><kbd>E</kbd></button>
     <div id="toast" role="status"></div>
     <div id="joy"><i></i></div>
     <nav class="pane" id="places" aria-label="视点"></nav>
@@ -378,10 +690,56 @@
       <label>沿路跳转<span>1 – 5</span></label>
       <label>自动导览<span>G</span></label>
       <label>回到街口<span>R</span></label>
+      <label>取花 / 交花<span>E 或屏幕按钮</span></label>
       <label>隐藏或显示界面<span>H / 双击画面</span></label>
       <label>暂停或继续时间<span>空格</span></label>
-      <section>手机用左侧摇杆移动，拖动画面环视。花店与和菓子店可进。按 T 看列车，M 开关声音。</section>
+      <section>手机用左侧摇杆移动，拖动画面环视。到原田花店柜台前按提示取花，选一位收花人后走近交付。花店与和菓子店可进，按 T 看列车，M 开关声音。</section>
       <label><button id="replay">前往道口看车</button><button id="quality">切换画质</button></label>
+    </div>
+  </div>
+  <div id="pickPanel" class="overlay" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="pickTitle">
+      <header>
+        <h2 id="pickTitle">今天最后一束花</h2>
+        <button id="pick-close" class="close">先收起来</button>
+      </header>
+      <p class="lead">今天最后一束花，替我们送去车站吧。只有一束，你想送给谁？</p>
+      <p>这一趟只能选一位。想先去车站看看，也可以收起面板，稍后再选。</p>
+      <div class="choices">
+        <button id="choose-bench" class="choice">
+          <strong>站前长椅上的乘客</strong>
+          <span>站前广场 · 长椅正面</span>
+          <span>在长椅上等妹妹放学，想给妹妹一个惊喜。</span>
+          <em>沿商店街下坡，去站前广场。</em>
+        </button>
+        <button id="choose-platform" class="choice">
+          <strong>站台的旅人</strong>
+          <span>站台候车区 · 穿过闸机向左</span>
+          <span>第一次要去外地工作，明天就要离开故乡。</span>
+          <em>进站后穿过闸机，向左走。</em>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="letterPanel" class="overlay" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <header>
+        <h2 id="letterTitle">回信</h2>
+        <button id="letter-close" class="close">继续漫游</button>
+      </header>
+      <p id="letterTo"></p>
+      <div id="letterBody" class="letter-body" tabindex="0"></div>
+      <div class="row"><button id="letter-replay" class="soft">重新送花</button></div>
+    </div>
+  </div>
+  <div id="confirmPanel" class="overlay confirm" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <header><h2 id="confirmTitle">重新送花？</h2></header>
+      <p>将回到街口，清空本轮花束、收花人和回信。画质、音量与列车时间保持不变。</p>
+      <div class="row">
+        <button id="confirm-cancel" class="cancel">取消</button>
+        <button id="confirm-ok">确认重玩</button>
+      </div>
     </div>
   </div>
   <!--app-->
