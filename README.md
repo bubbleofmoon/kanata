@@ -4,11 +4,17 @@
 
 ## 试制版快速开始
 
-在离线试玩包中双击 `开始.html`。先试角色着色室的「对比」和主光方向，再把「样例」中的 `kanata-passenger.vrm` 与 `walk.vrma` 依次导入。可以导出人物模板，在「坡地第三人称」重新应用。进入桜沢駅后，在右手边的原田花店柜台按 E 领取花束。
+[汐的带动作 GLB](examples/character-style/models/Kanata-Shio.glb) · [正侧脸](docs/evidence/character-style/shio-angles.png) · [全身与背面](docs/evidence/character-style/shio-poses.png) · [20 张已验收及 44 张未结项](docs/tickets/verification.md)
 
-从源码包或含 `tools/preview` 的分支构建时，在仓库根目录执行以下命令。实测环境为 Windows x64、PowerShell 7、Node 26 和 Chrome。首次还原四份 npm 锁文件需要联网或已有缓存。
+![海岸测绘师汐的三种表情与光照](docs/evidence/character-style/shio-faces.png)
+
+在离线试玩包中双击 `开始.html`。角色着色室默认展示原创角色「汐」，点「特写」或「切换到岚」进行比较。可将画风导出为 JSON，在「坡地第三人称」导入。送花关卡从桜沢駅进入，在右侧的原田花店柜台按 E 领取花束。
+
+在新机器上用 PowerShell 7 运行。已有 main 检出时在干净仓库内运行 `git pull --ff-only origin main`，从下方第 3 行继续。实测 Windows x64、Node 26 和 Chrome。首次还原四份 npm 锁文件需要联网或已有缓存。
 
 ```powershell
+git clone --branch main https://github.com/bubbleofmoon/kanata.git
+Set-Location -LiteralPath .\kanata
 pwsh -File tools/preview/prepare.ps1 -Check
 Invoke-Item -LiteralPath .\dist\彼方-试制\开始.html
 ```
@@ -57,7 +63,7 @@ Invoke-Item -LiteralPath .\dist\彼方-试制\开始.html
 - [Demo 实测和限制](docs/demo-validation.md) · [术语](GLOSSARY.md) · [架构决策](docs/adr/)
 - [正式规格 #6](https://github.com/bubbleofmoon/kanata/issues/6) · [规格副本](docs/spec.md) · [六项实施计划](docs/plan.md) · [agy App 启动词](docs/agy.md)
 
-`main` 保存两份样片源码、离线参照、规划和实测证据。早期原型源码在 `prototype/kamakura-3d`，线上单文件由 `gh-pages` 发布。日坂正式工作的首个阶段仍是 [#7 可重建的日坂白模](https://github.com/bubbleofmoon/kanata/issues/7)。请勿直接合并实验分支。
+`main` 保存当前试制源码、模型、两份原始参照、工单和实测证据。早期原型在 `prototype/kamakura-3d`，线上单文件由独立 `gh-pages` 分支发布。日坂白模及漫游操作已验收，近景美术、真机和正式上线仍待确认。
 
 ## 使用与授权
 

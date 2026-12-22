@@ -4,13 +4,13 @@
 
 ## 这轮实际跑了什么
 
-DeepSeek Harness 分五条线处理了 31 个执行子任务和 18 个候选，又追加了日坂画面与原始资料两次复查。Codex 集成并复测了网页、导出、手势、角色模板与地图数据。两份规格和 13 张父工单仍作为上层验收依据。同一事项只在下表列一次。本表记录本地结果，未改动 GitHub 标签、依赖、关闭状态或线上站点。
+DeepSeek Harness 分五条线处理了 31 个执行子任务和 18 个候选，又追加了日坂画面与原始资料两次复查。Codex 集成并复测了网页、导出、手势、角色模板与地图数据。两份规格和 13 张父工单仍作为上层验收依据。同一事项只在下表列一次。本表保留首轮试制的范围。[GitHub 验收复核](../tickets/verification.md)另列 20 张关闭和 44 张开放工单，原标签与依赖未动。线上站点仍为原版。
 
 - **可以直接试**　离线角色着色室、桜沢駅送花双结局、日坂漫游、两张地图的网页初稿、同机位图像和短片、人物与剧情试验。Windows x64、Node 26.8.1、Chrome 159.0.8154.110、Intel UHD Graphics 770。触控来自 Chrome 模拟。
 - **可以直接套用**　[晴空、暮色、月白](../../examples/character-style/presets/)和[部位绑定代码](../../examples/character-style/src/index.js)与地图解耦。自制角色、GLB、VRM、VRMA、换光与恢复原材质均有[检查记录](character-style/review.json)。[第三人称试验](../../lab/actors/src/thirdperson.js)也使用同一模块。当前效果是自有模型上的光影近似，未做 KKS 同角色复刻或同机位还原度评定。
 - **仍须单独验收**　Unity 编辑器与 UnityGLTF（已单独测试 [C# 数据和几何](generation/csharp-probe.txt)）、目标显卡、手机实走、独立盲评和正式发布。候选中只有样本的项目保留原验收条件，表内标明缺口。
 
-[角色着色室桌面画面](character-style/desktop.png) · [手机视口](character-style/mobile.png) · [同帧对照](character-style/split.png) · [样例与许可](actors/provenance.md)
+[汐的脸模与光影](character-style/shio-faces.png) · [GLB 回读及验证](character-style/shio.json) · [角色着色室桌面画面](character-style/desktop.png) · [手机视口](character-style/mobile.png) · [同帧对照](character-style/split.png) · [样例与许可](actors/provenance.md)
 
 ## 自动生成离手调还有多远
 
