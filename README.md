@@ -11,7 +11,18 @@
 | 桜沢駅 · 樱花车站 | [Sakurazawa.html](examples/baselines/Sakurazawa.html) | [WASD 自由步行，走进花店和和菓子店](examples/sakura/) |
 | 镰仓 · 日坂手调版 | [Kanata-Kamakura.html](examples/baselines/Kanata-Kamakura.html) | [W / S 沿坡行走，J 换季，T 看电车](examples/kamakura/) |
 
-两份样片是[显卡机双线试验](docs/pilot/README.md)的起点。[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 下有七张工单。送花任务和 Unity 双地图生成仍待实施。转移到另一台机器前可查看[交接清单与文件摘要](docs/pilot/handoff.md)。
+两份样片是[显卡机双线试验](docs/pilot/README.md)的起点。[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 下七张工单已细分为 17 张子任务。送花任务和 Unity 双地图生成仍待实施。转移到另一台机器前可查看[交接清单与文件摘要](docs/pilot/handoff.md)。
+
+## 从工单开始
+
+[31 张子任务](docs/tickets/README.md) · [15 张后续候选](docs/tickets/README.md#candidates) · [架构决策、用户故事与验收对照](docs/tickets/coverage.md)
+
+| 目标 | 从这里开始 |
+|---|---|
+| [把真实地图和自绘图转换成三维场景](docs/tickets/README.md#maps) | [#39 在 Unity 生成一栋楼并由 Three.js 回读](https://github.com/bubbleofmoon/kanata/issues/39)，再扩到日坂全线和自绘图 |
+| [在两张地图自动套用风格模板](docs/pilot/generation-plan.md) | [#47 按地物套画风](https://github.com/bubbleofmoon/kanata/issues/47) 与 [#48 按环境和季节布景](https://github.com/bubbleofmoon/kanata/issues/48)，前置为换图和立面验证 |
+| [在桜沢駅送花](docs/tickets/README.md#flowers) | [#35 从街口去花店主动取花](https://github.com/bubbleofmoon/kanata/issues/35) |
+| [重建日坂正式版](docs/tickets/README.md#production) | [#21 用真实道路和格网复建路线剖面](https://github.com/bubbleofmoon/kanata/issues/21) |
 
 ## 早期镰仓原型
 
@@ -31,7 +42,7 @@
 - [Demo 实测和限制](docs/demo-validation.md) · [术语](GLOSSARY.md) · [架构决策](docs/adr/)
 - [正式规格 #6](https://github.com/bubbleofmoon/kanata/issues/6) · [规格副本](docs/spec.md) · [六项实施计划](docs/plan.md) · [agy App 启动词](docs/agy.md)
 
-`main` 保存两份样片源码、离线参照、规划和实测证据。早期原型源码在 `prototype/kamakura-3d`，线上单文件由 `gh-pages` 发布。日坂正式工作仍从 [#7 可重建的日坂白模](https://github.com/bubbleofmoon/kanata/issues/7) 开始。请勿直接合并实验分支。
+`main` 保存两份样片源码、离线参照、规划和实测证据。早期原型源码在 `prototype/kamakura-3d`，线上单文件由 `gh-pages` 发布。日坂正式工作的首个阶段仍是 [#7 可重建的日坂白模](https://github.com/bubbleofmoon/kanata/issues/7)。请勿直接合并实验分支。
 
 ## 使用与授权
 

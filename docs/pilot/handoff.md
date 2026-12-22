@@ -17,7 +17,7 @@ Invoke-Item -LiteralPath .\examples\baselines\Kanata-Kamakura.html
 
 两份样片的[冻结参照提交 3717fa6](https://github.com/bubbleofmoon/kanata/commit/3717fa6c1ab1903a361415bec66e561a85061068)已包含全部源码与离线文件。已在独立目录从 GitHub 检出，按两份锁文件离线还原构建依赖并重建，两个 HTML 与下表中的摘要分别一致。此检查只覆盖原样片的交接。
 
-显卡机启动前核对[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 与[工单表](README.md#工单与真正的前置)。A 线从 [#14](https://github.com/bubbleofmoon/kanata/issues/14) 进入，B 线从 [#16](https://github.com/bubbleofmoon/kanata/issues/16) 进入。两线都要保留参照提交中的原始样片。
+显卡机启动前核对[父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13) 与[原工单表](README.md#工单与真正的前置)。A 线从 [#14](https://github.com/bubbleofmoon/kanata/issues/14) 下的 [A1a · #35](https://github.com/bubbleofmoon/kanata/issues/35) 进入，B 线从 [#16](https://github.com/bubbleofmoon/kanata/issues/16) 下的 [B1a · #39](https://github.com/bubbleofmoon/kanata/issues/39) 进入。两线都要保留参照提交中的原始样片。
 
 | 仓库中的材料 | 有什么用 |
 |---|---|
@@ -47,7 +47,7 @@ Invoke-Item -LiteralPath .\examples\baselines\Kanata-Kamakura.html
 2. **核实浏览器确实使用目标显卡。** 记录操作系统、显卡型号、驱动、浏览器、WebGL 2 渲染器、分辨率和缩放。若落到软件渲染，可继续查逻辑和数据，显卡性能项保持待测。两线可以同时开发，录屏和正式性能采样错开，避免互相抢占同一块 GPU。
 3. **复现现有网页。** 使用各自锁文件，原环境为 Node 26、Three.js 0.180.0 与已安装的 Chrome。在各自的样片副本中先准备依赖，再用该样片已有的 `npm test` 构建、核对原行为。旧脚本通过只证明既有样片可用。网页断网验收和制作工具安装、授权激活分开记录。
 4. **B 线单独准备 Unity。** 先在空工程记录编辑器、渲染管线、包锁及许可证。按[候选筛选](../research/unity-generators.md)选择一套兼容组合。先让一栋短边凹角楼、一个带标高的方向标记走完 Unity → GLB → Three.js，再扩大。可优先试 UnityGLTF 及允许复用的立面构件。仅导入精简快照时不强制安装 PLATEAU 全套。不要把同名程序集混装，也不要把保留人工修改的节点交给会清空子对象的生成器。
-5. **分段交付。** A1 与 B1 各自留下第一个可看的结果。B4 冻结自动输出再评审。按[工单图](README.md#工单与真正的前置)推进各自已具备条件的工作。每轮交代做了什么、怎么复现、什么失败、什么没有测以及证据在哪。不要自动发布、购买资产或替原正式工单验收。
+5. **分段交付。** 按[细分工单](../tickets/README.md)与 GitHub 原生前置逐张推进。A1a 与 B1a 各自留下第一个可看的结果。前置写整个阶段时，按[验收对照](../tickets/coverage.md#p14)汇总证据。B4c 冻结自动输出再评审。每轮交代做了什么、怎么复现、什么失败、什么没有测以及证据在哪。不要自动发布、购买资产或替原正式工单验收。
 
 ### 复用顺序
 
@@ -64,15 +64,15 @@ Invoke-Item -LiteralPath .\examples\baselines\Kanata-Kamakura.html
 
 ### A · 樱花车站
 
-> 你负责彼方显卡机试验 A 线。先读 AGENTS.md、GLOSSARY.md、docs/adr、docs/pilot/spec.md、docs/pilot/flower-plan.md 和 A1、A2。只在你的樱花车站副本工作，保留原版参照。先复现原漫游，再用现有乘客、自动门和碰撞做第一人称送花。先取花选人并找到人，再交付、读信和同页重玩。不限时，不能靠跳转或导览自动通关。用实际键鼠和双指模拟按相反顺序走完两条分支，记录错人、误触和重玩。交付离线网页、操作说明、录屏或连续帧、错误与未验收项。勿等待 B 线，不接 Unity 客户端或第三人称角色。
+> 你负责彼方显卡机试验 A 线。先读 AGENTS.md、GLOSSARY.md、docs/adr、docs/pilot/spec.md、docs/pilot/flower-plan.md 和 docs/tickets/active/A1a.md，核对 #13、#14、#35 和原生依赖。第一张只做 #35。保留原版参照，在独立樱花车站副本复现原漫游，走到柜台主动取花。用键鼠和双指模拟验证隔窗、导览、跳转、长按和双击。交付第一次持花的可见结果、操作步骤、网络与控制台记录、失败和缺测项。选择收花人、交付与重玩按后续子任务分别验收。勿等待 B 线，不接 Unity 客户端或第三人称角色。
 
 ### B · 地图转换与风格模板
 
-> 你负责彼方显卡机试验 B 线。先读 AGENTS.md、GLOSSARY.md、docs/adr、docs/pilot/spec.md、docs/pilot/generation-plan.md 和 B1–B5。核对完整快照，当地日坂新版和樱花车站依赖只读。将编辑器工程、网页查看器与证据放在独立目录。先查现成生成器是否适用，Unity 制作，Three.js 断网回读。日坂和独立自绘图共用生成程序，测试旋转、路口、短边、跨块、人工覆盖和季节。冻结规则与种子，保留未经手修的第一份输出。对照日坂手调版做四视点与连续运动盲评。只在副本试修，按项记录收益、工时和性能。缺独立评审时先交匿名对照与空表，勿替评审打分。不要修改 A 线或把日坂手调代码作为生成结果。
+> 你负责彼方显卡机试验 B 线。先读 AGENTS.md、GLOSSARY.md、docs/adr、docs/pilot/spec.md、docs/pilot/generation-plan.md 和 docs/tickets/active/B1a.md，核对 #13、#16、#39 和原生依赖。第一张只做 #39。先封存新版日坂手调参照、镜头和空评审表。原样片和樱花车站依赖只读，Unity 工程、查看器与证据用独立目录。核实可直接复用的组件，用日坂输入生成一栋有短边和凹角的楼。重开工程，再导出标准材质 GLB 与独立说明，由 Three.js 断网回读。交付源标识、坐标方向、标高、材质、误差、授权及复现记录。全线、换图、风格和盲评按后续子任务分别验收。不要改 A 线或把手调样片充作自动初稿。
 
 ### 统一分派
 
-> 现在在显卡机启动彼方双线试验。先按 docs/pilot/handoff.md 核对快照，保留只读参照，再分别启动两个子智能体，向它们各发本页 A 或 B 的独立启动词。按 docs/pilot/README.md 的前置关系跟进。只共享输入快照和设备信息，不共享可写目录。协调 GPU 测量时段。最后分别交付可玩网页、可编辑模型与导出物、同条件对照及缺陷记录。无法验证的内容保持待测，一条线受阻时继续另一条线。
+> 现在在显卡机启动彼方双线试验。先按 docs/pilot/handoff.md 核对快照，保留只读参照，再分别启动两个子智能体，向它们各发本页 A 或 B 的独立启动词。从 #35、#39 开始，每条线一次交付一张子任务。根据 docs/tickets/README.md 和 GitHub 的前置关系安排下一张，阶段验收仍以原工单为准。只共享输入快照和设备信息，不共享可写目录。协调 GPU 测量时段。在 #49 封存未手修初稿，#50 做同机位盲评，#51 分开记录手修成本和性能。缺独立评审时只报自检。最后分别交付可玩网页、可编辑模型与导出物、同条件对照及缺陷记录。无法验证的内容保持待测，一条线受阻时继续另一条线。候选单留待另行评估。
 
 ## 两线共用的结果页格式
 

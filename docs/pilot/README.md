@@ -1,6 +1,6 @@
 # 显卡机试验计划 · 桜沢駅送花与双地图生成
 
-**计划已确认，尚未开工。** 本目录包含一份父规格、两份执行计划和七张工单。Unity 用于制作，Three.js 用于网页，合适的现成组件优先复用。A1–A2、B1–B5 是计划内的任务编号。运行结果均待显卡机实测。
+**计划已确认，尚未开工。** 本目录包含一份父规格、两份执行计划和七张原工单。A1–A2 细分为 [4 张送花子任务](../tickets/README.md#flowers)，B1–B5 细分为 [13 张生成与风格子任务](../tickets/README.md#maps)。Unity 用于制作，Three.js 用于网页，合适的现成组件优先复用。运行结果均待显卡机实测。
 
 [父规格 #13](https://github.com/bubbleofmoon/kanata/issues/13)　·　[规格副本](spec.md)　·　[A 线送花](flower-plan.md)　·　[B 线生成与盲评](generation-plan.md)　·　[显卡机交接清单及启动词](handoff.md)　·　[工具候选](../research/README.md)
 
@@ -39,7 +39,7 @@ flowchart LR
   end
 ```
 
-显卡机开工时，两个执行者各自从 A1、B1 开始。B2 需要 B1 的导出和网页回读，B3 需要 B1 的地物对应关系。B4 复用两种地图和可编辑构件，B5 需要 B4 封存的初稿。B5 的参照物、镜头和评审表在 B1 前保存。只有两位执行者时，B 线内部先做 B2 或 B3 都可以。
+显卡机开工时，两个执行者各自从 [A1a · #35](https://github.com/bubbleofmoon/kanata/issues/35) 和 [B1a · #39](https://github.com/bubbleofmoon/kanata/issues/39) 开始。B2 需要 B1 的导出和网页回读，B3 需要 B1 的地物对应关系。B4 复用两种地图和可编辑构件，B5 需要 B4 封存的初稿。B5 的参照物、镜头和评审表在 B1 开始时先保存。只有两位执行者时，B 线内部先做 B2 或 B3 都可以。按[验收对照](../tickets/coverage.md#p14)核对每张原工单需要的证据。
 
 ## 验收边界
 
