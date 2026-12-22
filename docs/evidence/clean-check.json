@@ -1,0 +1,267 @@
+{
+  "startedAtUtc": "2026-12-22T13:19:53.890Z",
+  "browserMode": "launch",
+  "browserVersion": "159.0.8154.110",
+  "finishedAtUtc": "2026-12-22T13:22:11.451Z",
+  "htmlSha256": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+  "evidenceKeys": [
+    "htmlSha256",
+    "k7b_k7c_k9",
+    "k8a",
+    "k8b",
+    "k10a_keyboard",
+    "k10b_touch",
+    "k11_k12a"
+  ],
+  "commit": "9c9398540593f4f1fe43497ee4be76a236f39f6b",
+  "method": "git archive 解压到空目录，prepare.ps1 -Offline -Check，再用该目录的 npm --prefix production run verify:browser 与 node generation/tools/browser-suite.mjs 复查",
+  "fixedViews": [
+    {
+      "view": {
+        "name": "hilltop",
+        "m": 0,
+        "bearing": 174,
+        "note": "坡顶"
+      },
+      "whiteShot": "images\\fixed-hilltop-white-t10.2.png",
+      "summerShot": "images\\fixed-hilltop-summer-t10.2.png",
+      "cameraUnchangedAcrossMode": true,
+      "whiteMode": "white",
+      "summerMode": "summer",
+      "whiteShotMatched": true,
+      "summerShotMatched": true
+    },
+    {
+      "view": {
+        "name": "mid",
+        "m": 58,
+        "bearing": 175,
+        "note": "58 米朝海"
+      },
+      "whiteShot": "images\\fixed-mid-white-t10.2.png",
+      "summerShot": "images\\fixed-mid-summer-t10.2.png",
+      "cameraUnchangedAcrossMode": true,
+      "whiteMode": "white",
+      "summerMode": "summer",
+      "whiteShotMatched": true,
+      "summerShotMatched": true
+    },
+    {
+      "view": {
+        "name": "crossing",
+        "m": 92.546129,
+        "bearing": 184,
+        "note": "道口前"
+      },
+      "whiteShot": "images\\fixed-crossing-white-t10.2.png",
+      "summerShot": "images\\fixed-crossing-summer-t10.2.png",
+      "cameraUnchangedAcrossMode": true,
+      "whiteMode": "white",
+      "summerMode": "summer",
+      "whiteShotMatched": true,
+      "summerShotMatched": true
+    },
+    {
+      "view": {
+        "name": "reverse",
+        "m": 58,
+        "bearing": 355,
+        "note": "58 米回望"
+      },
+      "whiteShot": "images\\fixed-reverse-white-t10.2.png",
+      "summerShot": "images\\fixed-reverse-summer-t10.2.png",
+      "cameraUnchangedAcrossMode": true,
+      "whiteMode": "white",
+      "summerMode": "summer",
+      "whiteShotMatched": true,
+      "summerShotMatched": true
+    }
+  ],
+  "offline": true,
+  "errors": [],
+  "externalRequests": [],
+  "interactive": {
+    "k8a": {
+      "sameLanding": true
+    },
+    "k8b": {
+      "resourceTrendStable": true,
+      "repeatInputStable": true,
+      "heldKeyReenter": {
+        "m": 0,
+        "stoppedAtStart": true
+      },
+      "blurStop": {
+        "mAtBlur": 21.312920000000005,
+        "mLater": 21.312920000000005,
+        "stopped": true
+      }
+    },
+    "k10a": {
+      "minimap": {
+        "jumps": [
+          {
+            "idx": 0,
+            "m": 0,
+            "bearing": 174,
+            "readout": "里程 0.0 m / 92.5 m"
+          },
+          {
+            "idx": 1,
+            "m": 28.880879,
+            "bearing": 171,
+            "readout": "里程 28.9 m / 92.5 m"
+          },
+          {
+            "idx": 2,
+            "m": 52.945419,
+            "bearing": 175,
+            "readout": "里程 52.9 m / 92.5 m"
+          },
+          {
+            "idx": 3,
+            "m": 82.347894,
+            "bearing": 185,
+            "readout": "里程 82.3 m / 92.5 m"
+          },
+          {
+            "idx": 4,
+            "m": 92.546129,
+            "bearing": 184,
+            "readout": "里程 92.5 m / 92.5 m"
+          }
+        ],
+        "prevDisabledAtFirst": true,
+        "nextDisabledAtLast": true,
+        "mapClickM": 47.900414692050234,
+        "mapShot": "images\\k10a-map-sync.png",
+        "collapsed": true,
+        "reopenedM": 47.900414692050234,
+        "preservesPosition": true,
+        "sliderArrowMovedMileage": true,
+        "sliderArrowDidNotTurnCamera": true,
+        "focusOutline": {
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        }
+      },
+      "keyboard": {
+        "helpOpen": true,
+        "helpShot": "images\\k10b-help-dialog.png",
+        "helpClosed": true,
+        "sourcesOpen": true,
+        "sourcesShot": "images\\k10b-sources-dialog.png",
+        "sourcesHasAttribution": [
+          [
+            "OpenStreetMap",
+            true
+          ],
+          [
+            "PLATEAU",
+            true
+          ],
+          [
+            "神奈川県",
+            true
+          ],
+          [
+            "艺术演绎",
+            true
+          ],
+          [
+            "PolyForm",
+            true
+          ]
+        ],
+        "sourcesClosed": true,
+        "focusAfterClose": "gl-canvas",
+        "keyboardStillMovesAfterClose": true
+      }
+    },
+    "k10b": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "twoFinger": {
+        "movedAndTurnedTogether": true,
+        "lookPointerContinuesAfterMoveRelease": true,
+        "moveContinuesAfterLookRelease": true,
+        "state": {
+          "beforeLookRelease": {
+            "m": 11.050839999999999,
+            "bearing": 171.76,
+            "pitch": 0,
+            "routeLength": 92.546129,
+            "viewIndex": 0
+          },
+          "afterLookRelease": {
+            "m": 12.625419999999997,
+            "bearing": 171.76,
+            "pitch": 0,
+            "routeLength": 92.546129,
+            "viewIndex": 0
+          }
+        }
+      },
+      "rotateStopped": true,
+      "touchCancelStopped": true
+    },
+    "k11a": {
+      "lowQuality": {
+        "high": {
+          "mode": "summer",
+          "quality": "high",
+          "drawingBuffer": {
+            "width": 1440,
+            "height": 900
+          },
+          "shadows": true,
+          "shot": "images\\k11a-high-quality.png"
+        },
+        "low": {
+          "mode": "summer",
+          "quality": "low",
+          "drawingBuffer": {
+            "width": 1080,
+            "height": 675
+          },
+          "shadows": false,
+          "shot": "images\\k11a-low-quality.png"
+        },
+        "lowControlsWork": true,
+        "lowRecenter": true,
+        "exitWorks": true
+      },
+      "noWebGl2": {
+        "status": "run",
+        "overlayVisible": true,
+        "title": "无法使用 WebGL 2",
+        "message": "当前浏览器或图形环境无法创建 WebGL 2 上下文。请开启浏览器硬件加速、更新显卡驱动，或改用最新版 Chrome / Edge / Firefox 后重试。",
+        "retryVisible": true,
+        "shot": "images\\k11a-no-webgl2.png",
+        "pageErrors": [],
+        "consoleErrors": [],
+        "noRepeatedErrorLoop": true
+      }
+    }
+  },
+  "maps": {
+    "cases": [
+      "kamakura",
+      "drawn",
+      "correctionCopy",
+      "fallback",
+      "chunks"
+    ],
+    "ok": true
+  },
+  "matchingOutputs": {
+    "production/dist/Kanata-Production.html": "78ad36e4115511f705a7b6b902d3b9a3b96a1dba012315ffe2bbd0319681b150",
+    "examples/sakura/dist/Sakurazawa.html": "e27ccea45e20cbe8223b9e5089af84a76ce1c693d6f7a4da4959790bb8bd0abd",
+    "generation/dist/kamakura/index.html": "abd2cba93229006dc911a16768a62700c7c7372f7ddab6ce7753d652a7a5c6dd",
+    "generation/dist/drawn/index.html": "22878a25e82cd4ab56d1c23ae181c191cc5f8677d4e8e8b8b3ff8295eadda8c5"
+  },
+  "device": "Windows x64 · Chrome 159 · Intel UHD Graphics 770 · desktop and emulated touch"
+}

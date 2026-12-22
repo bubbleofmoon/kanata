@@ -1,0 +1,156 @@
+{
+  "offline": true,
+  "errors": [],
+  "browser": "159.0.8154.110",
+  "three": "0.180.0",
+  "item": {
+    "file": "orbit.glb",
+    "url": "https://raw.githubusercontent.com/founden-bot/almighty-orbit-threejs/5551c78635c0f3703109cfeb42fc88346da70e80/public/models/orbit.glb",
+    "bytes": 112728,
+    "sha256": "4b8e774c2a8d9c415b08be881a484f3fb62b9dd3109198a1e816807470434c55",
+    "license": "MIT"
+  },
+  "timing": {
+    "pageMs": 442.39019999999994,
+    "importMs": 176.5371
+  },
+  "info": {
+    "gpu": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x0000A780) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "webgl2": true
+    },
+    "source": "orbit.glb",
+    "bytes": 112728,
+    "joints": 9,
+    "clips": [
+      "Idle",
+      "Wave"
+    ],
+    "cameras": {
+      "full": {
+        "position": [
+          0,
+          1.28,
+          4.15
+        ],
+        "target": [
+          0,
+          0.64,
+          0
+        ],
+        "fov": 32
+      },
+      "close": {
+        "position": [
+          0.62,
+          1.2,
+          1.72
+        ],
+        "target": [
+          0,
+          1.02,
+          0
+        ],
+        "fov": 30
+      }
+    },
+    "renderCount": 7,
+    "frames": 5,
+    "startupMs": 162.19999998807907,
+    "offlineEmbedded": true
+  },
+  "samples": [
+    {
+      "clip": "Idle",
+      "count": 60,
+      "changedJoints": 6,
+      "finite": true
+    },
+    {
+      "clip": "Wave",
+      "count": 60,
+      "changedJoints": 3,
+      "finite": true
+    },
+    {
+      "clip": "Idle",
+      "count": 60,
+      "changedJoints": 6,
+      "finite": true
+    }
+  ],
+  "states": {
+    "full": {
+      "clip": "Wave",
+      "time": 0.55,
+      "paused": true,
+      "camera": {
+        "position": [
+          0,
+          1.28,
+          4.15
+        ],
+        "target": [
+          0,
+          0.64,
+          0
+        ],
+        "fov": 32,
+        "preset": "full"
+      },
+      "joints": 9,
+      "clips": [
+        "Idle",
+        "Wave"
+      ]
+    },
+    "close": {
+      "clip": "Wave",
+      "time": 0.55,
+      "paused": true,
+      "camera": {
+        "position": [
+          0.62,
+          1.2,
+          1.72
+        ],
+        "target": [
+          0,
+          1.02,
+          0
+        ],
+        "fov": 30,
+        "preset": "close"
+      },
+      "joints": 9,
+      "clips": [
+        "Idle",
+        "Wave"
+      ]
+    }
+  },
+  "comparison": {
+    "returnedToIdle": true,
+    "full": {
+      "identical": true,
+      "channelDelta": 0
+    },
+    "close": {
+      "identical": true,
+      "channelDelta": 0
+    }
+  },
+  "fixtures": [
+    {
+      "file": "missing-resource.glb",
+      "msg": "缺少外部资源"
+    },
+    {
+      "file": "unsupported-draco.glb",
+      "msg": "缺少解码器"
+    }
+  ],
+  "reimported": true
+}

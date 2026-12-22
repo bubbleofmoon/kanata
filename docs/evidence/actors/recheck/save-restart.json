@@ -1,0 +1,241 @@
+{
+  "offline": true,
+  "errors": [],
+  "profile": "one fresh test profile per route, same local file over six separate browser launches",
+  "steps": [
+    {
+      "who": "bench",
+      "opened": "not-accepted",
+      "sequence": [
+        "pickup"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "bench",
+      "opened": "holding",
+      "sequence": [
+        "choose-bench"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "bench",
+      "opened": "holding",
+      "sequence": [
+        "deliver",
+        "read-letter"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": [
+          "bench"
+        ]
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "bench",
+      "opened": "delivered",
+      "sequence": [
+        "restart",
+        "confirm-no"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "bench",
+        "delivered": true,
+        "letters": [
+          "bench"
+        ],
+        "seenLetters": [
+          "bench"
+        ]
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "bench",
+      "opened": "delivered",
+      "sequence": [
+        "restart",
+        "confirm-yes"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "bench",
+      "opened": "not-accepted",
+      "sequence": [],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "platform",
+      "opened": "not-accepted",
+      "sequence": [
+        "pickup"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "platform",
+      "opened": "holding",
+      "sequence": [
+        "choose-platform"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "holding",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "platform",
+      "opened": "holding",
+      "sequence": [
+        "deliver",
+        "read-letter"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": true,
+        "letters": [
+          "platform"
+        ],
+        "seenLetters": [
+          "platform"
+        ]
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "platform",
+      "opened": "delivered",
+      "sequence": [
+        "restart",
+        "confirm-no"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "delivered",
+        "accepted": true,
+        "recipient": "platform",
+        "delivered": true,
+        "letters": [
+          "platform"
+        ],
+        "seenLetters": [
+          "platform"
+        ]
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "platform",
+      "opened": "delivered",
+      "sequence": [
+        "restart",
+        "confirm-yes"
+      ],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    },
+    {
+      "who": "platform",
+      "opened": "not-accepted",
+      "sequence": [],
+      "after": {
+        "schemaVersion": 1,
+        "taskId": "flower-order-1",
+        "phase": "not-accepted",
+        "accepted": false,
+        "recipient": null,
+        "delivered": false,
+        "letters": [],
+        "seenLetters": []
+      },
+      "restoredCallbacks": 0
+    }
+  ]
+}

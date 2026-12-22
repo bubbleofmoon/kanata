@@ -1,6 +1,6 @@
 # 彼方 · 2026-12-22 本地试制记录
 
-[快速开始](../../README.md) · [三个便携包的摘要与断网复测](portable.json) · [最初工单与依赖](../tickets/README.md) · [人物着色器调研](../research/character-shaders.md) · [角色模板用法](../../examples/character-style/README.md)
+[快速开始](../../README.md) · [干净构建与补充验收](recheck.md) · [三个便携包的摘要与断网复测](portable.json) · [最初工单与依赖](../tickets/README.md) · [人物着色器调研](../research/character-shaders.md) · [角色模板用法](../../examples/character-style/README.md)
 
 ## 这轮实际跑了什么
 
